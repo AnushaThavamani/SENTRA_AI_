@@ -44,8 +44,8 @@ def main() -> None:
         print("RESEARCH AGENT")
         print(result.answer)
         print(f"\nFAITHFULNESS SCORE: {result.faithfulness_score:.1%}")
-        print(f"  → {result.faithfulness_score:.1%} of the answer is grounded in evidence")
-        print(f"  → {1 - result.faithfulness_score:.1%} potential hallucination")
+        print(f"  -> {result.faithfulness_score:.1%} of the answer is grounded in evidence")
+        print(f"  -> {1 - result.faithfulness_score:.1%} potential hallucination")
         print("\nEVIDENCE")
         for item in result.evidence:
             print(f"Source: {item['source']} | Page: {item['page']} | Score: {item['score']:.3f}")

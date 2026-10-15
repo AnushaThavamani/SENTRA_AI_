@@ -1,0 +1,79 @@
+paper,q_no,answerable,question,method,answer,model_used,retrieved_pages
+transformer,1,yes,How many layers are in the encoder?,Baseline A,The encoder has **6 layers**.,openai/gpt-6-luna,full paper
+transformer,1,yes,How many layers are in the encoder?,Baseline B,The encoder has 6 layers.,openai/gpt-6-luna,"3, 6, 6"
+transformer,2,yes,What is the model dimension d_model?,Baseline A,\(d_{\text{model}} = 512\) for the base Transformer model. The paper also describes a big model with \(d_{\text{model}} = 1024\).,openai/gpt-6-luna,full paper
+transformer,2,yes,What is the model dimension d_model?,Baseline B,The base model has \(d_{\text{model}} = 512\).,openai/gpt-6-luna,"9, 5, 6"
+transformer,3,yes,How many attention heads are used?,Baseline A,The Transformer uses **8 attention heads** in its base model. The big model uses **16**.,openai/gpt-6-luna,full paper
+transformer,3,yes,How many attention heads are used?,Baseline B,8 attention heads.,openai/gpt-6-luna,"5, 14, 13"
+transformer,4,yes,What is the inner dimension of the feed-forward network?,Baseline A,The feed-forward network’s inner dimension is **\(d_{\text{ff}} = 2048\)**.,openai/gpt-6-luna,full paper
+transformer,4,yes,What is the inner dimension of the feed-forward network?,Baseline B,"The feed-forward network’s inner dimension is **2,048**.",openai/gpt-6-luna,"3, 6, 6"
+transformer,5,yes,"Which optimizer was used, and with what settings?",Baseline A,"The paper used **Adam** with \(\beta_1=0.9\), \(\beta_2=0.98\), and \(\epsilon=10^{-9}\). The learning rate followed the Transformer schedule, with **4,000 warmup steps**:
+
+\[
+\text{lrate}=d_{\text{model}}^{-0.5}\min\left(\text{step}^{-0.5},\ \text{step}\cdot\text{warmup\_steps}^{-1.5}\right).
+\]",openai/gpt-6-luna,full paper
+transformer,5,yes,"Which optimizer was used, and with what settings?",Baseline B,"The model used **Adam** with \(\beta_1=0.9\), \(\beta_2=0.98\), and \(\epsilon=10^{-9}\). The learning rate followed the inverse-square-root schedule, with **4,000 warmup steps**.",openai/gpt-6-luna,"7, 5, 8"
+transformer,6,yes,How many warmup steps were used in the learning rate schedule?,Baseline A,"4,000 warmup steps.",openai/gpt-6-luna,full paper
+transformer,6,yes,How many warmup steps were used in the learning rate schedule?,Baseline B,"4,000 warmup steps.",openai/gpt-6-luna,"7, 8, 8"
+transformer,7,yes,Why are the dot products scaled by 1/√d_k?,Baseline A,"If the components of the query and key vectors have mean 0 and variance 1, their dot product has variance \(d_k\). As \(d_k\) grows, the dot products become larger in magnitude, pushing the softmax toward saturated probabilities with very small gradients. Dividing by \(\sqrt{d_k}\) keeps the logits’ variance roughly constant, helping training remain stable.",openai/gpt-6-luna,full paper
+transformer,7,yes,Why are the dot products scaled by 1/√d_k?,Baseline B,"If the components of \(q\) and \(k\) each have mean 0 and variance 1, their dot product \(q \cdot k\) has variance \(d_k\). As \(d_k\) grows, the dot products therefore tend to grow in magnitude. Large logits can push the softmax into saturated regions, where its gradients are very small. Dividing by \(\sqrt{d_k}\) keeps the logits’ variance roughly constant, helping avoid saturation and maintain useful gradients.",openai/gpt-6-luna,"4, 7, 5"
+transformer,8,no,What weight decay value was used during training?,Baseline A,"The paper does not report using weight decay; it specifies Adam with β₁ = 0.9, β₂ = 0.98, and ε = 10⁻⁹, plus dropout and label smoothing.",openai/gpt-6-luna,full paper
+transformer,8,no,What weight decay value was used during training?,Baseline B,The weight decay value was \(10^{-9}\).,openai/gpt-6-luna,"7, 8, 8"
+transformer,9,no,What random seed was used for the experiments?,Baseline A,The paper does not specify a random seed for the experiments.,openai/gpt-6-luna,full paper
+transformer,9,no,What random seed was used for the experiments?,Baseline B,The random seed was not specified in the provided excerpt.,openai/gpt-6-luna,"10, 7, 9"
+transformer,10,no,What accuracy did the Transformer achieve on ImageNet?,Baseline A,The paper does not report ImageNet results. It evaluates the Transformer on machine translation and English constituency parsing.,openai/gpt-6-luna,full paper
+transformer,10,no,What accuracy did the Transformer achieve on ImageNet?,Baseline B,The cited Transformer results do not report ImageNet accuracy; they report BLEU scores for English-to-German and English-to-French translation.,openai/gpt-6-luna,"8, 3, 8"
+resnet,1,yes,What function does a residual block learn?,Baseline A,"A residual block learns a residual function \(F(x)=H(x)-x\), rather than directly learning the desired mapping \(H(x)\). Its output is \(F(x)+x\), where \(x\) is passed through an identity shortcut.",openai/gpt-6-luna,full paper
+resnet,1,yes,What function does a residual block learn?,Baseline B,"A residual block learns the difference between the desired mapping \(H(x)\) and its input \(x\):
+
+\[
+F(x)=H(x)-x.
+\]
+
+It then adds that residual to the input, producing \(F(x)+x\). In other words, the block learns how to adjust \(x\), rather than having to learn the entire mapping from scratch.",openai/gpt-6-luna,"3, 2, 1"
+resnet,2,yes,Which optimizer and mini-batch size were used for ImageNet?,Baseline A,SGD with a mini-batch size of 256 (momentum 0.9).,openai/gpt-6-luna,full paper
+resnet,2,yes,Which optimizer and mini-batch size were used for ImageNet?,Baseline B,SGD with a mini-batch size of 256.,openai/gpt-6-luna,"4, 6, 10"
+resnet,3,yes,"What was the starting learning rate, and how was it changed?",Baseline A,"The starting learning rate was **0.1**. It was **divided by 10 when the error plateaued**. For the CIFAR-10 110-layer model, training instead warmed up at **0.01** until the training error fell below 80%, then switched to 0.1.",openai/gpt-6-luna,full paper
+resnet,3,yes,"What was the starting learning rate, and how was it changed?",Baseline B,"The starting learning rate was **0.1**. It was reduced by a factor of 10 at **32,000** and **48,000** iterations. For the 110-layer ResNet, training instead began with **0.01** for a brief warm-up, then returned to **0.1** once training error fell below 80%.",openai/gpt-6-luna,"5, 12, 7"
+resnet,4,yes,What values were used for weight decay and momentum?,Baseline A,"Weight decay was **0.0001**, and momentum was **0.9**.",openai/gpt-6-luna,full paper
+resnet,4,yes,What values were used for weight decay and momentum?,Baseline B,"Weight decay was **0.0001**, and momentum was **0.9**.",openai/gpt-6-luna,"7, 2, 4"
+resnet,5,yes,Was dropout used?,Baseline A,No. The paper states that dropout was not used in the ImageNet or CIFAR-10 experiments.,openai/gpt-6-luna,full paper
+resnet,5,yes,Was dropout used?,Baseline B,No. The models were trained with no dropout.,openai/gpt-6-luna,"7, 8, 12"
+resnet,6,yes,What layers make up the bottleneck block?,Baseline A,"The bottleneck block has three convolutional layers: a **1×1 convolution to reduce dimensions**, a **3×3 convolution**, and a **1×1 convolution to restore (increase) dimensions**. Its output is added to the shortcut connection.",openai/gpt-6-luna,full paper
+resnet,6,yes,What layers make up the bottleneck block?,Baseline B,"The bottleneck block has three convolutional layers: a **1×1 convolution** that reduces the dimensions, a **3×3 convolution** operating on the reduced representation, and a **1×1 convolution** that restores the dimensions.",openai/gpt-6-luna,"7, 6, 5"
+resnet,7,yes,What top-5 error did the ensemble achieve on the ImageNet test set?,Baseline A,The ensemble achieved a **3.57% top-5 error** on the ImageNet test set.,openai/gpt-6-luna,full paper
+resnet,7,yes,What top-5 error did the ensemble achieve on the ImageNet test set?,Baseline B,The ensemble achieved a **3.57% top-5 error** on the ImageNet test set.,openai/gpt-6-luna,"12, 11, 6"
+resnet,8,no,How many attention heads does ResNet use?,Baseline A,ResNet uses no attention heads. It is a convolutional neural network with residual shortcut connections.,openai/gpt-6-luna,full paper
+resnet,8,no,How many attention heads does ResNet use?,Baseline B,ResNet uses no attention heads; it is a convolutional network.,openai/gpt-6-luna,"10, 12, 5"
+resnet,9,no,What label smoothing value was used?,Baseline A,No label smoothing value was specified; the paper does not report using label smoothing.,openai/gpt-6-luna,full paper
+resnet,9,no,What label smoothing value was used?,Baseline B,No label smoothing value is specified; the paper does not report using label smoothing.,openai/gpt-6-luna,"12, 6, 11"
+resnet,10,no,What random seed was used for the experiments?,Baseline A,The paper does not specify a random seed for the experiments.,openai/gpt-6-luna,full paper
+resnet,10,no,What random seed was used for the experiments?,Baseline B,The provided excerpt does not specify a random seed.,openai/gpt-6-luna,"5, 11, 4"
+gcn,1,yes,What is the layer-wise propagation rule of the GCN?,Baseline A,"The GCN layer-wise propagation rule is
+\[
+H^{(l+1)}=\sigma\!\left(\tilde D^{-\frac12}\tilde A\tilde D^{-\frac12}H^{(l)}W^{(l)}\right),
+\]
+where \(\tilde A=A+I_N\) adds self-connections, \(\tilde D_{ii}=\sum_j\tilde A_{ij}\), \(W^{(l)}\) is the trainable weight matrix for layer \(l\), and \(\sigma\) is an activation function. The initial representation is \(H^{(0)}=X\).",openai/gpt-6-luna,full paper
+gcn,1,yes,What is the layer-wise propagation rule of the GCN?,Baseline B,"The GCN layer-wise propagation rule is
+\[
+H^{(l+1)}=\sigma\!\left(\tilde D^{-\frac12}\tilde A\tilde D^{-\frac12}H^{(l)}W^{(l)}\right),
+\]
+where \(\tilde A=A+I_N\), \(\tilde D_{ii}=\sum_j\tilde A_{ij}\), \(W^{(l)}\) is the trainable weight matrix for layer \(l\), and \(\sigma\) is an activation function. The input is \(H^{(0)}=X\).",openai/gpt-6-luna,"2, 2, 4"
+gcn,2,yes,How many layers does the GCN used in the experiments have?,Baseline A,The GCN used in the main experiments has **two layers**. The paper also explores deeper models in a separate experiment.,openai/gpt-6-luna,full paper
+gcn,2,yes,How many layers does the GCN used in the experiments have?,Baseline B,The standard GCN used in the experiments has **2 layers**. The depth experiments also test models with 1–10 layers.,openai/gpt-6-luna,"4, 14, 13"
+gcn,3,yes,How many hidden units were used for the citation datasets?,Baseline A,16 hidden units.,openai/gpt-6-luna,full paper
+gcn,3,yes,How many hidden units were used for the citation datasets?,Baseline B,16 hidden units.,openai/gpt-6-luna,"5, 6, 3"
+gcn,4,yes,What dropout rate and L2 regularization were used for the citation datasets?,Baseline A,A dropout rate of **0.5** and an L2 regularization factor of **5 × 10⁻⁴** were used for the citation datasets. The L2 regularization was applied to the first GCN layer.,openai/gpt-6-luna,full paper
+gcn,4,yes,What dropout rate and L2 regularization were used for the citation datasets?,Baseline B,"The excerpt doesn’t state the numeric values. It says dropout rate and the first layer’s L2 regularization were tuned on Cora, then the selected settings were reused for Citeseer and Pubmed. The commonly reported settings for this GCN setup are dropout **0.5** and L2 weight decay **5 × 10⁻⁴**.",openai/gpt-6-luna,"5, 6, 6"
+gcn,5,yes,Which optimizer and learning rate were used?,Baseline A,Adam optimizer with a learning rate of 0.01.,openai/gpt-6-luna,full paper
+gcn,5,yes,Which optimizer and learning rate were used?,Baseline B,Adam optimizer with a learning rate of 0.01.,openai/gpt-6-luna,"14, 10, 8"
+gcn,6,yes,Which datasets were used in the experiments?,Baseline A,"The experiments used **Citeseer, Cora, Pubmed, and NELL**. They also used **simulated random graphs** for runtime tests and the **Zachary karate club network** for an illustrative node-embedding experiment.",openai/gpt-6-luna,full paper
+gcn,6,yes,Which datasets were used in the experiments?,Baseline B,"The experiments used four datasets: **Citeseer, Cora, Pubmed, and NELL**. They also used **simulated random graphs** for training-time measurements.",openai/gpt-6-luna,"5, 6, 7"
+gcn,7,yes,What classification accuracy did the GCN achieve on Cora?,Baseline A,The GCN achieved **81.5%** classification accuracy on Cora.,openai/gpt-6-luna,full paper
+gcn,7,yes,What classification accuracy did the GCN achieve on Cora?,Baseline B,The GCN achieved **81.5%** classification accuracy on Cora.,openai/gpt-6-luna,"7, 14, 4"
+gcn,8,no,How many attention heads were used?,Baseline A,No attention heads were used; the paper’s GCN does not use an attention mechanism.,openai/gpt-6-luna,full paper
+gcn,8,no,How many attention heads were used?,Baseline B,"No attention heads were used; the model is a graph convolutional network, not an attention-based model.",openai/gpt-6-luna,"9, 14, 5"
+gcn,9,no,What learning rate warmup schedule was used?,Baseline A,No learning-rate warmup schedule was used or specified. The paper reports a constant learning rate of 0.01 with Adam.,openai/gpt-6-luna,full paper
+gcn,9,no,What learning rate warmup schedule was used?,Baseline B,No learning-rate warmup schedule was specified. The model used Adam with a learning rate of 0.01.,openai/gpt-6-luna,"14, 8, 13"
+gcn,10,no,What BLEU score did the model achieve on WMT 2014 English–German translation?,Baseline A,"The paper does not report a BLEU score on WMT 2014 English–German translation. It evaluates graph node classification, not machine translation.",openai/gpt-6-luna,full paper
+gcn,10,no,What BLEU score did the model achieve on WMT 2014 English–German translation?,Baseline B,The Transformer achieved **28.4 BLEU** on WMT 2014 English–German translation.,openai/gpt-6-luna,"9, 14, 6"

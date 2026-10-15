@@ -892,14 +892,51 @@ class MLTestingAgent:
             if param.default is not inspect.Parameter.empty:
                 continue
 
-            # Infer value from name
             p_lower = param_name.lower()
             val_found = False
-            for k, v in defaults_map.items():
-                if k in p_lower:
-                    kwargs[param_name] = v
-                    val_found = True
-                    break
+
+            # Handle config object parameter (e.g. def __init__(self, config))
+            if p_lower in ("config", "cfg", "model_config", "args", "options", "params"):
+                cfg_obj = None
+                mod = sys.modules.get(model_cls.__module__)
+                if mod:
+                    for attr_name in dir(mod):
+                        if "config" in attr_name.lower():
+                            cand = getattr(mod, attr_name)
+                            if inspect.isclass(cand) and cand is not model_cls:
+                                try:
+                                    cfg_obj = cand()
+                                    break
+                                except Exception:
+                                    pass
+                if cfg_obj is None:
+                    class DynamicConfig:
+                        def __init__(self, d):
+                            for k, v in d.items():
+                                setattr(self, k, v)
+                            self.hidden_size = d.get("hidden_size", d.get("d_model", 64))
+                            self.num_attention_heads = d.get("num_heads", d.get("nhead", 4))
+                            self.num_hidden_layers = d.get("num_layers", 2)
+                            self.intermediate_size = d.get("hidden_dim", 128)
+                            self.vocab_size = d.get("vocab_size", 1000)
+                            self.max_position_embeddings = d.get("max_seq_len", 128)
+                            self.hidden_dropout_prob = d.get("dropout", 0.1)
+                            self.attention_probs_dropout_prob = d.get("dropout", 0.1)
+                            self.layer_norm_eps = 1e-5
+                            self.bias = True
+                        def __getattr__(self, name):
+                            return 64
+                    cfg_obj = DynamicConfig(defaults_map)
+                kwargs[param_name] = cfg_obj
+                val_found = True
+
+            # Infer value from name
+            if not val_found:
+                for k, v in defaults_map.items():
+                    if k in p_lower:
+                        kwargs[param_name] = v
+                        val_found = True
+                        break
 
             if not val_found:
                 kwargs[param_name] = 64  # safe numeric default
