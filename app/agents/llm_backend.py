@@ -15,6 +15,11 @@ import logging
 import os
 import urllib.request
 import urllib.error
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 
 logger = logging.getLogger(__name__)
 
@@ -32,7 +37,7 @@ HF_MODEL_ID: str = os.getenv("HF_MODEL_ID", "Qwen/Qwen2.5-Coder-32B-Instruct")
 HF_TOKEN: str | None = os.getenv("HF_TOKEN")
 
 # Generation parameters
-_MAX_NEW_TOKENS = int(os.getenv("HF_MAX_TOKENS", "8192"))
+_MAX_NEW_TOKENS = int(os.getenv("HF_MAX_TOKENS", "4096"))
 _TEMPERATURE = float(os.getenv("HF_TEMPERATURE", "0.15"))
 _TOP_P = float(os.getenv("HF_TOP_P", "0.9"))
 
@@ -66,6 +71,7 @@ def call_openrouter(prompt: str) -> str | None:
         "Authorization": f"Bearer {api_key}",
         "HTTP-Referer": "https://github.com/hallucination-control-framework",
         "X-Title": "Hallucination Control Framework",
+        "User-Agent": "SentraAI/1.0 (Windows NT 10.0; Win64; x64)",
     }
 
     for sweep in range(2):                      # go through the whole list twice
@@ -76,7 +82,7 @@ def call_openrouter(prompt: str) -> str | None:
                     {"role": "system", "content": _SYSTEM_PROMPT},
                     {"role": "user", "content": prompt},
                 ],
-                "max_tokens": _MAX_NEW_TOKENS,
+                "max_tokens": min(_MAX_NEW_TOKENS, 4096),
                 "temperature": _TEMPERATURE,
                 "top_p": _TOP_P,
             }).encode("utf-8")
