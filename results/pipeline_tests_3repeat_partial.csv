@@ -1,0 +1,214 @@
+paper,run,system,test_id,name,passed,ms,error
+transformer,1,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,4.4,
+transformer,1,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,1,SENTRA-AI,TEST-03,Model Instantiation,1,690.0,
+transformer,1,SENTRA-AI,TEST-04,Forward Pass Execution,0,57.0,"Forward pass raised an exception: Transformer.forward() missing 1 required positional argument: 'tgt'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Pyt"
+transformer,1,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,TEST-07,Variable Batch Size Support,0,633.7,Failed variable batch test: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,1,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,559.2,Optimizer step test failed: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,1,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+transformer,1,Single-prompt,TEST-01,Syntax & AST Code Structure,1,5.6,
+transformer,1,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,1,Single-prompt,TEST-03,Model Instantiation,1,161.2,
+transformer,1,Single-prompt,TEST-04,Forward Pass Execution,0,103.3,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line "
+transformer,1,Single-prompt,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,1,Single-prompt,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,1,Single-prompt,TEST-07,Variable Batch Size Support,0,98.3,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,1,Single-prompt,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,1,Single-prompt,TEST-09,Optimizer Step & Weight Update,0,331.9,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,1,Single-prompt,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+transformer,2,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,12.1,
+transformer,2,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,2,SENTRA-AI,TEST-03,Model Instantiation,1,2.2,
+transformer,2,SENTRA-AI,TEST-04,Forward Pass Execution,1,39.2,
+transformer,2,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,1,0.1,
+transformer,2,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),1,13.7,
+transformer,2,SENTRA-AI,TEST-07,Variable Batch Size Support,1,30.2,
+transformer,2,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,1,27.2,
+transformer,2,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,1,12.3,
+transformer,2,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,1,9.8,
+transformer,2,Single-prompt,TEST-01,Syntax & AST Code Structure,1,8.8,
+transformer,2,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,2,Single-prompt,TEST-03,Model Instantiation,1,746.2,
+transformer,2,Single-prompt,TEST-04,Forward Pass Execution,0,0.3,"Forward pass raised an exception: Transformer.forward() missing 1 required positional argument: 'tgt'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Pyt"
+transformer,2,Single-prompt,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,TEST-07,Variable Batch Size Support,0,733.6,Failed variable batch test: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,2,Single-prompt,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,TEST-09,Optimizer Step & Weight Update,0,695.6,Optimizer step test failed: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,2,Single-prompt,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+transformer,3,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,6.5,
+transformer,3,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,3,SENTRA-AI,TEST-03,Model Instantiation,1,2.7,
+transformer,3,SENTRA-AI,TEST-04,Forward Pass Execution,0,4.1,"Forward pass raised an exception: name 'F_relu' is not defined
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\mo"
+transformer,3,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,3,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,3,SENTRA-AI,TEST-07,Variable Batch Size Support,0,3.1,Failed variable batch test: name 'F_relu' is not defined
+transformer,3,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,3,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,2.8,Optimizer step test failed: name 'F_relu' is not defined
+transformer,3,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+transformer,3,Single-prompt,TEST-01,Syntax & AST Code Structure,1,6.0,
+transformer,3,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,3,Single-prompt,TEST-03,Model Instantiation,1,750.7,
+transformer,3,Single-prompt,TEST-04,Forward Pass Execution,0,0.2,"Forward pass raised an exception: Transformer.forward() missing 1 required positional argument: 'tgt'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Pyt"
+transformer,3,Single-prompt,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,3,Single-prompt,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,3,Single-prompt,TEST-07,Variable Batch Size Support,0,774.5,Failed variable batch test: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,3,Single-prompt,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,3,Single-prompt,TEST-09,Optimizer Step & Weight Update,0,687.4,Optimizer step test failed: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,3,Single-prompt,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+resnet,1,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,4.4,
+resnet,1,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+resnet,1,SENTRA-AI,TEST-03,Model Instantiation,1,14.8,
+resnet,1,SENTRA-AI,TEST-04,Forward Pass Execution,0,26.5,"Forward pass raised an exception: Given groups=1, weight of size [256, 64, 1, 1], expected input[2, 3, 32, 32] to have 64 channels, but got 3 channels instead
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = ins"
+resnet,1,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+resnet,1,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+resnet,1,SENTRA-AI,TEST-07,Variable Batch Size Support,0,4.7,"Failed variable batch test: Given groups=1, weight of size [256, 64, 1, 1], expected input[1, 3, 32, 32] to have 64 channels, but got 3 channels instead"
+resnet,1,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+resnet,1,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,5.1,"Optimizer step test failed: Given groups=1, weight of size [256, 64, 1, 1], expected input[2, 3, 32, 32] to have 64 channels, but got 3 channels instead"
+resnet,1,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+resnet,1,Single-prompt,TEST-01,Syntax & AST Code Structure,1,5.4,
+resnet,1,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+resnet,1,Single-prompt,TEST-03,Model Instantiation,0,3.3,"Failed to instantiate model ResNet: 'int' object is not subscriptable
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 226, in _test_03_model_instantiation
+    instance = self._instantiate_model(model_cls, specs)
+  File ""D:\SENTRA AI\app\testing\ml_testi"
+resnet,1,Single-prompt,TEST-04,ML Test Case 04,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,1,Single-prompt,TEST-05,ML Test Case 05,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,1,Single-prompt,TEST-06,ML Test Case 06,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,1,Single-prompt,TEST-07,ML Test Case 07,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,1,Single-prompt,TEST-08,ML Test Case 08,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,1,Single-prompt,TEST-09,ML Test Case 09,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,1,Single-prompt,TEST-10,ML Test Case 10,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,7.3,
+resnet,2,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+resnet,2,SENTRA-AI,TEST-03,Model Instantiation,1,6.3,
+resnet,2,SENTRA-AI,TEST-04,Forward Pass Execution,0,107.6,"Forward pass raised an exception: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LE"
+resnet,2,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.1,Skipped: Forward pass output was None.
+resnet,2,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+resnet,2,SENTRA-AI,TEST-07,Variable Batch Size Support,0,22.0,Failed variable batch test: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+resnet,2,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+resnet,2,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,13.5,Optimizer step test failed: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+resnet,2,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+resnet,2,Single-prompt,TEST-01,Syntax & AST Code Structure,1,4.8,
+resnet,2,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+resnet,2,Single-prompt,TEST-03,Model Instantiation,0,6.8,"Failed to instantiate model ResNet: 'int' object is not subscriptable
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 226, in _test_03_model_instantiation
+    instance = self._instantiate_model(model_cls, specs)
+  File ""D:\SENTRA AI\app\testing\ml_testi"
+resnet,2,Single-prompt,TEST-04,ML Test Case 04,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,Single-prompt,TEST-05,ML Test Case 05,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,Single-prompt,TEST-06,ML Test Case 06,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,Single-prompt,TEST-07,ML Test Case 07,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,Single-prompt,TEST-08,ML Test Case 08,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,Single-prompt,TEST-09,ML Test Case 09,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,2,Single-prompt,TEST-10,ML Test Case 10,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,7.5,
+resnet,3,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+resnet,3,SENTRA-AI,TEST-03,Model Instantiation,1,4.4,
+resnet,3,SENTRA-AI,TEST-04,Forward Pass Execution,0,16.5,"Forward pass raised an exception: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LE"
+resnet,3,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+resnet,3,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+resnet,3,SENTRA-AI,TEST-07,Variable Batch Size Support,0,16.6,Failed variable batch test: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+resnet,3,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+resnet,3,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,16.8,Optimizer step test failed: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+resnet,3,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+resnet,3,Single-prompt,TEST-01,Syntax & AST Code Structure,1,4.7,
+resnet,3,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+resnet,3,Single-prompt,TEST-03,Model Instantiation,0,3.2,"Failed to instantiate model ResNetCIFAR: 'int' object is not subscriptable
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 226, in _test_03_model_instantiation
+    instance = self._instantiate_model(model_cls, specs)
+  File ""D:\SENTRA AI\app\testing\ml_"
+resnet,3,Single-prompt,TEST-04,ML Test Case 04,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,Single-prompt,TEST-05,ML Test Case 05,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,Single-prompt,TEST-06,ML Test Case 06,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,Single-prompt,TEST-07,ML Test Case 07,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,Single-prompt,TEST-08,ML Test Case 08,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,Single-prompt,TEST-09,ML Test Case 09,0,0.0,Skipped: Model instantiation failed in TEST-03.
+resnet,3,Single-prompt,TEST-10,ML Test Case 10,0,0.0,Skipped: Model instantiation failed in TEST-03.
+gcn,1,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,11.9,
+gcn,1,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+gcn,1,SENTRA-AI,TEST-03,Model Instantiation,1,1.9,
+gcn,1,SENTRA-AI,TEST-04,Forward Pass Execution,0,0.4,"Forward pass raised an exception: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roamin"
+gcn,1,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+gcn,1,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+gcn,1,SENTRA-AI,TEST-07,Variable Batch Size Support,0,0.5,Failed variable batch test: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+gcn,1,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+gcn,1,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,0.5,Optimizer step test failed: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+gcn,1,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+gcn,1,Single-prompt,TEST-01,Syntax & AST Code Structure,1,7.4,
+gcn,1,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+gcn,1,Single-prompt,TEST-03,Model Instantiation,1,1.2,
+gcn,1,Single-prompt,TEST-04,Forward Pass Execution,0,0.3,"Forward pass raised an exception: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roamin"
+gcn,1,Single-prompt,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+gcn,1,Single-prompt,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+gcn,1,Single-prompt,TEST-07,Variable Batch Size Support,0,1.1,Failed variable batch test: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+gcn,1,Single-prompt,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+gcn,1,Single-prompt,TEST-09,Optimizer Step & Weight Update,0,0.7,Optimizer step test failed: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+gcn,1,Single-prompt,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+gcn,2,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,5.4,
+gcn,2,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+gcn,2,SENTRA-AI,TEST-03,Model Instantiation,1,0.9,
+gcn,2,SENTRA-AI,TEST-04,Forward Pass Execution,0,0.5,"Forward pass raised an exception: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roamin"
+gcn,2,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+gcn,2,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+gcn,2,SENTRA-AI,TEST-07,Variable Batch Size Support,0,0.7,Failed variable batch test: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+gcn,2,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+gcn,2,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,0.5,Optimizer step test failed: GraphConvolution.forward() missing 1 required positional argument: 'adj'
+gcn,2,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.
+gcn,2,Single-prompt,TEST-01,Syntax & AST Code Structure,0,3.8,Syntax error in 'model.py' at line 59: invalid syntax
+gcn,2,Single-prompt,TEST-02,ML Test Case 02,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-03,ML Test Case 03,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-04,ML Test Case 04,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-05,ML Test Case 05,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-06,ML Test Case 06,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-07,ML Test Case 07,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-08,ML Test Case 08,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-09,ML Test Case 09,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+gcn,2,Single-prompt,TEST-10,ML Test Case 10,0,0.0,Skipped: Code syntax parsing failed in TEST-01.

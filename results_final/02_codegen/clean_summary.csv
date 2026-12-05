@@ -1,0 +1,17 @@
+phase,metric,value,evidence,status
+B,completed_project_rows,6,results/pipeline_results_orig.csv,partial; no new model calls made
+B,target_project_count,27,3 papers x 3 runs x 3 systems,requested scope
+B,saved_project_coverage,6/27,clean_projects.csv,partial
+C,same_project_comparisons,6,clean_tests.csv,partial; only interrupted-run projects exist
+C,projects_with_changed_pass_count,2,clean_tests.csv,computed from current and backup harness results
+C,current_harness_test_passes,27,results/pipeline_tests_orig_currentharness.csv,saved partial tests
+C,backup_harness_test_passes,15,clean_tests.csv,"same saved code, available projects"
+C,backup_harness_test_count,60,clean_tests.csv,"same saved code, available projects"
+D,historical_run1_passes,10,results/pipeline_tests_3repeat.csv,source result
+D,current_no_specs_retest_passes,3,clean_tests.csv,original specs unavailable
+D,original_specs_available,false,pipeline_runs\transformer\run1\sentra,no reconstruction attempted
+E,saved_vit_unresolved_runs,3,results/pipeline_results_newpapers.csv,reason and unresolved fields not recorded
+E,available_original_sentra_runs,2,results/pipeline_results_orig.csv,partial run only
+F,requested_annotator_workbooks_available,false,results/*LABELED_by_claude.xlsx,agreement not computed
+G,hyperparameter_values_matched,18,clean_hparam_check.csv,available projects only
+G,hyperparameter_values_checked,30,clean_hparam_check.csv,available projects only

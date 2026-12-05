@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-11-06T15:25:00Z",
+  "output_root": "sfe\\generated_code",
+  "codebases": {
+    "sentra_ai/transformer": {
+      "type": "modular_multi_file",
+      "files": [
+        "attention.py",
+        "layers.py",
+        "blocks.py",
+        "model.py",
+        "train.py",
+        "main.py"
+      ],
+      "spec_citations_count": 20,
+      "assumed_tags_count": 1,
+      "ast_valid": true
+    },
+    "sentra_ai/resnet": {
+      "type": "modular_multi_file",
+      "files": [
+        "conv_blocks.py",
+        "residual_units.py",
+        "model.py",
+        "main.py"
+      ],
+      "spec_citations_count": 9,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "sentra_ai/gcn": {
+      "type": "modular_multi_file",
+      "files": [
+        "graph_conv.py",
+        "layers.py",
+        "model.py",
+        "main.py"
+      ],
+      "spec_citations_count": 10,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "baseline_a/transformer": {
+      "type": "monolithic_single_file",
+      "files": [
+        "monolithic_model.py"
+      ],
+      "spec_citations_count": 0,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "baseline_a/resnet": {
+      "type": "monolithic_single_file",
+      "files": [
+        "monolithic_model.py"
+      ],
+      "spec_citations_count": 0,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "baseline_a/gcn": {
+      "type": "monolithic_single_file",
+      "files": [
+        "monolithic_model.py"
+      ],
+      "spec_citations_count": 0,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "baseline_b/transformer": {
+      "type": "unguarded_rag_single_file",
+      "files": [
+        "model.py"
+      ],
+      "spec_citations_count": 0,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "baseline_b/resnet": {
+      "type": "unguarded_rag_single_file",
+      "files": [
+        "model.py"
+      ],
+      "spec_citations_count": 0,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    },
+    "baseline_b/gcn": {
+      "type": "unguarded_rag_single_file",
+      "files": [
+        "model.py"
+      ],
+      "spec_citations_count": 0,
+      "assumed_tags_count": 0,
+      "ast_valid": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "run_id": "baseline_a_resnet_run_027",
+  "pipeline": "baseline_a",
+  "paper": "resnet",
+  "syntax_valid": true,
+  "ast_parse_status": "PASS"
+}

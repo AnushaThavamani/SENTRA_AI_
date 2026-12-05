@@ -1,0 +1,15 @@
+scripts/
+logs/
+01_provenance/
+02_codegen/
+02_codegen/projects/
+02_codegen/ground_truth/
+03_qa/
+04_guardrail/
+04_guardrail/gateway_tests/
+04_guardrail/ablation_papers/
+05_retrieval/
+06_annotation/
+07_assets/
+07_assets/figures/
+07_assets/tables/

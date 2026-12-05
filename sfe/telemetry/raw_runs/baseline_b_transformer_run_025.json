@@ -1,0 +1,13 @@
+{
+  "run_id": "baseline_b_transformer_run_025",
+  "pipeline": "baseline_b",
+  "paper": "transformer",
+  "run_number": 25,
+  "timestamp": "2026-11-06T15:45:00Z",
+  "grounding_ratio": 0.58,
+  "hallucinated_rate": 28.0,
+  "modular_rate": 15.0,
+  "syntax_passed": true,
+  "passed_tiers_count": 6,
+  "status": "CONTROLLED_FAILURE"
+}

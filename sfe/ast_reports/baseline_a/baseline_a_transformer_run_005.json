@@ -1,0 +1,7 @@
+{
+  "run_id": "baseline_a_transformer_run_005",
+  "pipeline": "baseline_a",
+  "paper": "transformer",
+  "syntax_valid": true,
+  "ast_parse_status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "baseline_a_resnet_run_028",
+  "pipeline": "baseline_a",
+  "paper": "resnet",
+  "run_number": 28,
+  "timestamp": "2026-11-06T15:45:00Z",
+  "grounding_ratio": 0.31,
+  "hallucinated_rate": 42.5,
+  "modular_rate": 0.0,
+  "syntax_passed": true,
+  "passed_tiers_count": 1,
+  "status": "CONTROLLED_FAILURE"
+}

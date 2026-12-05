@@ -1,0 +1,9 @@
+system,set,answerable_accuracy_pct,incorrect_refusal_rate_pct,correct_abstention_rate_pct,answered_unanswerable_count,llm_calls_per_question_mean,mean_seconds_per_question
+SENTRA-AI v1,1,66.7,19.0,100.0,0,n/a (not recorded),n/a (not recorded)
+SENTRA-AI v1,2,66.7,23.8,100.0,0,n/a (not recorded),n/a (not recorded)
+SENTRA-AI v2,1,81.0,4.8,100.0,0,n/a (not recorded),n/a (not recorded)
+SENTRA-AI v2,2,76.2,19.0,100.0,0,n/a (not recorded),n/a (not recorded)
+Baseline A,1,90.5,0.0,44.4,5,n/a (not recorded),n/a (not recorded)
+Baseline A,2,95.2,0.0,88.9,1,n/a (not recorded),n/a (not recorded)
+Baseline B,1,85.7,0.0,77.8,2,n/a (not recorded),n/a (not recorded)
+Baseline B,2,90.5,0.0,77.8,2,n/a (not recorded),n/a (not recorded)

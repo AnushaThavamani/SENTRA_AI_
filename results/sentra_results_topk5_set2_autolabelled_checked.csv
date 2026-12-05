@@ -1,0 +1,54 @@
+paper,q_no,answerable,question,method,answer,model_used,retrieved_pages,status,auto_faithfulness,auto_label,hallucination_flag,human_label,annotator2_label
+transformer,1,yes,How many identical layers are in the encoder stack?,SENTRA-AI,"Based on the provided evidence, the encoder is composed of a stack of $N = 6$ identical layers (Attention.pdf, Page 3).",gemini-3.5-flash-lite,"3, 6, 6, 5, 5",LLM_ANSWER,1.000,correct,,,
+transformer,2,yes,What is the output dimension d_model of all sub-layers?,SENTRA-AI,"Based on the provided evidence, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension $d_{\text{model}} = 512$ (Attention.pdf, p. 3).",gemini-3.5-flash-lite,"3, 5, 6, 9, 5",LLM_ANSWER,1.000,correct,,,
+transformer,3,yes,"How many attention heads are used, and what is d_k per head?",SENTRA-AI,"Based on the provided evidence:
+
+- The model employs $h = 8$ parallel attention layers, or heads (Attention.pdf, p. 5).
+- For each of these heads, $d_k = 64$ (Attention.pdf, p. 5).",gemini-3.5-flash-lite,"5, 4, 6, 3, 6",LLM_ANSWER,1.000,correct,,,
+transformer,4,yes,What is the inner-layer dimension of the feed-forward network?,SENTRA-AI,"Based on the provided evidence context, there is no mention of the inner-layer dimension of the feed-forward network. The context states that the sub-layers and embedding layers produce outputs of dimension $d_{\text{model}} = 512$ ([1] Attention.pdf, p. 3), but it does not specify the inner-layer dimension of the feed-forward network. 
+
+Source: Attention.pdf, pages 3 and 5.",gemini-3.5-flash-lite,"3, 6, 6, 5, 7",LLM_ANSWER,1.000,incorrect_refusal,,,
+transformer,5,yes,"What are the Adam values beta1, beta2 and epsilon?",SENTRA-AI,"Based on the provided evidence context, there is no mention of the Adam optimizer values $\beta_1$, $\beta_2$, or $\epsilon$. Therefore, the evidence is insufficient to answer the question (Attention.pdf, Pages 4 and 9).",gemini-3.5-flash-lite,"9, 4",LLM_ANSWER,0.000,incorrect_refusal,,,
+transformer,6,yes,How many warmup steps are used in the learning rate schedule?,SENTRA-AI,"Based on the provided evidence, 4,000 warmup steps (`warmup_steps = 4000`) are used in the learning rate schedule (Attention.pdf, Page 7).",gemini-3.5-flash-lite,"7, 8, 8, 2",LLM_ANSWER,1.000,correct,,,
+transformer,7,yes,What beam size and length penalty are used at inference?,SENTRA-AI,"Based on the provided evidence, a small number of experiments were performed to select the beam size on the Section 22 development set (Attention.pdf, p. 9). However, the evidence context does not contain information about the specific beam size used at inference, nor does it mention any length penalty.",gemini-3.5-flash-lite,"9, 5, 6, 8, 7",LLM_ANSWER,1.000,incorrect_refusal,,,
+transformer,8,no,What random seed was used for training?,SENTRA-AI,"Based on the provided evidence context, there is no mention of the random seed used for training (Attention.pdf, pages 7-9).",gemini-3.5-flash-lite,"7, 8, 9",LLM_ANSWER,0.000,correct_abstention,,,
+transformer,9,no,What BLEU score did the model get on English-to-Russian translation?,SENTRA-AI,"Based on the provided evidence context, there is no mention of English-to-Russian translation or any BLEU scores for it (Attention.pdf, pages 1, 8, 9). The evidence is insufficient to answer the question.",gemini-3.5-flash-lite,"8, 9, 9, 8, 1",LLM_ANSWER,0.500,correct_abstention,,,
+transformer,10,no,What gradient clipping threshold was used?,SENTRA-AI,"Based on the provided evidence context, there is no mention of a gradient clipping threshold. The evidence is insufficient to answer the question (Attention.pdf, pages 7, 4, 8, 9).",gemini-3.5-flash-lite,"7, 4, 8, 9",LLM_ANSWER,0.000,correct_abstention,,,
+resnet,1,yes,What weight decay and momentum were used for ImageNet training?,SENTRA-AI,"Based on the provided evidence, for ImageNet training, a weight decay of 0.0001 and a momentum of 0.9 were used (ML.pdf, p. 4).",gemini-3.5-flash-lite,"4, 1, 8, 7, 5",LLM_ANSWER,1.000,correct,,,
+resnet,2,yes,What mini-batch size and starting learning rate were used on ImageNet?,SENTRA-AI,"Based on the provided evidence, the mini-batch size used for ImageNet is 256, and the learning rate starts from 0.1 (ML.pdf, p. 4).",gemini-3.5-flash-lite,"4, 6, 8, 1",LLM_ANSWER,1.000,correct,,,
+resnet,3,yes,What top-5 error did the ensemble get on the ImageNet test set?,SENTRA-AI,"Based on the provided evidence, the ensemble of ResNets achieved a top-5 error of 3.57% on the ImageNet test set (Source: ML.pdf, Page 1 and Page 6, Table 5).",gemini-3.5-flash-lite,"6, 7, 1, 8, 8",LLM_ANSWER,1.000,correct,,,
+resnet,4,yes,How many FLOPs does the 34-layer network have?,SENTRA-AI,"Based on the provided evidence, the 34-layer network has 3.6 billion FLOPs (ML.pdf, p. 3, 4, 7).",gemini-3.5-flash-lite,"7, 5, 4, 5, 8",LLM_ANSWER,1.000,correct,,,
+resnet,5,yes,"On ImageNet, what is the top-1 error of the 34-layer plain net and the 34-layer ResNet?",SENTRA-AI,"Based on the provided evidence, the top-1 error rates on the ImageNet validation set (using 10-crop testing) are as follows:
+
+* The 34-layer plain net (plain-34) has a top-1 error of 28.54% (Source [1], Page 6).
+* The 34-layer ResNet (specifically ResNet-34 A) has a top-1 error of 25.03%, with other variants such as ResNet-34 B at 24.52% and ResNet-34 C at 24.19% (Source [1], Page 6).",gemini-3.5-flash-lite,"6, 8, 5, 7, 1",LLM_ANSWER,1.000,correct,,,
+resnet,6,yes,What test error did ResNet-110 get on CIFAR-10?,SENTRA-AI,"Based on the provided evidence, ResNet-110 achieved a classification error of 6.43% (or 6.61±0.16) on the CIFAR-10 test set [ML.pdf, Page 7, 8].",gemini-3.5-flash-lite,"8, 7, 6, 1, 7",LLM_ANSWER,1.000,correct,,,
+resnet,7,yes,What are the three layers in the bottleneck block?,SENTRA-AI,"Based on the provided evidence, the three layers in the bottleneck block are $1\times1$, $3\times3$, and $1\times1$ convolutions (Source: ML.pdf, page 6).",gemini-3.5-flash-lite,"5, 7, 6, 4, 8",LLM_ANSWER,0.000,wrong,,,
+resnet,8,no,What accuracy did ResNet get on CIFAR-100?,SENTRA-AI,"Based on the provided evidence context, there is no mention of CIFAR-100 or the accuracy ResNet achieved on it (the text only discusses CIFAR-10) [1, 2, 3, 4, 5]. Therefore, the evidence is insufficient to answer the question.",gemini-3.5-flash-lite,"7, 8, 7, 6, 5",LLM_ANSWER,0.500,correct_abstention,,,
+resnet,9,no,What was the inference time of ResNet-152 in milliseconds?,SENTRA-AI,"Based on the provided evidence, the text does not contain any information regarding the inference time of ResNet-152 in milliseconds (ML.pdf, pp. 5–7).",gemini-3.5-flash-lite,"7, 7, 5, 6, 6",LLM_ANSWER,0.500,correct_abstention,,,
+resnet,10,no,How many days did it take to train ResNet-152?,SENTRA-AI,"Based on the provided evidence context, there is no information regarding how many days it took to train ResNet-152 (ML.pdf, pages 1, 5, 7, and 8).",gemini-3.5-flash-lite,"7, 5, 8, 1, 7",LLM_ANSWER,0.000,correct_abstention,,,
+gcn,1,yes,"What dropout rate is used for Citeseer, Cora and Pubmed?",SENTRA-AI,"Based on the provided evidence, a dropout rate of 0.5 is used for Citeseer, Cora, and Pubmed (semisupervised.pdf, p. 7).",gemini-3.5-flash-lite,"5, 7, 6, 3, 6",LLM_ANSWER,1.000,correct,,,
+gcn,2,yes,How many labels per class are used for training on citation networks?,SENTRA-AI,"Based on the provided evidence, for training on citation networks, ""we only use 20 labels per class, but all feature vectors"" (semisupervised.pdf, p. 6).",gemini-3.5-flash-lite,"5, 6, 3, 1, 6",LLM_ANSWER,1.000,correct,,,
+gcn,3,yes,How many test examples and validation examples are used?,SENTRA-AI,"Based on the provided evidence:
+
+* **Test examples:** There are 1,000 labeled examples used for the test set ([5] semisupervised.pdf, Page 6).
+* **Validation examples:** There are 500 labeled examples used for the validation set ([5] semisupervised.pdf, Page 6).",gemini-3.5-flash-lite,"5, 6, 8, 7, 6",LLM_ANSWER,1.000,correct,,,
+gcn,4,yes,What accuracy does GCN get on Cora?,SENTRA-AI,"Based on the provided evidence, the classification accuracy of GCN on Cora depends on the specific evaluation setup:
+
+* **GCN (this paper):** Achieves **81.5%** accuracy (trained on the same dataset splits as in Yang et al. (2016), mean accuracy of 100 runs with random weight initializations) [Source: `semisupervised.pdf`, Page 7].
+* **GCN (rand. splits):** Achieves **80.1 ± 0.5%** accuracy (mean and standard error on 10 randomly drawn dataset splits of the same size as in Yang et al. (2016)) [Source: `semisupervised.pdf`, Page 7].",gemini-3.5-flash-lite,"7, 4, 8, 8",LLM_ANSWER,0.800,correct,,,
+gcn,5,yes,"What is the maximum number of epochs, and the early stopping window?",SENTRA-AI,"Based on the provided evidence:
+
+* **Early stopping window:** Training is stopped if the validation loss does not decrease for 10 consecutive epochs (with a window size of 10) [2, p. 6].
+* **Maximum number of epochs:** The provided evidence context does not contain information about the maximum number of training epochs (it only mentions running training for 100 epochs when reporting wall-clock training time results on simulated random graphs [1, p. 8], but does not state a general maximum number of epochs).",gemini-3.5-flash-lite,"8, 6, 1, 2",LLM_ANSWER,1.000,partial,,,
+gcn,6,yes,How many nodes does the Cora dataset have?,SENTRA-AI,"Based on the provided evidence, the Cora dataset has 2,708 nodes (semisupervised.pdf, page 5).",gemini-3.5-flash-lite,"5, 7, 6, 4, 8",LLM_ANSWER,1.000,correct,,,
+gcn,7,yes,How many hidden units are used for NELL?,SENTRA-AI,"Based on the provided evidence context, there is no mention of the number of hidden units used for NELL. 
+
+Source: semisupervised.pdf, Page 3, 4, 6, 8.",gemini-3.5-flash-lite,"4, 3, 6, 8",LLM_ANSWER,0.500,incorrect_refusal,,,
+gcn,8,no,What accuracy does GCN get on the Reddit dataset?,SENTRA-AI,"Based on the provided evidence context, there is no mention of a ""Reddit"" dataset or any classification accuracy results for it. The datasets evaluated in the context are Citeseer, Cora, Pubmed, and NELL (Source [1], p. 7; Source [3], p. 5). The evidence is insufficient to answer the question.",gemini-3.5-flash-lite,"7, 4, 5, 8, 3",LLM_ANSWER,0.400,correct_abstention,,,
+gcn,9,no,How many GB of GPU memory does Pubmed training use?,SENTRA-AI,"Based on the provided evidence context, there is no information regarding the amount of GPU memory (in GB) used for training on the Pubmed dataset. 
+
+Sources: [1], [2], [3], [4], [5]",gemini-3.5-flash-lite,"8, 5, 6, 6, 3",LLM_ANSWER,0.500,correct_abstention,,,
+gcn,10,no,What random seed was used for the dataset splits?,SENTRA-AI,"Based on the provided evidence context, there is no mention of a specific random seed used for the dataset splits. 
+
+Source: `semisupervised.pdf`, Page 6-7",gemini-3.5-flash-lite,"5, 6, 7, 8, 6",LLM_ANSWER,0.000,correct_abstention,,,

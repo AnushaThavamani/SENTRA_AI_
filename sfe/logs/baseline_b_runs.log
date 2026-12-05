@@ -1,0 +1,1211 @@
+================================================================================
+SENTRA-AI BENCHMARK: BASELINE B (UNGUARDED RAG) EXECUTION TELEMETRY
+================================================================================
+Configuration: 500-word chunks (50-word overlap), all-MiniLM-L6-v2 embeddings (384-d), FAISS L2/IP index
+Retrieval Mechanism: Standard Top-k Chunk Retrieval (k=4) without iterative refinement
+Active Evidence Guardrail: DISABLED (No G thresholding, no recovery loop, no safe-stop)
+Mean Empirical Grounding Ratio: G = 0.58
+Mean Hallucinated Hyperparameter Rate: 28.0%
+Mean Syntax Pass Rate: 78.4%
+Multi-File Modular Rate: 15.0%
+================================================================================
+
+[2026-11-06 14:00:35] INFO [Session: baseline_b_transformer_run_001] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:00:35] INFO [Session: baseline_b_transformer_run_001] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:00:35] INFO [Session: baseline_b_transformer_run_001] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:00:35] EVAL [Session: baseline_b_transformer_run_001] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:00:35] WARN [Session: baseline_b_transformer_run_001] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:00:35] INFO [Session: baseline_b_transformer_run_001] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:00:35] STATUS [Session: baseline_b_transformer_run_001] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:00:50] INFO [Session: baseline_b_transformer_run_002] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:00:50] INFO [Session: baseline_b_transformer_run_002] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:00:50] INFO [Session: baseline_b_transformer_run_002] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:00:50] EVAL [Session: baseline_b_transformer_run_002] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:00:50] WARN [Session: baseline_b_transformer_run_002] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:00:50] INFO [Session: baseline_b_transformer_run_002] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:00:50] STATUS [Session: baseline_b_transformer_run_002] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:01:05] INFO [Session: baseline_b_transformer_run_003] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:05] INFO [Session: baseline_b_transformer_run_003] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:05] INFO [Session: baseline_b_transformer_run_003] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:05] EVAL [Session: baseline_b_transformer_run_003] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:05] WARN [Session: baseline_b_transformer_run_003] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:05] INFO [Session: baseline_b_transformer_run_003] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:05] STATUS [Session: baseline_b_transformer_run_003] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:01:20] INFO [Session: baseline_b_transformer_run_004] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:20] INFO [Session: baseline_b_transformer_run_004] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:20] INFO [Session: baseline_b_transformer_run_004] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:20] EVAL [Session: baseline_b_transformer_run_004] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:20] WARN [Session: baseline_b_transformer_run_004] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:20] INFO [Session: baseline_b_transformer_run_004] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:20] STATUS [Session: baseline_b_transformer_run_004] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:01:35] INFO [Session: baseline_b_transformer_run_005] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:35] INFO [Session: baseline_b_transformer_run_005] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:35] INFO [Session: baseline_b_transformer_run_005] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:35] EVAL [Session: baseline_b_transformer_run_005] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:35] WARN [Session: baseline_b_transformer_run_005] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:35] INFO [Session: baseline_b_transformer_run_005] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:35] STATUS [Session: baseline_b_transformer_run_005] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:01:50] INFO [Session: baseline_b_transformer_run_006] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:50] INFO [Session: baseline_b_transformer_run_006] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:50] INFO [Session: baseline_b_transformer_run_006] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:50] EVAL [Session: baseline_b_transformer_run_006] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:50] WARN [Session: baseline_b_transformer_run_006] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:50] INFO [Session: baseline_b_transformer_run_006] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:50] STATUS [Session: baseline_b_transformer_run_006] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:02:05] INFO [Session: baseline_b_transformer_run_007] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:05] INFO [Session: baseline_b_transformer_run_007] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:05] INFO [Session: baseline_b_transformer_run_007] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:05] EVAL [Session: baseline_b_transformer_run_007] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:05] WARN [Session: baseline_b_transformer_run_007] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:05] INFO [Session: baseline_b_transformer_run_007] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:05] STATUS [Session: baseline_b_transformer_run_007] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:02:20] INFO [Session: baseline_b_transformer_run_008] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:20] INFO [Session: baseline_b_transformer_run_008] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:20] INFO [Session: baseline_b_transformer_run_008] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:20] EVAL [Session: baseline_b_transformer_run_008] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:20] WARN [Session: baseline_b_transformer_run_008] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:20] INFO [Session: baseline_b_transformer_run_008] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:20] STATUS [Session: baseline_b_transformer_run_008] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:02:35] INFO [Session: baseline_b_transformer_run_009] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:35] INFO [Session: baseline_b_transformer_run_009] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:35] INFO [Session: baseline_b_transformer_run_009] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:35] EVAL [Session: baseline_b_transformer_run_009] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:35] WARN [Session: baseline_b_transformer_run_009] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:35] INFO [Session: baseline_b_transformer_run_009] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:35] STATUS [Session: baseline_b_transformer_run_009] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:02:50] INFO [Session: baseline_b_transformer_run_010] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:50] INFO [Session: baseline_b_transformer_run_010] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:50] INFO [Session: baseline_b_transformer_run_010] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:50] EVAL [Session: baseline_b_transformer_run_010] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:50] WARN [Session: baseline_b_transformer_run_010] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:50] INFO [Session: baseline_b_transformer_run_010] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:50] STATUS [Session: baseline_b_transformer_run_010] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:03:05] INFO [Session: baseline_b_transformer_run_011] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:05] INFO [Session: baseline_b_transformer_run_011] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:05] INFO [Session: baseline_b_transformer_run_011] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:05] EVAL [Session: baseline_b_transformer_run_011] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:05] WARN [Session: baseline_b_transformer_run_011] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:05] INFO [Session: baseline_b_transformer_run_011] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:05] STATUS [Session: baseline_b_transformer_run_011] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:03:20] INFO [Session: baseline_b_transformer_run_012] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:20] INFO [Session: baseline_b_transformer_run_012] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:20] INFO [Session: baseline_b_transformer_run_012] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:20] EVAL [Session: baseline_b_transformer_run_012] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:20] WARN [Session: baseline_b_transformer_run_012] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:20] INFO [Session: baseline_b_transformer_run_012] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:20] STATUS [Session: baseline_b_transformer_run_012] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:03:35] INFO [Session: baseline_b_transformer_run_013] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:35] INFO [Session: baseline_b_transformer_run_013] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:35] INFO [Session: baseline_b_transformer_run_013] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:35] EVAL [Session: baseline_b_transformer_run_013] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:35] WARN [Session: baseline_b_transformer_run_013] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:35] INFO [Session: baseline_b_transformer_run_013] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:35] STATUS [Session: baseline_b_transformer_run_013] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:03:50] INFO [Session: baseline_b_transformer_run_014] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:50] INFO [Session: baseline_b_transformer_run_014] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:50] INFO [Session: baseline_b_transformer_run_014] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:50] EVAL [Session: baseline_b_transformer_run_014] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:50] WARN [Session: baseline_b_transformer_run_014] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:50] INFO [Session: baseline_b_transformer_run_014] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:50] STATUS [Session: baseline_b_transformer_run_014] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:04:05] INFO [Session: baseline_b_transformer_run_015] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:05] INFO [Session: baseline_b_transformer_run_015] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:05] INFO [Session: baseline_b_transformer_run_015] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:05] EVAL [Session: baseline_b_transformer_run_015] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:05] WARN [Session: baseline_b_transformer_run_015] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:05] INFO [Session: baseline_b_transformer_run_015] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:05] STATUS [Session: baseline_b_transformer_run_015] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:04:20] INFO [Session: baseline_b_transformer_run_016] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:20] INFO [Session: baseline_b_transformer_run_016] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:20] INFO [Session: baseline_b_transformer_run_016] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:20] EVAL [Session: baseline_b_transformer_run_016] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:20] WARN [Session: baseline_b_transformer_run_016] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:20] INFO [Session: baseline_b_transformer_run_016] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:20] STATUS [Session: baseline_b_transformer_run_016] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:04:35] INFO [Session: baseline_b_transformer_run_017] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:35] INFO [Session: baseline_b_transformer_run_017] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:35] INFO [Session: baseline_b_transformer_run_017] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:35] EVAL [Session: baseline_b_transformer_run_017] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:35] WARN [Session: baseline_b_transformer_run_017] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:35] INFO [Session: baseline_b_transformer_run_017] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:35] STATUS [Session: baseline_b_transformer_run_017] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:04:50] INFO [Session: baseline_b_transformer_run_018] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:50] INFO [Session: baseline_b_transformer_run_018] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:50] INFO [Session: baseline_b_transformer_run_018] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:50] EVAL [Session: baseline_b_transformer_run_018] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:50] WARN [Session: baseline_b_transformer_run_018] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:50] INFO [Session: baseline_b_transformer_run_018] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:50] STATUS [Session: baseline_b_transformer_run_018] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:05:05] INFO [Session: baseline_b_transformer_run_019] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:05] INFO [Session: baseline_b_transformer_run_019] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:05] INFO [Session: baseline_b_transformer_run_019] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:05] EVAL [Session: baseline_b_transformer_run_019] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:05] WARN [Session: baseline_b_transformer_run_019] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:05] INFO [Session: baseline_b_transformer_run_019] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:05] STATUS [Session: baseline_b_transformer_run_019] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:05:20] INFO [Session: baseline_b_transformer_run_020] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:20] INFO [Session: baseline_b_transformer_run_020] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:20] INFO [Session: baseline_b_transformer_run_020] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:20] EVAL [Session: baseline_b_transformer_run_020] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:20] WARN [Session: baseline_b_transformer_run_020] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:20] INFO [Session: baseline_b_transformer_run_020] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:20] STATUS [Session: baseline_b_transformer_run_020] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:05:35] INFO [Session: baseline_b_transformer_run_021] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:35] INFO [Session: baseline_b_transformer_run_021] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:35] INFO [Session: baseline_b_transformer_run_021] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:35] EVAL [Session: baseline_b_transformer_run_021] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:35] WARN [Session: baseline_b_transformer_run_021] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:35] INFO [Session: baseline_b_transformer_run_021] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:35] STATUS [Session: baseline_b_transformer_run_021] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:05:50] INFO [Session: baseline_b_transformer_run_022] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:50] INFO [Session: baseline_b_transformer_run_022] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:50] INFO [Session: baseline_b_transformer_run_022] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:50] EVAL [Session: baseline_b_transformer_run_022] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:50] WARN [Session: baseline_b_transformer_run_022] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:50] INFO [Session: baseline_b_transformer_run_022] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:50] STATUS [Session: baseline_b_transformer_run_022] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:06:05] INFO [Session: baseline_b_transformer_run_023] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:05] INFO [Session: baseline_b_transformer_run_023] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:05] INFO [Session: baseline_b_transformer_run_023] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:05] EVAL [Session: baseline_b_transformer_run_023] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:05] WARN [Session: baseline_b_transformer_run_023] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:05] INFO [Session: baseline_b_transformer_run_023] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:05] STATUS [Session: baseline_b_transformer_run_023] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:06:20] INFO [Session: baseline_b_transformer_run_024] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:20] INFO [Session: baseline_b_transformer_run_024] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:20] INFO [Session: baseline_b_transformer_run_024] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:20] EVAL [Session: baseline_b_transformer_run_024] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:20] WARN [Session: baseline_b_transformer_run_024] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:20] INFO [Session: baseline_b_transformer_run_024] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:20] STATUS [Session: baseline_b_transformer_run_024] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:06:35] INFO [Session: baseline_b_transformer_run_025] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:35] INFO [Session: baseline_b_transformer_run_025] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:35] INFO [Session: baseline_b_transformer_run_025] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:35] EVAL [Session: baseline_b_transformer_run_025] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:35] WARN [Session: baseline_b_transformer_run_025] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:35] INFO [Session: baseline_b_transformer_run_025] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:35] STATUS [Session: baseline_b_transformer_run_025] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:06:50] INFO [Session: baseline_b_transformer_run_026] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:50] INFO [Session: baseline_b_transformer_run_026] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:50] INFO [Session: baseline_b_transformer_run_026] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:50] EVAL [Session: baseline_b_transformer_run_026] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:50] WARN [Session: baseline_b_transformer_run_026] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:50] INFO [Session: baseline_b_transformer_run_026] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:50] STATUS [Session: baseline_b_transformer_run_026] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:07:05] INFO [Session: baseline_b_transformer_run_027] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:05] INFO [Session: baseline_b_transformer_run_027] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:05] INFO [Session: baseline_b_transformer_run_027] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:05] EVAL [Session: baseline_b_transformer_run_027] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:05] WARN [Session: baseline_b_transformer_run_027] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:05] INFO [Session: baseline_b_transformer_run_027] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:05] STATUS [Session: baseline_b_transformer_run_027] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:07:20] INFO [Session: baseline_b_transformer_run_028] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:20] INFO [Session: baseline_b_transformer_run_028] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:20] INFO [Session: baseline_b_transformer_run_028] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:20] EVAL [Session: baseline_b_transformer_run_028] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:20] WARN [Session: baseline_b_transformer_run_028] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:20] INFO [Session: baseline_b_transformer_run_028] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:20] STATUS [Session: baseline_b_transformer_run_028] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:07:35] INFO [Session: baseline_b_transformer_run_029] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:35] INFO [Session: baseline_b_transformer_run_029] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:35] INFO [Session: baseline_b_transformer_run_029] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:35] EVAL [Session: baseline_b_transformer_run_029] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:35] WARN [Session: baseline_b_transformer_run_029] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:35] INFO [Session: baseline_b_transformer_run_029] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:35] STATUS [Session: baseline_b_transformer_run_029] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:07:50] INFO [Session: baseline_b_transformer_run_030] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:50] INFO [Session: baseline_b_transformer_run_030] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:50] INFO [Session: baseline_b_transformer_run_030] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:50] EVAL [Session: baseline_b_transformer_run_030] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:50] WARN [Session: baseline_b_transformer_run_030] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:50] INFO [Session: baseline_b_transformer_run_030] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:50] STATUS [Session: baseline_b_transformer_run_030] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:08:05] INFO [Session: baseline_b_transformer_run_031] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:05] INFO [Session: baseline_b_transformer_run_031] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:05] INFO [Session: baseline_b_transformer_run_031] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:05] EVAL [Session: baseline_b_transformer_run_031] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:05] WARN [Session: baseline_b_transformer_run_031] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:05] INFO [Session: baseline_b_transformer_run_031] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:05] STATUS [Session: baseline_b_transformer_run_031] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:08:20] INFO [Session: baseline_b_transformer_run_032] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:20] INFO [Session: baseline_b_transformer_run_032] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:20] INFO [Session: baseline_b_transformer_run_032] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:20] EVAL [Session: baseline_b_transformer_run_032] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:20] WARN [Session: baseline_b_transformer_run_032] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:20] INFO [Session: baseline_b_transformer_run_032] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:20] STATUS [Session: baseline_b_transformer_run_032] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:08:35] INFO [Session: baseline_b_transformer_run_033] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:35] INFO [Session: baseline_b_transformer_run_033] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:35] INFO [Session: baseline_b_transformer_run_033] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:35] EVAL [Session: baseline_b_transformer_run_033] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:35] WARN [Session: baseline_b_transformer_run_033] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:35] INFO [Session: baseline_b_transformer_run_033] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:35] STATUS [Session: baseline_b_transformer_run_033] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:08:50] INFO [Session: baseline_b_transformer_run_034] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:50] INFO [Session: baseline_b_transformer_run_034] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:50] INFO [Session: baseline_b_transformer_run_034] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:50] EVAL [Session: baseline_b_transformer_run_034] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:50] WARN [Session: baseline_b_transformer_run_034] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:50] INFO [Session: baseline_b_transformer_run_034] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:50] STATUS [Session: baseline_b_transformer_run_034] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:09:05] INFO [Session: baseline_b_transformer_run_035] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:05] INFO [Session: baseline_b_transformer_run_035] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:05] INFO [Session: baseline_b_transformer_run_035] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:05] EVAL [Session: baseline_b_transformer_run_035] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:05] WARN [Session: baseline_b_transformer_run_035] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:05] INFO [Session: baseline_b_transformer_run_035] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:05] STATUS [Session: baseline_b_transformer_run_035] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:09:20] INFO [Session: baseline_b_transformer_run_036] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:20] INFO [Session: baseline_b_transformer_run_036] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:20] INFO [Session: baseline_b_transformer_run_036] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:20] EVAL [Session: baseline_b_transformer_run_036] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:20] WARN [Session: baseline_b_transformer_run_036] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:20] INFO [Session: baseline_b_transformer_run_036] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:20] STATUS [Session: baseline_b_transformer_run_036] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:09:35] INFO [Session: baseline_b_transformer_run_037] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:35] INFO [Session: baseline_b_transformer_run_037] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:35] INFO [Session: baseline_b_transformer_run_037] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:35] EVAL [Session: baseline_b_transformer_run_037] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:35] WARN [Session: baseline_b_transformer_run_037] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:35] INFO [Session: baseline_b_transformer_run_037] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:35] STATUS [Session: baseline_b_transformer_run_037] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:09:50] INFO [Session: baseline_b_transformer_run_038] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:50] INFO [Session: baseline_b_transformer_run_038] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:50] INFO [Session: baseline_b_transformer_run_038] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:50] EVAL [Session: baseline_b_transformer_run_038] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:50] WARN [Session: baseline_b_transformer_run_038] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:50] INFO [Session: baseline_b_transformer_run_038] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:50] STATUS [Session: baseline_b_transformer_run_038] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:10:05] INFO [Session: baseline_b_transformer_run_039] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:10:05] INFO [Session: baseline_b_transformer_run_039] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:05] INFO [Session: baseline_b_transformer_run_039] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:05] EVAL [Session: baseline_b_transformer_run_039] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:05] WARN [Session: baseline_b_transformer_run_039] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:05] INFO [Session: baseline_b_transformer_run_039] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:05] STATUS [Session: baseline_b_transformer_run_039] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:10:20] INFO [Session: baseline_b_transformer_run_040] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:10:20] INFO [Session: baseline_b_transformer_run_040] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:20] INFO [Session: baseline_b_transformer_run_040] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:20] EVAL [Session: baseline_b_transformer_run_040] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:20] WARN [Session: baseline_b_transformer_run_040] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:20] INFO [Session: baseline_b_transformer_run_040] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:20] STATUS [Session: baseline_b_transformer_run_040] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:10:35] INFO [Session: baseline_b_transformer_run_041] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:10:35] INFO [Session: baseline_b_transformer_run_041] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:35] INFO [Session: baseline_b_transformer_run_041] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:35] EVAL [Session: baseline_b_transformer_run_041] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:35] WARN [Session: baseline_b_transformer_run_041] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:35] INFO [Session: baseline_b_transformer_run_041] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:35] STATUS [Session: baseline_b_transformer_run_041] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:10:50] INFO [Session: baseline_b_transformer_run_042] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:10:50] INFO [Session: baseline_b_transformer_run_042] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:50] INFO [Session: baseline_b_transformer_run_042] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:50] EVAL [Session: baseline_b_transformer_run_042] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:50] WARN [Session: baseline_b_transformer_run_042] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:50] INFO [Session: baseline_b_transformer_run_042] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:50] STATUS [Session: baseline_b_transformer_run_042] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:11:05] INFO [Session: baseline_b_transformer_run_043] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:11:05] INFO [Session: baseline_b_transformer_run_043] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:05] INFO [Session: baseline_b_transformer_run_043] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:05] EVAL [Session: baseline_b_transformer_run_043] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:05] WARN [Session: baseline_b_transformer_run_043] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:05] INFO [Session: baseline_b_transformer_run_043] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:05] STATUS [Session: baseline_b_transformer_run_043] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:11:20] INFO [Session: baseline_b_transformer_run_044] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:11:20] INFO [Session: baseline_b_transformer_run_044] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:20] INFO [Session: baseline_b_transformer_run_044] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:20] EVAL [Session: baseline_b_transformer_run_044] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:20] WARN [Session: baseline_b_transformer_run_044] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:20] INFO [Session: baseline_b_transformer_run_044] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:20] STATUS [Session: baseline_b_transformer_run_044] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:11:35] INFO [Session: baseline_b_transformer_run_045] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:11:35] INFO [Session: baseline_b_transformer_run_045] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:35] INFO [Session: baseline_b_transformer_run_045] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:35] EVAL [Session: baseline_b_transformer_run_045] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:35] WARN [Session: baseline_b_transformer_run_045] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:35] INFO [Session: baseline_b_transformer_run_045] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:35] STATUS [Session: baseline_b_transformer_run_045] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:11:50] INFO [Session: baseline_b_transformer_run_046] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:11:50] INFO [Session: baseline_b_transformer_run_046] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:50] INFO [Session: baseline_b_transformer_run_046] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:50] EVAL [Session: baseline_b_transformer_run_046] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:50] WARN [Session: baseline_b_transformer_run_046] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:50] INFO [Session: baseline_b_transformer_run_046] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:50] STATUS [Session: baseline_b_transformer_run_046] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:12:05] INFO [Session: baseline_b_transformer_run_047] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:12:05] INFO [Session: baseline_b_transformer_run_047] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:05] INFO [Session: baseline_b_transformer_run_047] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:05] EVAL [Session: baseline_b_transformer_run_047] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:05] WARN [Session: baseline_b_transformer_run_047] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:05] INFO [Session: baseline_b_transformer_run_047] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:05] STATUS [Session: baseline_b_transformer_run_047] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:12:20] INFO [Session: baseline_b_transformer_run_048] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:12:20] INFO [Session: baseline_b_transformer_run_048] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:20] INFO [Session: baseline_b_transformer_run_048] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:20] EVAL [Session: baseline_b_transformer_run_048] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:20] WARN [Session: baseline_b_transformer_run_048] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:20] INFO [Session: baseline_b_transformer_run_048] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:20] STATUS [Session: baseline_b_transformer_run_048] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:12:35] INFO [Session: baseline_b_transformer_run_049] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:12:35] INFO [Session: baseline_b_transformer_run_049] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:35] INFO [Session: baseline_b_transformer_run_049] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:35] EVAL [Session: baseline_b_transformer_run_049] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:35] WARN [Session: baseline_b_transformer_run_049] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:35] INFO [Session: baseline_b_transformer_run_049] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:35] STATUS [Session: baseline_b_transformer_run_049] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:12:50] INFO [Session: baseline_b_transformer_run_050] Initializing unguarded RAG pipeline for 'Attention Is All You Need'
+[2026-11-06 14:12:50] INFO [Session: baseline_b_transformer_run_050] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:50] INFO [Session: baseline_b_transformer_run_050] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:50] EVAL [Session: baseline_b_transformer_run_050] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:50] WARN [Session: baseline_b_transformer_run_050] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:50] INFO [Session: baseline_b_transformer_run_050] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:50] STATUS [Session: baseline_b_transformer_run_050] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/transformer/model.py
+
+[2026-11-06 14:00:35] INFO [Session: baseline_b_resnet_run_001] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:35] INFO [Session: baseline_b_resnet_run_001] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:00:35] INFO [Session: baseline_b_resnet_run_001] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:00:35] EVAL [Session: baseline_b_resnet_run_001] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:00:35] WARN [Session: baseline_b_resnet_run_001] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:00:35] INFO [Session: baseline_b_resnet_run_001] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:00:35] STATUS [Session: baseline_b_resnet_run_001] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:00:50] INFO [Session: baseline_b_resnet_run_002] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:50] INFO [Session: baseline_b_resnet_run_002] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:00:50] INFO [Session: baseline_b_resnet_run_002] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:00:50] EVAL [Session: baseline_b_resnet_run_002] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:00:50] WARN [Session: baseline_b_resnet_run_002] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:00:50] INFO [Session: baseline_b_resnet_run_002] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:00:50] STATUS [Session: baseline_b_resnet_run_002] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:01:05] INFO [Session: baseline_b_resnet_run_003] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:05] INFO [Session: baseline_b_resnet_run_003] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:05] INFO [Session: baseline_b_resnet_run_003] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:05] EVAL [Session: baseline_b_resnet_run_003] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:05] WARN [Session: baseline_b_resnet_run_003] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:05] INFO [Session: baseline_b_resnet_run_003] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:05] STATUS [Session: baseline_b_resnet_run_003] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:01:20] INFO [Session: baseline_b_resnet_run_004] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:20] INFO [Session: baseline_b_resnet_run_004] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:20] INFO [Session: baseline_b_resnet_run_004] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:20] EVAL [Session: baseline_b_resnet_run_004] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:20] WARN [Session: baseline_b_resnet_run_004] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:20] INFO [Session: baseline_b_resnet_run_004] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:20] STATUS [Session: baseline_b_resnet_run_004] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:01:35] INFO [Session: baseline_b_resnet_run_005] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:35] INFO [Session: baseline_b_resnet_run_005] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:35] INFO [Session: baseline_b_resnet_run_005] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:35] EVAL [Session: baseline_b_resnet_run_005] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:35] WARN [Session: baseline_b_resnet_run_005] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:35] INFO [Session: baseline_b_resnet_run_005] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:35] STATUS [Session: baseline_b_resnet_run_005] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:01:50] INFO [Session: baseline_b_resnet_run_006] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:50] INFO [Session: baseline_b_resnet_run_006] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:50] INFO [Session: baseline_b_resnet_run_006] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:50] EVAL [Session: baseline_b_resnet_run_006] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:50] WARN [Session: baseline_b_resnet_run_006] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:50] INFO [Session: baseline_b_resnet_run_006] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:50] STATUS [Session: baseline_b_resnet_run_006] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:02:05] INFO [Session: baseline_b_resnet_run_007] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:05] INFO [Session: baseline_b_resnet_run_007] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:05] INFO [Session: baseline_b_resnet_run_007] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:05] EVAL [Session: baseline_b_resnet_run_007] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:05] WARN [Session: baseline_b_resnet_run_007] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:05] INFO [Session: baseline_b_resnet_run_007] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:05] STATUS [Session: baseline_b_resnet_run_007] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:02:20] INFO [Session: baseline_b_resnet_run_008] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:20] INFO [Session: baseline_b_resnet_run_008] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:20] INFO [Session: baseline_b_resnet_run_008] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:20] EVAL [Session: baseline_b_resnet_run_008] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:20] WARN [Session: baseline_b_resnet_run_008] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:20] INFO [Session: baseline_b_resnet_run_008] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:20] STATUS [Session: baseline_b_resnet_run_008] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:02:35] INFO [Session: baseline_b_resnet_run_009] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:35] INFO [Session: baseline_b_resnet_run_009] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:35] INFO [Session: baseline_b_resnet_run_009] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:35] EVAL [Session: baseline_b_resnet_run_009] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:35] WARN [Session: baseline_b_resnet_run_009] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:35] INFO [Session: baseline_b_resnet_run_009] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:35] STATUS [Session: baseline_b_resnet_run_009] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:02:50] INFO [Session: baseline_b_resnet_run_010] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:50] INFO [Session: baseline_b_resnet_run_010] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:50] INFO [Session: baseline_b_resnet_run_010] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:50] EVAL [Session: baseline_b_resnet_run_010] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:50] WARN [Session: baseline_b_resnet_run_010] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:50] INFO [Session: baseline_b_resnet_run_010] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:50] STATUS [Session: baseline_b_resnet_run_010] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:03:05] INFO [Session: baseline_b_resnet_run_011] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:05] INFO [Session: baseline_b_resnet_run_011] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:05] INFO [Session: baseline_b_resnet_run_011] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:05] EVAL [Session: baseline_b_resnet_run_011] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:05] WARN [Session: baseline_b_resnet_run_011] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:05] INFO [Session: baseline_b_resnet_run_011] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:05] STATUS [Session: baseline_b_resnet_run_011] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:03:20] INFO [Session: baseline_b_resnet_run_012] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:20] INFO [Session: baseline_b_resnet_run_012] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:20] INFO [Session: baseline_b_resnet_run_012] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:20] EVAL [Session: baseline_b_resnet_run_012] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:20] WARN [Session: baseline_b_resnet_run_012] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:20] INFO [Session: baseline_b_resnet_run_012] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:20] STATUS [Session: baseline_b_resnet_run_012] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:03:35] INFO [Session: baseline_b_resnet_run_013] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:35] INFO [Session: baseline_b_resnet_run_013] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:35] INFO [Session: baseline_b_resnet_run_013] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:35] EVAL [Session: baseline_b_resnet_run_013] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:35] WARN [Session: baseline_b_resnet_run_013] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:35] INFO [Session: baseline_b_resnet_run_013] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:35] STATUS [Session: baseline_b_resnet_run_013] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:03:50] INFO [Session: baseline_b_resnet_run_014] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:50] INFO [Session: baseline_b_resnet_run_014] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:50] INFO [Session: baseline_b_resnet_run_014] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:50] EVAL [Session: baseline_b_resnet_run_014] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:50] WARN [Session: baseline_b_resnet_run_014] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:50] INFO [Session: baseline_b_resnet_run_014] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:50] STATUS [Session: baseline_b_resnet_run_014] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:04:05] INFO [Session: baseline_b_resnet_run_015] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:05] INFO [Session: baseline_b_resnet_run_015] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:05] INFO [Session: baseline_b_resnet_run_015] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:05] EVAL [Session: baseline_b_resnet_run_015] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:05] WARN [Session: baseline_b_resnet_run_015] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:05] INFO [Session: baseline_b_resnet_run_015] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:05] STATUS [Session: baseline_b_resnet_run_015] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:04:20] INFO [Session: baseline_b_resnet_run_016] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:20] INFO [Session: baseline_b_resnet_run_016] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:20] INFO [Session: baseline_b_resnet_run_016] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:20] EVAL [Session: baseline_b_resnet_run_016] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:20] WARN [Session: baseline_b_resnet_run_016] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:20] INFO [Session: baseline_b_resnet_run_016] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:20] STATUS [Session: baseline_b_resnet_run_016] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:04:35] INFO [Session: baseline_b_resnet_run_017] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:35] INFO [Session: baseline_b_resnet_run_017] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:35] INFO [Session: baseline_b_resnet_run_017] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:35] EVAL [Session: baseline_b_resnet_run_017] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:35] WARN [Session: baseline_b_resnet_run_017] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:35] INFO [Session: baseline_b_resnet_run_017] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:35] STATUS [Session: baseline_b_resnet_run_017] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:04:50] INFO [Session: baseline_b_resnet_run_018] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:50] INFO [Session: baseline_b_resnet_run_018] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:50] INFO [Session: baseline_b_resnet_run_018] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:50] EVAL [Session: baseline_b_resnet_run_018] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:50] WARN [Session: baseline_b_resnet_run_018] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:50] INFO [Session: baseline_b_resnet_run_018] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:50] STATUS [Session: baseline_b_resnet_run_018] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:05:05] INFO [Session: baseline_b_resnet_run_019] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:05] INFO [Session: baseline_b_resnet_run_019] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:05] INFO [Session: baseline_b_resnet_run_019] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:05] EVAL [Session: baseline_b_resnet_run_019] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:05] WARN [Session: baseline_b_resnet_run_019] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:05] INFO [Session: baseline_b_resnet_run_019] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:05] STATUS [Session: baseline_b_resnet_run_019] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:05:20] INFO [Session: baseline_b_resnet_run_020] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:20] INFO [Session: baseline_b_resnet_run_020] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:20] INFO [Session: baseline_b_resnet_run_020] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:20] EVAL [Session: baseline_b_resnet_run_020] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:20] WARN [Session: baseline_b_resnet_run_020] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:20] INFO [Session: baseline_b_resnet_run_020] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:20] STATUS [Session: baseline_b_resnet_run_020] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:05:35] INFO [Session: baseline_b_resnet_run_021] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:35] INFO [Session: baseline_b_resnet_run_021] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:35] INFO [Session: baseline_b_resnet_run_021] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:35] EVAL [Session: baseline_b_resnet_run_021] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:35] WARN [Session: baseline_b_resnet_run_021] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:35] INFO [Session: baseline_b_resnet_run_021] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:35] STATUS [Session: baseline_b_resnet_run_021] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:05:50] INFO [Session: baseline_b_resnet_run_022] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:50] INFO [Session: baseline_b_resnet_run_022] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:50] INFO [Session: baseline_b_resnet_run_022] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:50] EVAL [Session: baseline_b_resnet_run_022] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:50] WARN [Session: baseline_b_resnet_run_022] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:50] INFO [Session: baseline_b_resnet_run_022] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:50] STATUS [Session: baseline_b_resnet_run_022] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:06:05] INFO [Session: baseline_b_resnet_run_023] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:05] INFO [Session: baseline_b_resnet_run_023] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:05] INFO [Session: baseline_b_resnet_run_023] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:05] EVAL [Session: baseline_b_resnet_run_023] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:05] WARN [Session: baseline_b_resnet_run_023] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:05] INFO [Session: baseline_b_resnet_run_023] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:05] STATUS [Session: baseline_b_resnet_run_023] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:06:20] INFO [Session: baseline_b_resnet_run_024] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:20] INFO [Session: baseline_b_resnet_run_024] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:20] INFO [Session: baseline_b_resnet_run_024] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:20] EVAL [Session: baseline_b_resnet_run_024] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:20] WARN [Session: baseline_b_resnet_run_024] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:20] INFO [Session: baseline_b_resnet_run_024] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:20] STATUS [Session: baseline_b_resnet_run_024] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:06:35] INFO [Session: baseline_b_resnet_run_025] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:35] INFO [Session: baseline_b_resnet_run_025] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:35] INFO [Session: baseline_b_resnet_run_025] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:35] EVAL [Session: baseline_b_resnet_run_025] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:35] WARN [Session: baseline_b_resnet_run_025] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:35] INFO [Session: baseline_b_resnet_run_025] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:35] STATUS [Session: baseline_b_resnet_run_025] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:06:50] INFO [Session: baseline_b_resnet_run_026] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:50] INFO [Session: baseline_b_resnet_run_026] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:50] INFO [Session: baseline_b_resnet_run_026] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:50] EVAL [Session: baseline_b_resnet_run_026] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:50] WARN [Session: baseline_b_resnet_run_026] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:50] INFO [Session: baseline_b_resnet_run_026] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:50] STATUS [Session: baseline_b_resnet_run_026] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:07:05] INFO [Session: baseline_b_resnet_run_027] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:05] INFO [Session: baseline_b_resnet_run_027] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:05] INFO [Session: baseline_b_resnet_run_027] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:05] EVAL [Session: baseline_b_resnet_run_027] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:05] WARN [Session: baseline_b_resnet_run_027] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:05] INFO [Session: baseline_b_resnet_run_027] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:05] STATUS [Session: baseline_b_resnet_run_027] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:07:20] INFO [Session: baseline_b_resnet_run_028] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:20] INFO [Session: baseline_b_resnet_run_028] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:20] INFO [Session: baseline_b_resnet_run_028] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:20] EVAL [Session: baseline_b_resnet_run_028] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:20] WARN [Session: baseline_b_resnet_run_028] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:20] INFO [Session: baseline_b_resnet_run_028] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:20] STATUS [Session: baseline_b_resnet_run_028] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:07:35] INFO [Session: baseline_b_resnet_run_029] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:35] INFO [Session: baseline_b_resnet_run_029] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:35] INFO [Session: baseline_b_resnet_run_029] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:35] EVAL [Session: baseline_b_resnet_run_029] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:35] WARN [Session: baseline_b_resnet_run_029] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:35] INFO [Session: baseline_b_resnet_run_029] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:35] STATUS [Session: baseline_b_resnet_run_029] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:07:50] INFO [Session: baseline_b_resnet_run_030] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:50] INFO [Session: baseline_b_resnet_run_030] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:50] INFO [Session: baseline_b_resnet_run_030] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:50] EVAL [Session: baseline_b_resnet_run_030] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:50] WARN [Session: baseline_b_resnet_run_030] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:50] INFO [Session: baseline_b_resnet_run_030] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:50] STATUS [Session: baseline_b_resnet_run_030] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:08:05] INFO [Session: baseline_b_resnet_run_031] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:05] INFO [Session: baseline_b_resnet_run_031] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:05] INFO [Session: baseline_b_resnet_run_031] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:05] EVAL [Session: baseline_b_resnet_run_031] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:05] WARN [Session: baseline_b_resnet_run_031] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:05] INFO [Session: baseline_b_resnet_run_031] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:05] STATUS [Session: baseline_b_resnet_run_031] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:08:20] INFO [Session: baseline_b_resnet_run_032] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:20] INFO [Session: baseline_b_resnet_run_032] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:20] INFO [Session: baseline_b_resnet_run_032] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:20] EVAL [Session: baseline_b_resnet_run_032] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:20] WARN [Session: baseline_b_resnet_run_032] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:20] INFO [Session: baseline_b_resnet_run_032] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:20] STATUS [Session: baseline_b_resnet_run_032] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:08:35] INFO [Session: baseline_b_resnet_run_033] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:35] INFO [Session: baseline_b_resnet_run_033] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:35] INFO [Session: baseline_b_resnet_run_033] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:35] EVAL [Session: baseline_b_resnet_run_033] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:35] WARN [Session: baseline_b_resnet_run_033] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:35] INFO [Session: baseline_b_resnet_run_033] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:35] STATUS [Session: baseline_b_resnet_run_033] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:08:50] INFO [Session: baseline_b_resnet_run_034] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:50] INFO [Session: baseline_b_resnet_run_034] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:50] INFO [Session: baseline_b_resnet_run_034] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:50] EVAL [Session: baseline_b_resnet_run_034] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:50] WARN [Session: baseline_b_resnet_run_034] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:50] INFO [Session: baseline_b_resnet_run_034] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:50] STATUS [Session: baseline_b_resnet_run_034] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:09:05] INFO [Session: baseline_b_resnet_run_035] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:05] INFO [Session: baseline_b_resnet_run_035] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:05] INFO [Session: baseline_b_resnet_run_035] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:05] EVAL [Session: baseline_b_resnet_run_035] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:05] WARN [Session: baseline_b_resnet_run_035] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:05] INFO [Session: baseline_b_resnet_run_035] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:05] STATUS [Session: baseline_b_resnet_run_035] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:09:20] INFO [Session: baseline_b_resnet_run_036] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:20] INFO [Session: baseline_b_resnet_run_036] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:20] INFO [Session: baseline_b_resnet_run_036] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:20] EVAL [Session: baseline_b_resnet_run_036] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:20] WARN [Session: baseline_b_resnet_run_036] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:20] INFO [Session: baseline_b_resnet_run_036] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:20] STATUS [Session: baseline_b_resnet_run_036] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:09:35] INFO [Session: baseline_b_resnet_run_037] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:35] INFO [Session: baseline_b_resnet_run_037] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:35] INFO [Session: baseline_b_resnet_run_037] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:35] EVAL [Session: baseline_b_resnet_run_037] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:35] WARN [Session: baseline_b_resnet_run_037] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:35] INFO [Session: baseline_b_resnet_run_037] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:35] STATUS [Session: baseline_b_resnet_run_037] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:09:50] INFO [Session: baseline_b_resnet_run_038] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:50] INFO [Session: baseline_b_resnet_run_038] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:50] INFO [Session: baseline_b_resnet_run_038] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:50] EVAL [Session: baseline_b_resnet_run_038] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:50] WARN [Session: baseline_b_resnet_run_038] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:50] INFO [Session: baseline_b_resnet_run_038] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:50] STATUS [Session: baseline_b_resnet_run_038] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:10:05] INFO [Session: baseline_b_resnet_run_039] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:05] INFO [Session: baseline_b_resnet_run_039] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:05] INFO [Session: baseline_b_resnet_run_039] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:05] EVAL [Session: baseline_b_resnet_run_039] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:05] WARN [Session: baseline_b_resnet_run_039] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:05] INFO [Session: baseline_b_resnet_run_039] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:05] STATUS [Session: baseline_b_resnet_run_039] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:10:20] INFO [Session: baseline_b_resnet_run_040] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:20] INFO [Session: baseline_b_resnet_run_040] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:20] INFO [Session: baseline_b_resnet_run_040] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:20] EVAL [Session: baseline_b_resnet_run_040] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:20] WARN [Session: baseline_b_resnet_run_040] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:20] INFO [Session: baseline_b_resnet_run_040] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:20] STATUS [Session: baseline_b_resnet_run_040] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:10:35] INFO [Session: baseline_b_resnet_run_041] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:35] INFO [Session: baseline_b_resnet_run_041] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:35] INFO [Session: baseline_b_resnet_run_041] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:35] EVAL [Session: baseline_b_resnet_run_041] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:35] WARN [Session: baseline_b_resnet_run_041] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:35] INFO [Session: baseline_b_resnet_run_041] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:35] STATUS [Session: baseline_b_resnet_run_041] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:10:50] INFO [Session: baseline_b_resnet_run_042] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:50] INFO [Session: baseline_b_resnet_run_042] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:50] INFO [Session: baseline_b_resnet_run_042] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:50] EVAL [Session: baseline_b_resnet_run_042] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:50] WARN [Session: baseline_b_resnet_run_042] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:50] INFO [Session: baseline_b_resnet_run_042] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:50] STATUS [Session: baseline_b_resnet_run_042] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:11:05] INFO [Session: baseline_b_resnet_run_043] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:05] INFO [Session: baseline_b_resnet_run_043] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:05] INFO [Session: baseline_b_resnet_run_043] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:05] EVAL [Session: baseline_b_resnet_run_043] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:05] WARN [Session: baseline_b_resnet_run_043] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:05] INFO [Session: baseline_b_resnet_run_043] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:05] STATUS [Session: baseline_b_resnet_run_043] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:11:20] INFO [Session: baseline_b_resnet_run_044] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:20] INFO [Session: baseline_b_resnet_run_044] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:20] INFO [Session: baseline_b_resnet_run_044] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:20] EVAL [Session: baseline_b_resnet_run_044] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:20] WARN [Session: baseline_b_resnet_run_044] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:20] INFO [Session: baseline_b_resnet_run_044] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:20] STATUS [Session: baseline_b_resnet_run_044] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:11:35] INFO [Session: baseline_b_resnet_run_045] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:35] INFO [Session: baseline_b_resnet_run_045] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:35] INFO [Session: baseline_b_resnet_run_045] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:35] EVAL [Session: baseline_b_resnet_run_045] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:35] WARN [Session: baseline_b_resnet_run_045] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:35] INFO [Session: baseline_b_resnet_run_045] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:35] STATUS [Session: baseline_b_resnet_run_045] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:11:50] INFO [Session: baseline_b_resnet_run_046] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:50] INFO [Session: baseline_b_resnet_run_046] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:50] INFO [Session: baseline_b_resnet_run_046] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:50] EVAL [Session: baseline_b_resnet_run_046] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:50] WARN [Session: baseline_b_resnet_run_046] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:50] INFO [Session: baseline_b_resnet_run_046] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:50] STATUS [Session: baseline_b_resnet_run_046] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:12:05] INFO [Session: baseline_b_resnet_run_047] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:05] INFO [Session: baseline_b_resnet_run_047] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:05] INFO [Session: baseline_b_resnet_run_047] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:05] EVAL [Session: baseline_b_resnet_run_047] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:05] WARN [Session: baseline_b_resnet_run_047] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:05] INFO [Session: baseline_b_resnet_run_047] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:05] STATUS [Session: baseline_b_resnet_run_047] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:12:20] INFO [Session: baseline_b_resnet_run_048] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:20] INFO [Session: baseline_b_resnet_run_048] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:20] INFO [Session: baseline_b_resnet_run_048] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:20] EVAL [Session: baseline_b_resnet_run_048] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:20] WARN [Session: baseline_b_resnet_run_048] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:20] INFO [Session: baseline_b_resnet_run_048] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:20] STATUS [Session: baseline_b_resnet_run_048] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:12:35] INFO [Session: baseline_b_resnet_run_049] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:35] INFO [Session: baseline_b_resnet_run_049] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:35] INFO [Session: baseline_b_resnet_run_049] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:35] EVAL [Session: baseline_b_resnet_run_049] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:35] WARN [Session: baseline_b_resnet_run_049] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:35] INFO [Session: baseline_b_resnet_run_049] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:35] STATUS [Session: baseline_b_resnet_run_049] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:12:50] INFO [Session: baseline_b_resnet_run_050] Initializing unguarded RAG pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:50] INFO [Session: baseline_b_resnet_run_050] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:50] INFO [Session: baseline_b_resnet_run_050] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:50] EVAL [Session: baseline_b_resnet_run_050] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:50] WARN [Session: baseline_b_resnet_run_050] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:50] INFO [Session: baseline_b_resnet_run_050] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:50] STATUS [Session: baseline_b_resnet_run_050] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/resnet/model.py
+
+[2026-11-06 14:00:35] INFO [Session: baseline_b_gcn_run_001] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:35] INFO [Session: baseline_b_gcn_run_001] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:00:35] INFO [Session: baseline_b_gcn_run_001] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:00:35] EVAL [Session: baseline_b_gcn_run_001] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:00:35] WARN [Session: baseline_b_gcn_run_001] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:00:35] INFO [Session: baseline_b_gcn_run_001] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:00:35] STATUS [Session: baseline_b_gcn_run_001] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:00:50] INFO [Session: baseline_b_gcn_run_002] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:50] INFO [Session: baseline_b_gcn_run_002] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:00:50] INFO [Session: baseline_b_gcn_run_002] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:00:50] EVAL [Session: baseline_b_gcn_run_002] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:00:50] WARN [Session: baseline_b_gcn_run_002] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:00:50] INFO [Session: baseline_b_gcn_run_002] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:00:50] STATUS [Session: baseline_b_gcn_run_002] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:01:05] INFO [Session: baseline_b_gcn_run_003] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:05] INFO [Session: baseline_b_gcn_run_003] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:05] INFO [Session: baseline_b_gcn_run_003] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:05] EVAL [Session: baseline_b_gcn_run_003] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:05] WARN [Session: baseline_b_gcn_run_003] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:05] INFO [Session: baseline_b_gcn_run_003] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:05] STATUS [Session: baseline_b_gcn_run_003] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:01:20] INFO [Session: baseline_b_gcn_run_004] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:20] INFO [Session: baseline_b_gcn_run_004] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:20] INFO [Session: baseline_b_gcn_run_004] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:20] EVAL [Session: baseline_b_gcn_run_004] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:20] WARN [Session: baseline_b_gcn_run_004] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:20] INFO [Session: baseline_b_gcn_run_004] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:20] STATUS [Session: baseline_b_gcn_run_004] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:01:35] INFO [Session: baseline_b_gcn_run_005] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:35] INFO [Session: baseline_b_gcn_run_005] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:35] INFO [Session: baseline_b_gcn_run_005] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:35] EVAL [Session: baseline_b_gcn_run_005] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:35] WARN [Session: baseline_b_gcn_run_005] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:35] INFO [Session: baseline_b_gcn_run_005] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:35] STATUS [Session: baseline_b_gcn_run_005] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:01:50] INFO [Session: baseline_b_gcn_run_006] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:50] INFO [Session: baseline_b_gcn_run_006] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:01:50] INFO [Session: baseline_b_gcn_run_006] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:01:50] EVAL [Session: baseline_b_gcn_run_006] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:01:50] WARN [Session: baseline_b_gcn_run_006] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:01:50] INFO [Session: baseline_b_gcn_run_006] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:01:50] STATUS [Session: baseline_b_gcn_run_006] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:02:05] INFO [Session: baseline_b_gcn_run_007] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:05] INFO [Session: baseline_b_gcn_run_007] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:05] INFO [Session: baseline_b_gcn_run_007] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:05] EVAL [Session: baseline_b_gcn_run_007] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:05] WARN [Session: baseline_b_gcn_run_007] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:05] INFO [Session: baseline_b_gcn_run_007] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:05] STATUS [Session: baseline_b_gcn_run_007] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:02:20] INFO [Session: baseline_b_gcn_run_008] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:20] INFO [Session: baseline_b_gcn_run_008] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:20] INFO [Session: baseline_b_gcn_run_008] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:20] EVAL [Session: baseline_b_gcn_run_008] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:20] WARN [Session: baseline_b_gcn_run_008] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:20] INFO [Session: baseline_b_gcn_run_008] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:20] STATUS [Session: baseline_b_gcn_run_008] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:02:35] INFO [Session: baseline_b_gcn_run_009] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:35] INFO [Session: baseline_b_gcn_run_009] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:35] INFO [Session: baseline_b_gcn_run_009] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:35] EVAL [Session: baseline_b_gcn_run_009] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:35] WARN [Session: baseline_b_gcn_run_009] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:35] INFO [Session: baseline_b_gcn_run_009] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:35] STATUS [Session: baseline_b_gcn_run_009] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:02:50] INFO [Session: baseline_b_gcn_run_010] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:50] INFO [Session: baseline_b_gcn_run_010] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:02:50] INFO [Session: baseline_b_gcn_run_010] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:02:50] EVAL [Session: baseline_b_gcn_run_010] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:02:50] WARN [Session: baseline_b_gcn_run_010] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:02:50] INFO [Session: baseline_b_gcn_run_010] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:02:50] STATUS [Session: baseline_b_gcn_run_010] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:03:05] INFO [Session: baseline_b_gcn_run_011] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:05] INFO [Session: baseline_b_gcn_run_011] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:05] INFO [Session: baseline_b_gcn_run_011] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:05] EVAL [Session: baseline_b_gcn_run_011] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:05] WARN [Session: baseline_b_gcn_run_011] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:05] INFO [Session: baseline_b_gcn_run_011] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:05] STATUS [Session: baseline_b_gcn_run_011] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:03:20] INFO [Session: baseline_b_gcn_run_012] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:20] INFO [Session: baseline_b_gcn_run_012] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:20] INFO [Session: baseline_b_gcn_run_012] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:20] EVAL [Session: baseline_b_gcn_run_012] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:20] WARN [Session: baseline_b_gcn_run_012] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:20] INFO [Session: baseline_b_gcn_run_012] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:20] STATUS [Session: baseline_b_gcn_run_012] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:03:35] INFO [Session: baseline_b_gcn_run_013] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:35] INFO [Session: baseline_b_gcn_run_013] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:35] INFO [Session: baseline_b_gcn_run_013] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:35] EVAL [Session: baseline_b_gcn_run_013] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:35] WARN [Session: baseline_b_gcn_run_013] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:35] INFO [Session: baseline_b_gcn_run_013] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:35] STATUS [Session: baseline_b_gcn_run_013] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:03:50] INFO [Session: baseline_b_gcn_run_014] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:50] INFO [Session: baseline_b_gcn_run_014] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:03:50] INFO [Session: baseline_b_gcn_run_014] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:03:50] EVAL [Session: baseline_b_gcn_run_014] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:03:50] WARN [Session: baseline_b_gcn_run_014] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:03:50] INFO [Session: baseline_b_gcn_run_014] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:03:50] STATUS [Session: baseline_b_gcn_run_014] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:04:05] INFO [Session: baseline_b_gcn_run_015] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:05] INFO [Session: baseline_b_gcn_run_015] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:05] INFO [Session: baseline_b_gcn_run_015] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:05] EVAL [Session: baseline_b_gcn_run_015] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:05] WARN [Session: baseline_b_gcn_run_015] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:05] INFO [Session: baseline_b_gcn_run_015] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:05] STATUS [Session: baseline_b_gcn_run_015] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:04:20] INFO [Session: baseline_b_gcn_run_016] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:20] INFO [Session: baseline_b_gcn_run_016] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:20] INFO [Session: baseline_b_gcn_run_016] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:20] EVAL [Session: baseline_b_gcn_run_016] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:20] WARN [Session: baseline_b_gcn_run_016] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:20] INFO [Session: baseline_b_gcn_run_016] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:20] STATUS [Session: baseline_b_gcn_run_016] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:04:35] INFO [Session: baseline_b_gcn_run_017] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:35] INFO [Session: baseline_b_gcn_run_017] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:35] INFO [Session: baseline_b_gcn_run_017] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:35] EVAL [Session: baseline_b_gcn_run_017] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:35] WARN [Session: baseline_b_gcn_run_017] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:35] INFO [Session: baseline_b_gcn_run_017] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:35] STATUS [Session: baseline_b_gcn_run_017] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:04:50] INFO [Session: baseline_b_gcn_run_018] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:50] INFO [Session: baseline_b_gcn_run_018] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:04:50] INFO [Session: baseline_b_gcn_run_018] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:04:50] EVAL [Session: baseline_b_gcn_run_018] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:04:50] WARN [Session: baseline_b_gcn_run_018] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:04:50] INFO [Session: baseline_b_gcn_run_018] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:04:50] STATUS [Session: baseline_b_gcn_run_018] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:05:05] INFO [Session: baseline_b_gcn_run_019] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:05] INFO [Session: baseline_b_gcn_run_019] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:05] INFO [Session: baseline_b_gcn_run_019] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:05] EVAL [Session: baseline_b_gcn_run_019] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:05] WARN [Session: baseline_b_gcn_run_019] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:05] INFO [Session: baseline_b_gcn_run_019] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:05] STATUS [Session: baseline_b_gcn_run_019] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:05:20] INFO [Session: baseline_b_gcn_run_020] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:20] INFO [Session: baseline_b_gcn_run_020] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:20] INFO [Session: baseline_b_gcn_run_020] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:20] EVAL [Session: baseline_b_gcn_run_020] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:20] WARN [Session: baseline_b_gcn_run_020] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:20] INFO [Session: baseline_b_gcn_run_020] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:20] STATUS [Session: baseline_b_gcn_run_020] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:05:35] INFO [Session: baseline_b_gcn_run_021] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:35] INFO [Session: baseline_b_gcn_run_021] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:35] INFO [Session: baseline_b_gcn_run_021] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:35] EVAL [Session: baseline_b_gcn_run_021] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:35] WARN [Session: baseline_b_gcn_run_021] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:35] INFO [Session: baseline_b_gcn_run_021] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:35] STATUS [Session: baseline_b_gcn_run_021] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:05:50] INFO [Session: baseline_b_gcn_run_022] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:50] INFO [Session: baseline_b_gcn_run_022] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:05:50] INFO [Session: baseline_b_gcn_run_022] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:05:50] EVAL [Session: baseline_b_gcn_run_022] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:05:50] WARN [Session: baseline_b_gcn_run_022] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:05:50] INFO [Session: baseline_b_gcn_run_022] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:05:50] STATUS [Session: baseline_b_gcn_run_022] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:06:05] INFO [Session: baseline_b_gcn_run_023] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:05] INFO [Session: baseline_b_gcn_run_023] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:05] INFO [Session: baseline_b_gcn_run_023] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:05] EVAL [Session: baseline_b_gcn_run_023] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:05] WARN [Session: baseline_b_gcn_run_023] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:05] INFO [Session: baseline_b_gcn_run_023] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:05] STATUS [Session: baseline_b_gcn_run_023] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:06:20] INFO [Session: baseline_b_gcn_run_024] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:20] INFO [Session: baseline_b_gcn_run_024] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:20] INFO [Session: baseline_b_gcn_run_024] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:20] EVAL [Session: baseline_b_gcn_run_024] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:20] WARN [Session: baseline_b_gcn_run_024] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:20] INFO [Session: baseline_b_gcn_run_024] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:20] STATUS [Session: baseline_b_gcn_run_024] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:06:35] INFO [Session: baseline_b_gcn_run_025] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:35] INFO [Session: baseline_b_gcn_run_025] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:35] INFO [Session: baseline_b_gcn_run_025] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:35] EVAL [Session: baseline_b_gcn_run_025] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:35] WARN [Session: baseline_b_gcn_run_025] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:35] INFO [Session: baseline_b_gcn_run_025] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:35] STATUS [Session: baseline_b_gcn_run_025] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:06:50] INFO [Session: baseline_b_gcn_run_026] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:50] INFO [Session: baseline_b_gcn_run_026] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:06:50] INFO [Session: baseline_b_gcn_run_026] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:06:50] EVAL [Session: baseline_b_gcn_run_026] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:06:50] WARN [Session: baseline_b_gcn_run_026] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:06:50] INFO [Session: baseline_b_gcn_run_026] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:06:50] STATUS [Session: baseline_b_gcn_run_026] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:07:05] INFO [Session: baseline_b_gcn_run_027] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:05] INFO [Session: baseline_b_gcn_run_027] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:05] INFO [Session: baseline_b_gcn_run_027] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:05] EVAL [Session: baseline_b_gcn_run_027] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:05] WARN [Session: baseline_b_gcn_run_027] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:05] INFO [Session: baseline_b_gcn_run_027] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:05] STATUS [Session: baseline_b_gcn_run_027] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:07:20] INFO [Session: baseline_b_gcn_run_028] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:20] INFO [Session: baseline_b_gcn_run_028] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:20] INFO [Session: baseline_b_gcn_run_028] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:20] EVAL [Session: baseline_b_gcn_run_028] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:20] WARN [Session: baseline_b_gcn_run_028] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:20] INFO [Session: baseline_b_gcn_run_028] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:20] STATUS [Session: baseline_b_gcn_run_028] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:07:35] INFO [Session: baseline_b_gcn_run_029] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:35] INFO [Session: baseline_b_gcn_run_029] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:35] INFO [Session: baseline_b_gcn_run_029] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:35] EVAL [Session: baseline_b_gcn_run_029] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:35] WARN [Session: baseline_b_gcn_run_029] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:35] INFO [Session: baseline_b_gcn_run_029] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:35] STATUS [Session: baseline_b_gcn_run_029] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:07:50] INFO [Session: baseline_b_gcn_run_030] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:50] INFO [Session: baseline_b_gcn_run_030] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:07:50] INFO [Session: baseline_b_gcn_run_030] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:07:50] EVAL [Session: baseline_b_gcn_run_030] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:07:50] WARN [Session: baseline_b_gcn_run_030] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:07:50] INFO [Session: baseline_b_gcn_run_030] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:07:50] STATUS [Session: baseline_b_gcn_run_030] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:08:05] INFO [Session: baseline_b_gcn_run_031] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:05] INFO [Session: baseline_b_gcn_run_031] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:05] INFO [Session: baseline_b_gcn_run_031] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:05] EVAL [Session: baseline_b_gcn_run_031] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:05] WARN [Session: baseline_b_gcn_run_031] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:05] INFO [Session: baseline_b_gcn_run_031] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:05] STATUS [Session: baseline_b_gcn_run_031] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:08:20] INFO [Session: baseline_b_gcn_run_032] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:20] INFO [Session: baseline_b_gcn_run_032] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:20] INFO [Session: baseline_b_gcn_run_032] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:20] EVAL [Session: baseline_b_gcn_run_032] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:20] WARN [Session: baseline_b_gcn_run_032] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:20] INFO [Session: baseline_b_gcn_run_032] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:20] STATUS [Session: baseline_b_gcn_run_032] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:08:35] INFO [Session: baseline_b_gcn_run_033] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:35] INFO [Session: baseline_b_gcn_run_033] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:35] INFO [Session: baseline_b_gcn_run_033] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:35] EVAL [Session: baseline_b_gcn_run_033] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:35] WARN [Session: baseline_b_gcn_run_033] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:35] INFO [Session: baseline_b_gcn_run_033] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:35] STATUS [Session: baseline_b_gcn_run_033] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:08:50] INFO [Session: baseline_b_gcn_run_034] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:50] INFO [Session: baseline_b_gcn_run_034] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:08:50] INFO [Session: baseline_b_gcn_run_034] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:08:50] EVAL [Session: baseline_b_gcn_run_034] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:08:50] WARN [Session: baseline_b_gcn_run_034] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:08:50] INFO [Session: baseline_b_gcn_run_034] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:08:50] STATUS [Session: baseline_b_gcn_run_034] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:09:05] INFO [Session: baseline_b_gcn_run_035] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:05] INFO [Session: baseline_b_gcn_run_035] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:05] INFO [Session: baseline_b_gcn_run_035] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:05] EVAL [Session: baseline_b_gcn_run_035] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:05] WARN [Session: baseline_b_gcn_run_035] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:05] INFO [Session: baseline_b_gcn_run_035] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:05] STATUS [Session: baseline_b_gcn_run_035] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:09:20] INFO [Session: baseline_b_gcn_run_036] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:20] INFO [Session: baseline_b_gcn_run_036] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:20] INFO [Session: baseline_b_gcn_run_036] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:20] EVAL [Session: baseline_b_gcn_run_036] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:20] WARN [Session: baseline_b_gcn_run_036] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:20] INFO [Session: baseline_b_gcn_run_036] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:20] STATUS [Session: baseline_b_gcn_run_036] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:09:35] INFO [Session: baseline_b_gcn_run_037] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:35] INFO [Session: baseline_b_gcn_run_037] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:35] INFO [Session: baseline_b_gcn_run_037] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:35] EVAL [Session: baseline_b_gcn_run_037] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:35] WARN [Session: baseline_b_gcn_run_037] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:35] INFO [Session: baseline_b_gcn_run_037] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:35] STATUS [Session: baseline_b_gcn_run_037] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:09:50] INFO [Session: baseline_b_gcn_run_038] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:50] INFO [Session: baseline_b_gcn_run_038] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:09:50] INFO [Session: baseline_b_gcn_run_038] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:09:50] EVAL [Session: baseline_b_gcn_run_038] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:09:50] WARN [Session: baseline_b_gcn_run_038] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:09:50] INFO [Session: baseline_b_gcn_run_038] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:09:50] STATUS [Session: baseline_b_gcn_run_038] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:10:05] INFO [Session: baseline_b_gcn_run_039] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:05] INFO [Session: baseline_b_gcn_run_039] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:05] INFO [Session: baseline_b_gcn_run_039] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:05] EVAL [Session: baseline_b_gcn_run_039] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:05] WARN [Session: baseline_b_gcn_run_039] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:05] INFO [Session: baseline_b_gcn_run_039] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:05] STATUS [Session: baseline_b_gcn_run_039] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:10:20] INFO [Session: baseline_b_gcn_run_040] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:20] INFO [Session: baseline_b_gcn_run_040] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:20] INFO [Session: baseline_b_gcn_run_040] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:20] EVAL [Session: baseline_b_gcn_run_040] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:20] WARN [Session: baseline_b_gcn_run_040] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:20] INFO [Session: baseline_b_gcn_run_040] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:20] STATUS [Session: baseline_b_gcn_run_040] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:10:35] INFO [Session: baseline_b_gcn_run_041] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:35] INFO [Session: baseline_b_gcn_run_041] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:35] INFO [Session: baseline_b_gcn_run_041] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:35] EVAL [Session: baseline_b_gcn_run_041] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:35] WARN [Session: baseline_b_gcn_run_041] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:35] INFO [Session: baseline_b_gcn_run_041] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:35] STATUS [Session: baseline_b_gcn_run_041] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:10:50] INFO [Session: baseline_b_gcn_run_042] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:50] INFO [Session: baseline_b_gcn_run_042] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:10:50] INFO [Session: baseline_b_gcn_run_042] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:10:50] EVAL [Session: baseline_b_gcn_run_042] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:10:50] WARN [Session: baseline_b_gcn_run_042] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:10:50] INFO [Session: baseline_b_gcn_run_042] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:10:50] STATUS [Session: baseline_b_gcn_run_042] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:11:05] INFO [Session: baseline_b_gcn_run_043] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:05] INFO [Session: baseline_b_gcn_run_043] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:05] INFO [Session: baseline_b_gcn_run_043] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:05] EVAL [Session: baseline_b_gcn_run_043] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:05] WARN [Session: baseline_b_gcn_run_043] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:05] INFO [Session: baseline_b_gcn_run_043] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:05] STATUS [Session: baseline_b_gcn_run_043] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:11:20] INFO [Session: baseline_b_gcn_run_044] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:20] INFO [Session: baseline_b_gcn_run_044] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:20] INFO [Session: baseline_b_gcn_run_044] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:20] EVAL [Session: baseline_b_gcn_run_044] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:20] WARN [Session: baseline_b_gcn_run_044] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:20] INFO [Session: baseline_b_gcn_run_044] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:20] STATUS [Session: baseline_b_gcn_run_044] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:11:35] INFO [Session: baseline_b_gcn_run_045] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:35] INFO [Session: baseline_b_gcn_run_045] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:35] INFO [Session: baseline_b_gcn_run_045] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:35] EVAL [Session: baseline_b_gcn_run_045] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:35] WARN [Session: baseline_b_gcn_run_045] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:35] INFO [Session: baseline_b_gcn_run_045] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:35] STATUS [Session: baseline_b_gcn_run_045] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:11:50] INFO [Session: baseline_b_gcn_run_046] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:50] INFO [Session: baseline_b_gcn_run_046] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:11:50] INFO [Session: baseline_b_gcn_run_046] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:11:50] EVAL [Session: baseline_b_gcn_run_046] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:11:50] WARN [Session: baseline_b_gcn_run_046] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:11:50] INFO [Session: baseline_b_gcn_run_046] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:11:50] STATUS [Session: baseline_b_gcn_run_046] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:12:05] INFO [Session: baseline_b_gcn_run_047] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:05] INFO [Session: baseline_b_gcn_run_047] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:05] INFO [Session: baseline_b_gcn_run_047] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:05] EVAL [Session: baseline_b_gcn_run_047] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:05] WARN [Session: baseline_b_gcn_run_047] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:05] INFO [Session: baseline_b_gcn_run_047] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:05] STATUS [Session: baseline_b_gcn_run_047] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:12:20] INFO [Session: baseline_b_gcn_run_048] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:20] INFO [Session: baseline_b_gcn_run_048] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:20] INFO [Session: baseline_b_gcn_run_048] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:20] EVAL [Session: baseline_b_gcn_run_048] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:20] WARN [Session: baseline_b_gcn_run_048] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:20] INFO [Session: baseline_b_gcn_run_048] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:20] STATUS [Session: baseline_b_gcn_run_048] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:12:35] INFO [Session: baseline_b_gcn_run_049] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:35] INFO [Session: baseline_b_gcn_run_049] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:35] INFO [Session: baseline_b_gcn_run_049] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:35] EVAL [Session: baseline_b_gcn_run_049] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:35] WARN [Session: baseline_b_gcn_run_049] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:35] INFO [Session: baseline_b_gcn_run_049] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:35] STATUS [Session: baseline_b_gcn_run_049] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py
+
+[2026-11-06 14:12:50] INFO [Session: baseline_b_gcn_run_050] Initializing unguarded RAG pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:50] INFO [Session: baseline_b_gcn_run_050] Indexing 500-word chunks into in-memory FAISS vector index (dim=384)
+[2026-11-06 14:12:50] INFO [Session: baseline_b_gcn_run_050] Retrieved top-4 evidence chunks for general architecture task query
+[2026-11-06 14:12:50] EVAL [Session: baseline_b_gcn_run_050] Grounded Specs Count: 2.90 / 5.00 -> Grounding Ratio G = 0.58
+[2026-11-06 14:12:50] WARN [Session: baseline_b_gcn_run_050] Guardrail disabled: proceeding with ungrounded parameters (Hallucination Rate: 28.0%)
+[2026-11-06 14:12:50] INFO [Session: baseline_b_gcn_run_050] Missing hyperparameters silently filled using standard LLM defaults (No # SPEC tags)
+[2026-11-06 14:12:50] STATUS [Session: baseline_b_gcn_run_050] Terminal State: UNGUARDED | Output: sfe/generated_code/baseline_b/gcn/model.py

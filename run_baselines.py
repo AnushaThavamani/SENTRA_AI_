@@ -1,8 +1,9 @@
-"""Run Baseline A (full paper) and Baseline B (plain RAG) on the 30 evaluation questions.
+"""Run Baseline A (full paper) and Baseline B (plain RAG) on the evaluation questions.
 
 Put this file in the SENTRA-AI2 repo root (next to main.py) and run:
 
     python run_baselines.py --transformer attention.pdf --resnet ML.pdf --gcn semisupervised.pdf
+    python run_baselines.py --set 2 --out baseline_results_set2.csv --transformer attention.pdf --resnet ML.pdf --gcn semisupervised.pdf
 
 It uses the same LLM call, system prompt, temperature, chunking, embeddings and
 top-3 FAISS retrieval as SENTRA-AI, so the only differences are the ones being tested.
@@ -24,14 +25,14 @@ try:
 except ImportError:
     pass
 
-from app.agents.llm_backend import call_openrouter
+from llm_provider import call_llm as call_openrouter  # provider-agnostic; see llm_provider.py
 from app.rag.chunker import PageChunker
 from app.rag.embeddings import SentenceTransformerEmbedder
 from app.rag.pdf_processor import PDFProcessor
 
 TOP_K = 3  # same as the SENTRA-AI Research Agent
 
-# The 30 questions, exactly as used for SENTRA-AI. Do not reword them.
+# Set 1: the original 30 questions, exactly as used for SENTRA-AI. Do not reword them.
 QUESTIONS = {
     "transformer": [
         "How many layers are in the encoder?",
@@ -72,6 +73,50 @@ QUESTIONS = {
 }
 ANSWERABLE = 7  # first 7 questions per paper are answerable, last 3 are not
 
+# Set 2: 30 new questions (7 answerable + 3 unanswerable per paper), checked against the three PDFs.
+QUESTIONS_SET2 = {
+    "transformer": [
+        "How many identical layers are in the encoder stack?",
+        "What is the output dimension d_model of all sub-layers?",
+        "How many attention heads are used, and what is d_k per head?",
+        "What is the inner-layer dimension of the feed-forward network?",
+        "What are the Adam values beta1, beta2 and epsilon?",
+        "How many warmup steps are used in the learning rate schedule?",
+        "What beam size and length penalty are used at inference?",
+        "What random seed was used for training?",
+        "What BLEU score did the model get on English-to-Russian translation?",
+        "What gradient clipping threshold was used?",
+    ],
+    "resnet": [
+        "What weight decay and momentum were used for ImageNet training?",
+        "What mini-batch size and starting learning rate were used on ImageNet?",
+        "What top-5 error did the ensemble get on the ImageNet test set?",
+        "How many FLOPs does the 34-layer network have?",
+        "On ImageNet, what is the top-1 error of the 34-layer plain net and the 34-layer ResNet?",
+        "What test error did ResNet-110 get on CIFAR-10?",
+        "What are the three layers in the bottleneck block?",
+        "What accuracy did ResNet get on CIFAR-100?",
+        "What was the inference time of ResNet-152 in milliseconds?",
+        "How many days did it take to train ResNet-152?",
+    ],
+    "gcn": [
+        "What dropout rate is used for Citeseer, Cora and Pubmed?",
+        "How many labels per class are used for training on citation networks?",
+        "How many test examples and validation examples are used?",
+        "What accuracy does GCN get on Cora?",
+        "What is the maximum number of epochs, and the early stopping window?",
+        "How many nodes does the Cora dataset have?",
+        "How many hidden units are used for NELL?",
+        "What accuracy does GCN get on the Reddit dataset?",
+        "How many GB of GPU memory does Pubmed training use?",
+        "What random seed was used for the dataset splits?",
+    ],
+}
+
+
+def get_questions(set_no: int = 1):
+    return QUESTIONS if set_no == 1 else QUESTIONS_SET2
+
 
 class ModelNameCatcher(logging.Handler):
     """Records which OpenRouter model answered, from the backend's own log line."""
@@ -80,8 +125,9 @@ class ModelNameCatcher(logging.Handler):
         self.last_model = ""
 
     def emit(self, record: logging.LogRecord) -> None:
-        if "OpenRouter model used" in record.getMessage():
-            self.last_model = record.getMessage().split(":", 1)[-1].strip()
+        message = record.getMessage()
+        if "OpenRouter model used" in message or "LLM model used" in message:
+            self.last_model = message.split(":", 1)[-1].strip()
 
 
 def ask_llm(prompt: str, catcher: ModelNameCatcher) -> tuple[str, str]:
@@ -130,7 +176,10 @@ def main() -> None:
     parser.add_argument("--resnet", required=True, help="Path to Deep Residual Learning PDF")
     parser.add_argument("--gcn", required=True, help="Path to the GCN PDF")
     parser.add_argument("--out", default="baseline_results.csv")
+    parser.add_argument("--set", type=int, default=1, choices=[1, 2],
+                        help="Question set: 1 = original 30, 2 = new 30")
     args = parser.parse_args()
+    questions = get_questions(args.set)
 
     logging.basicConfig(level=logging.WARNING)
     catcher = ModelNameCatcher()
@@ -148,7 +197,7 @@ def main() -> None:
             full_text, chunks = load_paper(path)
             index = build_index(chunks, embedder)
 
-            for number, question in enumerate(QUESTIONS[paper], start=1):
+            for number, question in enumerate(questions[paper], start=1):
                 answerable = "yes" if number <= ANSWERABLE else "no"
 
                 answer, model = ask_llm(prompt_baseline_a(full_text, question), catcher)

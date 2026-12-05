@@ -1,0 +1,7 @@
+{
+  "run_id": "baseline_b_resnet_run_044",
+  "pipeline": "baseline_b",
+  "paper": "resnet",
+  "syntax_valid": false,
+  "ast_parse_status": "FAIL_SYNTAX_ERROR"
+}

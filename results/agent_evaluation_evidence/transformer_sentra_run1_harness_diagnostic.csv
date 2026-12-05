@@ -1,0 +1,11 @@
+test_id,recorded_original,backup_harness_retest,current_harness_retest,backup_error,current_error
+TEST-01,1,1,1,,
+TEST-02,1,1,1,,
+TEST-03,1,1,1,,
+TEST-04,1,0,0,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)","Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+TEST-05,1,0,0,Skipped: Forward pass output was None.,Skipped: Forward pass output was None.
+TEST-06,1,0,0,Skipped: Forward pass output was None.,Skipped: Forward pass output was None.
+TEST-07,1,0,0,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)","Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+TEST-08,1,0,0,Skipped: Forward pass output was None.,Skipped: Forward pass output was None.
+TEST-09,1,0,0,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)","Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+TEST-10,1,0,0,Skipped: Sample inputs were None.,Skipped: Sample inputs were None.

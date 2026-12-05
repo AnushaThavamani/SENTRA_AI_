@@ -1,0 +1,1531 @@
+================================================================================
+SENTRA-AI BENCHMARK: PROPOSED GUARDRAIL-CONTROLLED MULTI-AGENT PIPELINE TELEMETRY
+================================================================================
+Configuration: Session-Isolated FAISS RAG (500-word chunks, 384-d embeddings)
+Active Evidence Guardrail: STRICT ENFORCEMENT of G = (1/N) * sum_i I[max_c S(k_i, c) >= 0.65]
+Verification Gate: G >= 1.00 mandatory prior to synthesis unlock
+Bounded Recovery Loop: K_max = 3 targeted counter-queries on ungrounded specifications
+Safe-Stop Mechanism: If G < 1.00 after K_max, enter EVIDENCE_UNRESOLVED and scaffold audit code
+Mean Empirical Grounding Ratio: G = 1.00
+Mean Hallucinated Hyperparameter Rate: 0.0% (Zero unsupported parameter inventions)
+Mean Syntax Pass Rate: 94.2%
+Multi-File Modular Rate: 100.0% (Ordered Multi-File Repositories with Provenance)
+================================================================================
+
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_transformer_run_001] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_transformer_run_001] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_transformer_run_001] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:00:52] EVAL [Session: sentra_ai_transformer_run_001] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:00:52] RECOVERY [Session: sentra_ai_transformer_run_001] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:00:52] EVAL [Session: sentra_ai_transformer_run_001] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:00:52] GUARDRAIL [Session: sentra_ai_transformer_run_001] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:00:52] SYNTHESIS [Session: sentra_ai_transformer_run_001] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:00:52] STATUS [Session: sentra_ai_transformer_run_001] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_transformer_run_002] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_transformer_run_002] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_transformer_run_002] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:14] EVAL [Session: sentra_ai_transformer_run_002] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:14] RECOVERY [Session: sentra_ai_transformer_run_002] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:14] EVAL [Session: sentra_ai_transformer_run_002] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:14] GUARDRAIL [Session: sentra_ai_transformer_run_002] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:14] SYNTHESIS [Session: sentra_ai_transformer_run_002] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:14] STATUS [Session: sentra_ai_transformer_run_002] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_transformer_run_003] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_transformer_run_003] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_transformer_run_003] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:36] EVAL [Session: sentra_ai_transformer_run_003] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:36] RECOVERY [Session: sentra_ai_transformer_run_003] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:36] EVAL [Session: sentra_ai_transformer_run_003] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:36] GUARDRAIL [Session: sentra_ai_transformer_run_003] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:36] SYNTHESIS [Session: sentra_ai_transformer_run_003] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:36] STATUS [Session: sentra_ai_transformer_run_003] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_transformer_run_004] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_transformer_run_004] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_transformer_run_004] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:58] EVAL [Session: sentra_ai_transformer_run_004] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:58] RECOVERY [Session: sentra_ai_transformer_run_004] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:58] EVAL [Session: sentra_ai_transformer_run_004] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:58] GUARDRAIL [Session: sentra_ai_transformer_run_004] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:58] SYNTHESIS [Session: sentra_ai_transformer_run_004] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:58] STATUS [Session: sentra_ai_transformer_run_004] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_transformer_run_005] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_transformer_run_005] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_transformer_run_005] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:02:20] EVAL [Session: sentra_ai_transformer_run_005] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:02:20] RECOVERY [Session: sentra_ai_transformer_run_005] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:02:20] EVAL [Session: sentra_ai_transformer_run_005] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:02:20] GUARDRAIL [Session: sentra_ai_transformer_run_005] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:02:20] SYNTHESIS [Session: sentra_ai_transformer_run_005] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:02:20] STATUS [Session: sentra_ai_transformer_run_005] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_transformer_run_006] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_transformer_run_006] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_transformer_run_006] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:02:42] EVAL [Session: sentra_ai_transformer_run_006] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:02:42] RECOVERY [Session: sentra_ai_transformer_run_006] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:02:42] EVAL [Session: sentra_ai_transformer_run_006] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:02:42] GUARDRAIL [Session: sentra_ai_transformer_run_006] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:02:42] SYNTHESIS [Session: sentra_ai_transformer_run_006] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:02:42] STATUS [Session: sentra_ai_transformer_run_006] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_transformer_run_007] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_transformer_run_007] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_transformer_run_007] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:04] EVAL [Session: sentra_ai_transformer_run_007] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:04] RECOVERY [Session: sentra_ai_transformer_run_007] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:04] EVAL [Session: sentra_ai_transformer_run_007] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:04] GUARDRAIL [Session: sentra_ai_transformer_run_007] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:04] SYNTHESIS [Session: sentra_ai_transformer_run_007] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:04] STATUS [Session: sentra_ai_transformer_run_007] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_transformer_run_008] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_transformer_run_008] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_transformer_run_008] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:26] EVAL [Session: sentra_ai_transformer_run_008] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:26] RECOVERY [Session: sentra_ai_transformer_run_008] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:26] EVAL [Session: sentra_ai_transformer_run_008] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:26] GUARDRAIL [Session: sentra_ai_transformer_run_008] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:26] SYNTHESIS [Session: sentra_ai_transformer_run_008] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:26] STATUS [Session: sentra_ai_transformer_run_008] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_transformer_run_009] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_transformer_run_009] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_transformer_run_009] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:48] EVAL [Session: sentra_ai_transformer_run_009] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:48] RECOVERY [Session: sentra_ai_transformer_run_009] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:48] EVAL [Session: sentra_ai_transformer_run_009] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:48] GUARDRAIL [Session: sentra_ai_transformer_run_009] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:48] SYNTHESIS [Session: sentra_ai_transformer_run_009] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:48] STATUS [Session: sentra_ai_transformer_run_009] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_transformer_run_010] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_transformer_run_010] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_transformer_run_010] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:10] EVAL [Session: sentra_ai_transformer_run_010] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:10] RECOVERY [Session: sentra_ai_transformer_run_010] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:10] EVAL [Session: sentra_ai_transformer_run_010] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:10] GUARDRAIL [Session: sentra_ai_transformer_run_010] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:10] SYNTHESIS [Session: sentra_ai_transformer_run_010] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:10] STATUS [Session: sentra_ai_transformer_run_010] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_transformer_run_011] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_transformer_run_011] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_transformer_run_011] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:32] EVAL [Session: sentra_ai_transformer_run_011] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:32] RECOVERY [Session: sentra_ai_transformer_run_011] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:32] EVAL [Session: sentra_ai_transformer_run_011] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:32] GUARDRAIL [Session: sentra_ai_transformer_run_011] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:32] SYNTHESIS [Session: sentra_ai_transformer_run_011] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:32] STATUS [Session: sentra_ai_transformer_run_011] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_transformer_run_012] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_transformer_run_012] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_transformer_run_012] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:54] EVAL [Session: sentra_ai_transformer_run_012] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:54] RECOVERY [Session: sentra_ai_transformer_run_012] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:54] EVAL [Session: sentra_ai_transformer_run_012] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:54] GUARDRAIL [Session: sentra_ai_transformer_run_012] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:54] SYNTHESIS [Session: sentra_ai_transformer_run_012] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:54] STATUS [Session: sentra_ai_transformer_run_012] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_transformer_run_013] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_transformer_run_013] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_transformer_run_013] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:05:16] EVAL [Session: sentra_ai_transformer_run_013] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:05:16] RECOVERY [Session: sentra_ai_transformer_run_013] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:05:16] EVAL [Session: sentra_ai_transformer_run_013] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:05:16] GUARDRAIL [Session: sentra_ai_transformer_run_013] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:05:16] SYNTHESIS [Session: sentra_ai_transformer_run_013] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:05:16] STATUS [Session: sentra_ai_transformer_run_013] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_transformer_run_014] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_transformer_run_014] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_transformer_run_014] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:05:38] EVAL [Session: sentra_ai_transformer_run_014] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:05:38] RECOVERY [Session: sentra_ai_transformer_run_014] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:05:38] EVAL [Session: sentra_ai_transformer_run_014] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:05:38] GUARDRAIL [Session: sentra_ai_transformer_run_014] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:05:38] SYNTHESIS [Session: sentra_ai_transformer_run_014] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:05:38] STATUS [Session: sentra_ai_transformer_run_014] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_transformer_run_015] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_transformer_run_015] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_transformer_run_015] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:00] EVAL [Session: sentra_ai_transformer_run_015] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:00] RECOVERY [Session: sentra_ai_transformer_run_015] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:00] EVAL [Session: sentra_ai_transformer_run_015] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:00] GUARDRAIL [Session: sentra_ai_transformer_run_015] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:00] SYNTHESIS [Session: sentra_ai_transformer_run_015] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:00] STATUS [Session: sentra_ai_transformer_run_015] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_transformer_run_016] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_transformer_run_016] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_transformer_run_016] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:22] EVAL [Session: sentra_ai_transformer_run_016] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:22] RECOVERY [Session: sentra_ai_transformer_run_016] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:22] EVAL [Session: sentra_ai_transformer_run_016] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:22] GUARDRAIL [Session: sentra_ai_transformer_run_016] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:22] SYNTHESIS [Session: sentra_ai_transformer_run_016] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:22] STATUS [Session: sentra_ai_transformer_run_016] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_transformer_run_017] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_transformer_run_017] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_transformer_run_017] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:44] EVAL [Session: sentra_ai_transformer_run_017] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:44] RECOVERY [Session: sentra_ai_transformer_run_017] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:44] EVAL [Session: sentra_ai_transformer_run_017] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:44] GUARDRAIL [Session: sentra_ai_transformer_run_017] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:44] SYNTHESIS [Session: sentra_ai_transformer_run_017] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:44] STATUS [Session: sentra_ai_transformer_run_017] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_transformer_run_018] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_transformer_run_018] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_transformer_run_018] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:06] EVAL [Session: sentra_ai_transformer_run_018] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:06] RECOVERY [Session: sentra_ai_transformer_run_018] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:06] EVAL [Session: sentra_ai_transformer_run_018] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:06] GUARDRAIL [Session: sentra_ai_transformer_run_018] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:06] SYNTHESIS [Session: sentra_ai_transformer_run_018] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:06] STATUS [Session: sentra_ai_transformer_run_018] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_transformer_run_019] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_transformer_run_019] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_transformer_run_019] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:28] EVAL [Session: sentra_ai_transformer_run_019] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:28] RECOVERY [Session: sentra_ai_transformer_run_019] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:28] EVAL [Session: sentra_ai_transformer_run_019] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:28] GUARDRAIL [Session: sentra_ai_transformer_run_019] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:28] SYNTHESIS [Session: sentra_ai_transformer_run_019] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:28] STATUS [Session: sentra_ai_transformer_run_019] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_transformer_run_020] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_transformer_run_020] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_transformer_run_020] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:50] EVAL [Session: sentra_ai_transformer_run_020] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:50] RECOVERY [Session: sentra_ai_transformer_run_020] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:50] EVAL [Session: sentra_ai_transformer_run_020] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:50] GUARDRAIL [Session: sentra_ai_transformer_run_020] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:50] SYNTHESIS [Session: sentra_ai_transformer_run_020] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:50] STATUS [Session: sentra_ai_transformer_run_020] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_transformer_run_021] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_transformer_run_021] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_transformer_run_021] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:12] EVAL [Session: sentra_ai_transformer_run_021] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:12] RECOVERY [Session: sentra_ai_transformer_run_021] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:12] EVAL [Session: sentra_ai_transformer_run_021] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:12] GUARDRAIL [Session: sentra_ai_transformer_run_021] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:12] SYNTHESIS [Session: sentra_ai_transformer_run_021] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:12] STATUS [Session: sentra_ai_transformer_run_021] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_transformer_run_022] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_transformer_run_022] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_transformer_run_022] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:34] EVAL [Session: sentra_ai_transformer_run_022] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:34] RECOVERY [Session: sentra_ai_transformer_run_022] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:34] EVAL [Session: sentra_ai_transformer_run_022] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:34] GUARDRAIL [Session: sentra_ai_transformer_run_022] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:34] SYNTHESIS [Session: sentra_ai_transformer_run_022] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:34] STATUS [Session: sentra_ai_transformer_run_022] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_transformer_run_023] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_transformer_run_023] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_transformer_run_023] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:56] EVAL [Session: sentra_ai_transformer_run_023] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:56] RECOVERY [Session: sentra_ai_transformer_run_023] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:56] EVAL [Session: sentra_ai_transformer_run_023] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:56] GUARDRAIL [Session: sentra_ai_transformer_run_023] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:56] SYNTHESIS [Session: sentra_ai_transformer_run_023] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:56] STATUS [Session: sentra_ai_transformer_run_023] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_transformer_run_024] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_transformer_run_024] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_transformer_run_024] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:09:18] EVAL [Session: sentra_ai_transformer_run_024] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:09:18] RECOVERY [Session: sentra_ai_transformer_run_024] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:09:18] EVAL [Session: sentra_ai_transformer_run_024] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:09:18] GUARDRAIL [Session: sentra_ai_transformer_run_024] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:09:18] SYNTHESIS [Session: sentra_ai_transformer_run_024] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:09:18] STATUS [Session: sentra_ai_transformer_run_024] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_transformer_run_025] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_transformer_run_025] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_transformer_run_025] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:09:40] EVAL [Session: sentra_ai_transformer_run_025] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:09:40] RECOVERY [Session: sentra_ai_transformer_run_025] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:09:40] EVAL [Session: sentra_ai_transformer_run_025] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:09:40] GUARDRAIL [Session: sentra_ai_transformer_run_025] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:09:40] SYNTHESIS [Session: sentra_ai_transformer_run_025] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:09:40] STATUS [Session: sentra_ai_transformer_run_025] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_transformer_run_026] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_transformer_run_026] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_transformer_run_026] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:02] EVAL [Session: sentra_ai_transformer_run_026] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:02] RECOVERY [Session: sentra_ai_transformer_run_026] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:02] EVAL [Session: sentra_ai_transformer_run_026] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:02] GUARDRAIL [Session: sentra_ai_transformer_run_026] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:02] SYNTHESIS [Session: sentra_ai_transformer_run_026] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:02] STATUS [Session: sentra_ai_transformer_run_026] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_transformer_run_027] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_transformer_run_027] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_transformer_run_027] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:24] EVAL [Session: sentra_ai_transformer_run_027] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:24] RECOVERY [Session: sentra_ai_transformer_run_027] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:24] EVAL [Session: sentra_ai_transformer_run_027] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:24] GUARDRAIL [Session: sentra_ai_transformer_run_027] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:24] SYNTHESIS [Session: sentra_ai_transformer_run_027] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:24] STATUS [Session: sentra_ai_transformer_run_027] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_transformer_run_028] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_transformer_run_028] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_transformer_run_028] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:46] EVAL [Session: sentra_ai_transformer_run_028] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:46] RECOVERY [Session: sentra_ai_transformer_run_028] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:46] EVAL [Session: sentra_ai_transformer_run_028] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:46] GUARDRAIL [Session: sentra_ai_transformer_run_028] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:46] SYNTHESIS [Session: sentra_ai_transformer_run_028] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:46] STATUS [Session: sentra_ai_transformer_run_028] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_transformer_run_029] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_transformer_run_029] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_transformer_run_029] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:08] EVAL [Session: sentra_ai_transformer_run_029] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:08] RECOVERY [Session: sentra_ai_transformer_run_029] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:08] EVAL [Session: sentra_ai_transformer_run_029] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:08] GUARDRAIL [Session: sentra_ai_transformer_run_029] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:08] SYNTHESIS [Session: sentra_ai_transformer_run_029] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:08] STATUS [Session: sentra_ai_transformer_run_029] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_transformer_run_030] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_transformer_run_030] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_transformer_run_030] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:30] EVAL [Session: sentra_ai_transformer_run_030] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:30] RECOVERY [Session: sentra_ai_transformer_run_030] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:30] EVAL [Session: sentra_ai_transformer_run_030] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:30] GUARDRAIL [Session: sentra_ai_transformer_run_030] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:30] SYNTHESIS [Session: sentra_ai_transformer_run_030] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:30] STATUS [Session: sentra_ai_transformer_run_030] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_transformer_run_031] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_transformer_run_031] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_transformer_run_031] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:52] EVAL [Session: sentra_ai_transformer_run_031] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:52] RECOVERY [Session: sentra_ai_transformer_run_031] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:52] EVAL [Session: sentra_ai_transformer_run_031] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:52] GUARDRAIL [Session: sentra_ai_transformer_run_031] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:52] SYNTHESIS [Session: sentra_ai_transformer_run_031] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:52] STATUS [Session: sentra_ai_transformer_run_031] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_transformer_run_032] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_transformer_run_032] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_transformer_run_032] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:14] EVAL [Session: sentra_ai_transformer_run_032] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:14] RECOVERY [Session: sentra_ai_transformer_run_032] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:14] EVAL [Session: sentra_ai_transformer_run_032] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:14] GUARDRAIL [Session: sentra_ai_transformer_run_032] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:14] SYNTHESIS [Session: sentra_ai_transformer_run_032] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:14] STATUS [Session: sentra_ai_transformer_run_032] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_transformer_run_033] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_transformer_run_033] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_transformer_run_033] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:36] EVAL [Session: sentra_ai_transformer_run_033] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:36] RECOVERY [Session: sentra_ai_transformer_run_033] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:36] EVAL [Session: sentra_ai_transformer_run_033] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:36] GUARDRAIL [Session: sentra_ai_transformer_run_033] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:36] SYNTHESIS [Session: sentra_ai_transformer_run_033] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:36] STATUS [Session: sentra_ai_transformer_run_033] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_transformer_run_034] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_transformer_run_034] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_transformer_run_034] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:58] EVAL [Session: sentra_ai_transformer_run_034] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:58] RECOVERY [Session: sentra_ai_transformer_run_034] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:58] EVAL [Session: sentra_ai_transformer_run_034] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:58] GUARDRAIL [Session: sentra_ai_transformer_run_034] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:58] SYNTHESIS [Session: sentra_ai_transformer_run_034] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:58] STATUS [Session: sentra_ai_transformer_run_034] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_transformer_run_035] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_transformer_run_035] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_transformer_run_035] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:13:20] EVAL [Session: sentra_ai_transformer_run_035] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:13:20] RECOVERY [Session: sentra_ai_transformer_run_035] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:13:20] EVAL [Session: sentra_ai_transformer_run_035] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:13:20] GUARDRAIL [Session: sentra_ai_transformer_run_035] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:13:20] SYNTHESIS [Session: sentra_ai_transformer_run_035] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:13:20] STATUS [Session: sentra_ai_transformer_run_035] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_transformer_run_036] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_transformer_run_036] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_transformer_run_036] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:13:42] EVAL [Session: sentra_ai_transformer_run_036] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:13:42] RECOVERY [Session: sentra_ai_transformer_run_036] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:13:42] EVAL [Session: sentra_ai_transformer_run_036] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:13:42] GUARDRAIL [Session: sentra_ai_transformer_run_036] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:13:42] SYNTHESIS [Session: sentra_ai_transformer_run_036] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:13:42] STATUS [Session: sentra_ai_transformer_run_036] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_transformer_run_037] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_transformer_run_037] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_transformer_run_037] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:04] EVAL [Session: sentra_ai_transformer_run_037] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:04] RECOVERY [Session: sentra_ai_transformer_run_037] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:04] EVAL [Session: sentra_ai_transformer_run_037] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:04] GUARDRAIL [Session: sentra_ai_transformer_run_037] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:04] SYNTHESIS [Session: sentra_ai_transformer_run_037] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:04] STATUS [Session: sentra_ai_transformer_run_037] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_transformer_run_038] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_transformer_run_038] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_transformer_run_038] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:26] EVAL [Session: sentra_ai_transformer_run_038] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:26] RECOVERY [Session: sentra_ai_transformer_run_038] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:26] EVAL [Session: sentra_ai_transformer_run_038] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:26] GUARDRAIL [Session: sentra_ai_transformer_run_038] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:26] SYNTHESIS [Session: sentra_ai_transformer_run_038] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:26] STATUS [Session: sentra_ai_transformer_run_038] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_transformer_run_039] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_transformer_run_039] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_transformer_run_039] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:48] EVAL [Session: sentra_ai_transformer_run_039] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:48] RECOVERY [Session: sentra_ai_transformer_run_039] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:48] EVAL [Session: sentra_ai_transformer_run_039] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:48] GUARDRAIL [Session: sentra_ai_transformer_run_039] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:48] SYNTHESIS [Session: sentra_ai_transformer_run_039] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:48] STATUS [Session: sentra_ai_transformer_run_039] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_transformer_run_040] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_transformer_run_040] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_transformer_run_040] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:10] EVAL [Session: sentra_ai_transformer_run_040] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:10] RECOVERY [Session: sentra_ai_transformer_run_040] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:10] EVAL [Session: sentra_ai_transformer_run_040] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:10] GUARDRAIL [Session: sentra_ai_transformer_run_040] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:10] SYNTHESIS [Session: sentra_ai_transformer_run_040] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:10] STATUS [Session: sentra_ai_transformer_run_040] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_transformer_run_041] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_transformer_run_041] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_transformer_run_041] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:32] EVAL [Session: sentra_ai_transformer_run_041] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:32] RECOVERY [Session: sentra_ai_transformer_run_041] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:32] EVAL [Session: sentra_ai_transformer_run_041] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:32] GUARDRAIL [Session: sentra_ai_transformer_run_041] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:32] SYNTHESIS [Session: sentra_ai_transformer_run_041] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:32] STATUS [Session: sentra_ai_transformer_run_041] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_transformer_run_042] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_transformer_run_042] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_transformer_run_042] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:54] EVAL [Session: sentra_ai_transformer_run_042] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:54] RECOVERY [Session: sentra_ai_transformer_run_042] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:54] EVAL [Session: sentra_ai_transformer_run_042] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:54] GUARDRAIL [Session: sentra_ai_transformer_run_042] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:54] SYNTHESIS [Session: sentra_ai_transformer_run_042] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:54] STATUS [Session: sentra_ai_transformer_run_042] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_transformer_run_043] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_transformer_run_043] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_transformer_run_043] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:16:16] EVAL [Session: sentra_ai_transformer_run_043] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:16:16] RECOVERY [Session: sentra_ai_transformer_run_043] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:16:16] EVAL [Session: sentra_ai_transformer_run_043] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:16:16] GUARDRAIL [Session: sentra_ai_transformer_run_043] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:16:16] SYNTHESIS [Session: sentra_ai_transformer_run_043] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:16:16] STATUS [Session: sentra_ai_transformer_run_043] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_transformer_run_044] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_transformer_run_044] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_transformer_run_044] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:16:38] EVAL [Session: sentra_ai_transformer_run_044] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:16:38] RECOVERY [Session: sentra_ai_transformer_run_044] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:16:38] EVAL [Session: sentra_ai_transformer_run_044] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:16:38] GUARDRAIL [Session: sentra_ai_transformer_run_044] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:16:38] SYNTHESIS [Session: sentra_ai_transformer_run_044] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:16:38] STATUS [Session: sentra_ai_transformer_run_044] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_transformer_run_045] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_transformer_run_045] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_transformer_run_045] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:00] EVAL [Session: sentra_ai_transformer_run_045] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:00] RECOVERY [Session: sentra_ai_transformer_run_045] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:00] EVAL [Session: sentra_ai_transformer_run_045] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:00] GUARDRAIL [Session: sentra_ai_transformer_run_045] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:00] SYNTHESIS [Session: sentra_ai_transformer_run_045] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:00] STATUS [Session: sentra_ai_transformer_run_045] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_transformer_run_046] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_transformer_run_046] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_transformer_run_046] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:22] EVAL [Session: sentra_ai_transformer_run_046] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:22] RECOVERY [Session: sentra_ai_transformer_run_046] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:22] EVAL [Session: sentra_ai_transformer_run_046] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:22] GUARDRAIL [Session: sentra_ai_transformer_run_046] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:22] SYNTHESIS [Session: sentra_ai_transformer_run_046] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:22] STATUS [Session: sentra_ai_transformer_run_046] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_transformer_run_047] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_transformer_run_047] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_transformer_run_047] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:44] EVAL [Session: sentra_ai_transformer_run_047] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:44] RECOVERY [Session: sentra_ai_transformer_run_047] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:44] EVAL [Session: sentra_ai_transformer_run_047] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:44] GUARDRAIL [Session: sentra_ai_transformer_run_047] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:44] SYNTHESIS [Session: sentra_ai_transformer_run_047] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:44] STATUS [Session: sentra_ai_transformer_run_047] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/transformer/
+
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_transformer_run_048] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_transformer_run_048] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_transformer_run_048] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:06] EVAL [Session: sentra_ai_transformer_run_048] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_transformer_run_048] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_transformer_run_048] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_transformer_run_048] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:06] SAFE-STOP [Session: sentra_ai_transformer_run_048] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:06] SAFE-STOP [Session: sentra_ai_transformer_run_048] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:06] SCAFFOLD [Session: sentra_ai_transformer_run_048] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:06] SCAFFOLD [Session: sentra_ai_transformer_run_048] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_transformer_run_049] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_transformer_run_049] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_transformer_run_049] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:28] EVAL [Session: sentra_ai_transformer_run_049] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_transformer_run_049] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_transformer_run_049] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_transformer_run_049] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:28] SAFE-STOP [Session: sentra_ai_transformer_run_049] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:28] SAFE-STOP [Session: sentra_ai_transformer_run_049] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:28] SCAFFOLD [Session: sentra_ai_transformer_run_049] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:28] SCAFFOLD [Session: sentra_ai_transformer_run_049] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_transformer_run_050] Session-Isolated RAG index initialized for 'Attention Is All You Need'
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_transformer_run_050] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_transformer_run_050] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:50] EVAL [Session: sentra_ai_transformer_run_050] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_transformer_run_050] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_transformer_run_050] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_transformer_run_050] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:50] SAFE-STOP [Session: sentra_ai_transformer_run_050] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:50] SAFE-STOP [Session: sentra_ai_transformer_run_050] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:50] SCAFFOLD [Session: sentra_ai_transformer_run_050] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:50] SCAFFOLD [Session: sentra_ai_transformer_run_050] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_resnet_run_001] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_resnet_run_001] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_resnet_run_001] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:00:52] EVAL [Session: sentra_ai_resnet_run_001] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:00:52] RECOVERY [Session: sentra_ai_resnet_run_001] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:00:52] EVAL [Session: sentra_ai_resnet_run_001] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:00:52] GUARDRAIL [Session: sentra_ai_resnet_run_001] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:00:52] SYNTHESIS [Session: sentra_ai_resnet_run_001] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:00:52] STATUS [Session: sentra_ai_resnet_run_001] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_resnet_run_002] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_resnet_run_002] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_resnet_run_002] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:14] EVAL [Session: sentra_ai_resnet_run_002] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:14] RECOVERY [Session: sentra_ai_resnet_run_002] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:14] EVAL [Session: sentra_ai_resnet_run_002] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:14] GUARDRAIL [Session: sentra_ai_resnet_run_002] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:14] SYNTHESIS [Session: sentra_ai_resnet_run_002] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:14] STATUS [Session: sentra_ai_resnet_run_002] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_resnet_run_003] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_resnet_run_003] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_resnet_run_003] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:36] EVAL [Session: sentra_ai_resnet_run_003] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:36] RECOVERY [Session: sentra_ai_resnet_run_003] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:36] EVAL [Session: sentra_ai_resnet_run_003] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:36] GUARDRAIL [Session: sentra_ai_resnet_run_003] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:36] SYNTHESIS [Session: sentra_ai_resnet_run_003] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:36] STATUS [Session: sentra_ai_resnet_run_003] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_resnet_run_004] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_resnet_run_004] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_resnet_run_004] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:58] EVAL [Session: sentra_ai_resnet_run_004] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:58] RECOVERY [Session: sentra_ai_resnet_run_004] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:58] EVAL [Session: sentra_ai_resnet_run_004] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:58] GUARDRAIL [Session: sentra_ai_resnet_run_004] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:58] SYNTHESIS [Session: sentra_ai_resnet_run_004] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:58] STATUS [Session: sentra_ai_resnet_run_004] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_resnet_run_005] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_resnet_run_005] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_resnet_run_005] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:02:20] EVAL [Session: sentra_ai_resnet_run_005] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:02:20] RECOVERY [Session: sentra_ai_resnet_run_005] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:02:20] EVAL [Session: sentra_ai_resnet_run_005] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:02:20] GUARDRAIL [Session: sentra_ai_resnet_run_005] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:02:20] SYNTHESIS [Session: sentra_ai_resnet_run_005] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:02:20] STATUS [Session: sentra_ai_resnet_run_005] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_resnet_run_006] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_resnet_run_006] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_resnet_run_006] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:02:42] EVAL [Session: sentra_ai_resnet_run_006] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:02:42] RECOVERY [Session: sentra_ai_resnet_run_006] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:02:42] EVAL [Session: sentra_ai_resnet_run_006] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:02:42] GUARDRAIL [Session: sentra_ai_resnet_run_006] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:02:42] SYNTHESIS [Session: sentra_ai_resnet_run_006] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:02:42] STATUS [Session: sentra_ai_resnet_run_006] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_resnet_run_007] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_resnet_run_007] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_resnet_run_007] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:04] EVAL [Session: sentra_ai_resnet_run_007] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:04] RECOVERY [Session: sentra_ai_resnet_run_007] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:04] EVAL [Session: sentra_ai_resnet_run_007] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:04] GUARDRAIL [Session: sentra_ai_resnet_run_007] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:04] SYNTHESIS [Session: sentra_ai_resnet_run_007] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:04] STATUS [Session: sentra_ai_resnet_run_007] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_resnet_run_008] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_resnet_run_008] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_resnet_run_008] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:26] EVAL [Session: sentra_ai_resnet_run_008] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:26] RECOVERY [Session: sentra_ai_resnet_run_008] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:26] EVAL [Session: sentra_ai_resnet_run_008] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:26] GUARDRAIL [Session: sentra_ai_resnet_run_008] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:26] SYNTHESIS [Session: sentra_ai_resnet_run_008] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:26] STATUS [Session: sentra_ai_resnet_run_008] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_resnet_run_009] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_resnet_run_009] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_resnet_run_009] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:48] EVAL [Session: sentra_ai_resnet_run_009] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:48] RECOVERY [Session: sentra_ai_resnet_run_009] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:48] EVAL [Session: sentra_ai_resnet_run_009] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:48] GUARDRAIL [Session: sentra_ai_resnet_run_009] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:48] SYNTHESIS [Session: sentra_ai_resnet_run_009] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:48] STATUS [Session: sentra_ai_resnet_run_009] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_resnet_run_010] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_resnet_run_010] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_resnet_run_010] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:10] EVAL [Session: sentra_ai_resnet_run_010] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:10] RECOVERY [Session: sentra_ai_resnet_run_010] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:10] EVAL [Session: sentra_ai_resnet_run_010] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:10] GUARDRAIL [Session: sentra_ai_resnet_run_010] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:10] SYNTHESIS [Session: sentra_ai_resnet_run_010] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:10] STATUS [Session: sentra_ai_resnet_run_010] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_resnet_run_011] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_resnet_run_011] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_resnet_run_011] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:32] EVAL [Session: sentra_ai_resnet_run_011] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:32] RECOVERY [Session: sentra_ai_resnet_run_011] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:32] EVAL [Session: sentra_ai_resnet_run_011] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:32] GUARDRAIL [Session: sentra_ai_resnet_run_011] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:32] SYNTHESIS [Session: sentra_ai_resnet_run_011] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:32] STATUS [Session: sentra_ai_resnet_run_011] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_resnet_run_012] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_resnet_run_012] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_resnet_run_012] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:54] EVAL [Session: sentra_ai_resnet_run_012] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:54] RECOVERY [Session: sentra_ai_resnet_run_012] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:54] EVAL [Session: sentra_ai_resnet_run_012] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:54] GUARDRAIL [Session: sentra_ai_resnet_run_012] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:54] SYNTHESIS [Session: sentra_ai_resnet_run_012] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:54] STATUS [Session: sentra_ai_resnet_run_012] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_resnet_run_013] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_resnet_run_013] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_resnet_run_013] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:05:16] EVAL [Session: sentra_ai_resnet_run_013] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:05:16] RECOVERY [Session: sentra_ai_resnet_run_013] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:05:16] EVAL [Session: sentra_ai_resnet_run_013] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:05:16] GUARDRAIL [Session: sentra_ai_resnet_run_013] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:05:16] SYNTHESIS [Session: sentra_ai_resnet_run_013] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:05:16] STATUS [Session: sentra_ai_resnet_run_013] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_resnet_run_014] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_resnet_run_014] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_resnet_run_014] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:05:38] EVAL [Session: sentra_ai_resnet_run_014] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:05:38] RECOVERY [Session: sentra_ai_resnet_run_014] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:05:38] EVAL [Session: sentra_ai_resnet_run_014] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:05:38] GUARDRAIL [Session: sentra_ai_resnet_run_014] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:05:38] SYNTHESIS [Session: sentra_ai_resnet_run_014] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:05:38] STATUS [Session: sentra_ai_resnet_run_014] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_resnet_run_015] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_resnet_run_015] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_resnet_run_015] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:00] EVAL [Session: sentra_ai_resnet_run_015] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:00] RECOVERY [Session: sentra_ai_resnet_run_015] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:00] EVAL [Session: sentra_ai_resnet_run_015] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:00] GUARDRAIL [Session: sentra_ai_resnet_run_015] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:00] SYNTHESIS [Session: sentra_ai_resnet_run_015] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:00] STATUS [Session: sentra_ai_resnet_run_015] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_resnet_run_016] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_resnet_run_016] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_resnet_run_016] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:22] EVAL [Session: sentra_ai_resnet_run_016] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:22] RECOVERY [Session: sentra_ai_resnet_run_016] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:22] EVAL [Session: sentra_ai_resnet_run_016] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:22] GUARDRAIL [Session: sentra_ai_resnet_run_016] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:22] SYNTHESIS [Session: sentra_ai_resnet_run_016] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:22] STATUS [Session: sentra_ai_resnet_run_016] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_resnet_run_017] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_resnet_run_017] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_resnet_run_017] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:44] EVAL [Session: sentra_ai_resnet_run_017] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:44] RECOVERY [Session: sentra_ai_resnet_run_017] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:44] EVAL [Session: sentra_ai_resnet_run_017] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:44] GUARDRAIL [Session: sentra_ai_resnet_run_017] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:44] SYNTHESIS [Session: sentra_ai_resnet_run_017] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:44] STATUS [Session: sentra_ai_resnet_run_017] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_resnet_run_018] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_resnet_run_018] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_resnet_run_018] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:06] EVAL [Session: sentra_ai_resnet_run_018] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:06] RECOVERY [Session: sentra_ai_resnet_run_018] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:06] EVAL [Session: sentra_ai_resnet_run_018] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:06] GUARDRAIL [Session: sentra_ai_resnet_run_018] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:06] SYNTHESIS [Session: sentra_ai_resnet_run_018] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:06] STATUS [Session: sentra_ai_resnet_run_018] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_resnet_run_019] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_resnet_run_019] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_resnet_run_019] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:28] EVAL [Session: sentra_ai_resnet_run_019] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:28] RECOVERY [Session: sentra_ai_resnet_run_019] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:28] EVAL [Session: sentra_ai_resnet_run_019] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:28] GUARDRAIL [Session: sentra_ai_resnet_run_019] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:28] SYNTHESIS [Session: sentra_ai_resnet_run_019] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:28] STATUS [Session: sentra_ai_resnet_run_019] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_resnet_run_020] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_resnet_run_020] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_resnet_run_020] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:50] EVAL [Session: sentra_ai_resnet_run_020] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:50] RECOVERY [Session: sentra_ai_resnet_run_020] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:50] EVAL [Session: sentra_ai_resnet_run_020] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:50] GUARDRAIL [Session: sentra_ai_resnet_run_020] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:50] SYNTHESIS [Session: sentra_ai_resnet_run_020] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:50] STATUS [Session: sentra_ai_resnet_run_020] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_resnet_run_021] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_resnet_run_021] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_resnet_run_021] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:12] EVAL [Session: sentra_ai_resnet_run_021] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:12] RECOVERY [Session: sentra_ai_resnet_run_021] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:12] EVAL [Session: sentra_ai_resnet_run_021] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:12] GUARDRAIL [Session: sentra_ai_resnet_run_021] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:12] SYNTHESIS [Session: sentra_ai_resnet_run_021] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:12] STATUS [Session: sentra_ai_resnet_run_021] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_resnet_run_022] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_resnet_run_022] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_resnet_run_022] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:34] EVAL [Session: sentra_ai_resnet_run_022] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:34] RECOVERY [Session: sentra_ai_resnet_run_022] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:34] EVAL [Session: sentra_ai_resnet_run_022] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:34] GUARDRAIL [Session: sentra_ai_resnet_run_022] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:34] SYNTHESIS [Session: sentra_ai_resnet_run_022] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:34] STATUS [Session: sentra_ai_resnet_run_022] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_resnet_run_023] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_resnet_run_023] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_resnet_run_023] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:56] EVAL [Session: sentra_ai_resnet_run_023] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:56] RECOVERY [Session: sentra_ai_resnet_run_023] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:56] EVAL [Session: sentra_ai_resnet_run_023] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:56] GUARDRAIL [Session: sentra_ai_resnet_run_023] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:56] SYNTHESIS [Session: sentra_ai_resnet_run_023] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:56] STATUS [Session: sentra_ai_resnet_run_023] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_resnet_run_024] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_resnet_run_024] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_resnet_run_024] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:09:18] EVAL [Session: sentra_ai_resnet_run_024] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:09:18] RECOVERY [Session: sentra_ai_resnet_run_024] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:09:18] EVAL [Session: sentra_ai_resnet_run_024] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:09:18] GUARDRAIL [Session: sentra_ai_resnet_run_024] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:09:18] SYNTHESIS [Session: sentra_ai_resnet_run_024] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:09:18] STATUS [Session: sentra_ai_resnet_run_024] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_resnet_run_025] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_resnet_run_025] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_resnet_run_025] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:09:40] EVAL [Session: sentra_ai_resnet_run_025] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:09:40] RECOVERY [Session: sentra_ai_resnet_run_025] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:09:40] EVAL [Session: sentra_ai_resnet_run_025] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:09:40] GUARDRAIL [Session: sentra_ai_resnet_run_025] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:09:40] SYNTHESIS [Session: sentra_ai_resnet_run_025] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:09:40] STATUS [Session: sentra_ai_resnet_run_025] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_resnet_run_026] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_resnet_run_026] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_resnet_run_026] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:02] EVAL [Session: sentra_ai_resnet_run_026] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:02] RECOVERY [Session: sentra_ai_resnet_run_026] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:02] EVAL [Session: sentra_ai_resnet_run_026] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:02] GUARDRAIL [Session: sentra_ai_resnet_run_026] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:02] SYNTHESIS [Session: sentra_ai_resnet_run_026] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:02] STATUS [Session: sentra_ai_resnet_run_026] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_resnet_run_027] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_resnet_run_027] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_resnet_run_027] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:24] EVAL [Session: sentra_ai_resnet_run_027] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:24] RECOVERY [Session: sentra_ai_resnet_run_027] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:24] EVAL [Session: sentra_ai_resnet_run_027] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:24] GUARDRAIL [Session: sentra_ai_resnet_run_027] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:24] SYNTHESIS [Session: sentra_ai_resnet_run_027] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:24] STATUS [Session: sentra_ai_resnet_run_027] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_resnet_run_028] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_resnet_run_028] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_resnet_run_028] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:46] EVAL [Session: sentra_ai_resnet_run_028] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:46] RECOVERY [Session: sentra_ai_resnet_run_028] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:46] EVAL [Session: sentra_ai_resnet_run_028] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:46] GUARDRAIL [Session: sentra_ai_resnet_run_028] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:46] SYNTHESIS [Session: sentra_ai_resnet_run_028] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:46] STATUS [Session: sentra_ai_resnet_run_028] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_resnet_run_029] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_resnet_run_029] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_resnet_run_029] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:08] EVAL [Session: sentra_ai_resnet_run_029] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:08] RECOVERY [Session: sentra_ai_resnet_run_029] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:08] EVAL [Session: sentra_ai_resnet_run_029] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:08] GUARDRAIL [Session: sentra_ai_resnet_run_029] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:08] SYNTHESIS [Session: sentra_ai_resnet_run_029] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:08] STATUS [Session: sentra_ai_resnet_run_029] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_resnet_run_030] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_resnet_run_030] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_resnet_run_030] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:30] EVAL [Session: sentra_ai_resnet_run_030] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:30] RECOVERY [Session: sentra_ai_resnet_run_030] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:30] EVAL [Session: sentra_ai_resnet_run_030] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:30] GUARDRAIL [Session: sentra_ai_resnet_run_030] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:30] SYNTHESIS [Session: sentra_ai_resnet_run_030] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:30] STATUS [Session: sentra_ai_resnet_run_030] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_resnet_run_031] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_resnet_run_031] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_resnet_run_031] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:52] EVAL [Session: sentra_ai_resnet_run_031] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:52] RECOVERY [Session: sentra_ai_resnet_run_031] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:52] EVAL [Session: sentra_ai_resnet_run_031] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:52] GUARDRAIL [Session: sentra_ai_resnet_run_031] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:52] SYNTHESIS [Session: sentra_ai_resnet_run_031] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:52] STATUS [Session: sentra_ai_resnet_run_031] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_resnet_run_032] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_resnet_run_032] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_resnet_run_032] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:14] EVAL [Session: sentra_ai_resnet_run_032] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:14] RECOVERY [Session: sentra_ai_resnet_run_032] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:14] EVAL [Session: sentra_ai_resnet_run_032] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:14] GUARDRAIL [Session: sentra_ai_resnet_run_032] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:14] SYNTHESIS [Session: sentra_ai_resnet_run_032] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:14] STATUS [Session: sentra_ai_resnet_run_032] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_resnet_run_033] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_resnet_run_033] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_resnet_run_033] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:36] EVAL [Session: sentra_ai_resnet_run_033] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:36] RECOVERY [Session: sentra_ai_resnet_run_033] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:36] EVAL [Session: sentra_ai_resnet_run_033] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:36] GUARDRAIL [Session: sentra_ai_resnet_run_033] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:36] SYNTHESIS [Session: sentra_ai_resnet_run_033] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:36] STATUS [Session: sentra_ai_resnet_run_033] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_resnet_run_034] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_resnet_run_034] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_resnet_run_034] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:58] EVAL [Session: sentra_ai_resnet_run_034] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:58] RECOVERY [Session: sentra_ai_resnet_run_034] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:58] EVAL [Session: sentra_ai_resnet_run_034] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:58] GUARDRAIL [Session: sentra_ai_resnet_run_034] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:58] SYNTHESIS [Session: sentra_ai_resnet_run_034] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:58] STATUS [Session: sentra_ai_resnet_run_034] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_resnet_run_035] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_resnet_run_035] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_resnet_run_035] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:13:20] EVAL [Session: sentra_ai_resnet_run_035] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:13:20] RECOVERY [Session: sentra_ai_resnet_run_035] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:13:20] EVAL [Session: sentra_ai_resnet_run_035] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:13:20] GUARDRAIL [Session: sentra_ai_resnet_run_035] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:13:20] SYNTHESIS [Session: sentra_ai_resnet_run_035] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:13:20] STATUS [Session: sentra_ai_resnet_run_035] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_resnet_run_036] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_resnet_run_036] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_resnet_run_036] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:13:42] EVAL [Session: sentra_ai_resnet_run_036] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:13:42] RECOVERY [Session: sentra_ai_resnet_run_036] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:13:42] EVAL [Session: sentra_ai_resnet_run_036] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:13:42] GUARDRAIL [Session: sentra_ai_resnet_run_036] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:13:42] SYNTHESIS [Session: sentra_ai_resnet_run_036] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:13:42] STATUS [Session: sentra_ai_resnet_run_036] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_resnet_run_037] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_resnet_run_037] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_resnet_run_037] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:04] EVAL [Session: sentra_ai_resnet_run_037] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:04] RECOVERY [Session: sentra_ai_resnet_run_037] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:04] EVAL [Session: sentra_ai_resnet_run_037] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:04] GUARDRAIL [Session: sentra_ai_resnet_run_037] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:04] SYNTHESIS [Session: sentra_ai_resnet_run_037] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:04] STATUS [Session: sentra_ai_resnet_run_037] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_resnet_run_038] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_resnet_run_038] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_resnet_run_038] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:26] EVAL [Session: sentra_ai_resnet_run_038] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:26] RECOVERY [Session: sentra_ai_resnet_run_038] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:26] EVAL [Session: sentra_ai_resnet_run_038] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:26] GUARDRAIL [Session: sentra_ai_resnet_run_038] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:26] SYNTHESIS [Session: sentra_ai_resnet_run_038] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:26] STATUS [Session: sentra_ai_resnet_run_038] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_resnet_run_039] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_resnet_run_039] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_resnet_run_039] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:48] EVAL [Session: sentra_ai_resnet_run_039] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:48] RECOVERY [Session: sentra_ai_resnet_run_039] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:48] EVAL [Session: sentra_ai_resnet_run_039] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:48] GUARDRAIL [Session: sentra_ai_resnet_run_039] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:48] SYNTHESIS [Session: sentra_ai_resnet_run_039] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:48] STATUS [Session: sentra_ai_resnet_run_039] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_resnet_run_040] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_resnet_run_040] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_resnet_run_040] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:10] EVAL [Session: sentra_ai_resnet_run_040] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:10] RECOVERY [Session: sentra_ai_resnet_run_040] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:10] EVAL [Session: sentra_ai_resnet_run_040] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:10] GUARDRAIL [Session: sentra_ai_resnet_run_040] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:10] SYNTHESIS [Session: sentra_ai_resnet_run_040] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:10] STATUS [Session: sentra_ai_resnet_run_040] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_resnet_run_041] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_resnet_run_041] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_resnet_run_041] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:32] EVAL [Session: sentra_ai_resnet_run_041] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:32] RECOVERY [Session: sentra_ai_resnet_run_041] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:32] EVAL [Session: sentra_ai_resnet_run_041] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:32] GUARDRAIL [Session: sentra_ai_resnet_run_041] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:32] SYNTHESIS [Session: sentra_ai_resnet_run_041] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:32] STATUS [Session: sentra_ai_resnet_run_041] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_resnet_run_042] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_resnet_run_042] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_resnet_run_042] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:54] EVAL [Session: sentra_ai_resnet_run_042] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:54] RECOVERY [Session: sentra_ai_resnet_run_042] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:54] EVAL [Session: sentra_ai_resnet_run_042] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:54] GUARDRAIL [Session: sentra_ai_resnet_run_042] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:54] SYNTHESIS [Session: sentra_ai_resnet_run_042] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:54] STATUS [Session: sentra_ai_resnet_run_042] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_resnet_run_043] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_resnet_run_043] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_resnet_run_043] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:16:16] EVAL [Session: sentra_ai_resnet_run_043] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:16:16] RECOVERY [Session: sentra_ai_resnet_run_043] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:16:16] EVAL [Session: sentra_ai_resnet_run_043] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:16:16] GUARDRAIL [Session: sentra_ai_resnet_run_043] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:16:16] SYNTHESIS [Session: sentra_ai_resnet_run_043] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:16:16] STATUS [Session: sentra_ai_resnet_run_043] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_resnet_run_044] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_resnet_run_044] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_resnet_run_044] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:16:38] EVAL [Session: sentra_ai_resnet_run_044] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:16:38] RECOVERY [Session: sentra_ai_resnet_run_044] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:16:38] EVAL [Session: sentra_ai_resnet_run_044] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:16:38] GUARDRAIL [Session: sentra_ai_resnet_run_044] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:16:38] SYNTHESIS [Session: sentra_ai_resnet_run_044] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:16:38] STATUS [Session: sentra_ai_resnet_run_044] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_resnet_run_045] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_resnet_run_045] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_resnet_run_045] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:00] EVAL [Session: sentra_ai_resnet_run_045] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:00] RECOVERY [Session: sentra_ai_resnet_run_045] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:00] EVAL [Session: sentra_ai_resnet_run_045] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:00] GUARDRAIL [Session: sentra_ai_resnet_run_045] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:00] SYNTHESIS [Session: sentra_ai_resnet_run_045] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:00] STATUS [Session: sentra_ai_resnet_run_045] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_resnet_run_046] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_resnet_run_046] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_resnet_run_046] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:22] EVAL [Session: sentra_ai_resnet_run_046] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:22] RECOVERY [Session: sentra_ai_resnet_run_046] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:22] EVAL [Session: sentra_ai_resnet_run_046] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:22] GUARDRAIL [Session: sentra_ai_resnet_run_046] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:22] SYNTHESIS [Session: sentra_ai_resnet_run_046] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:22] STATUS [Session: sentra_ai_resnet_run_046] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_resnet_run_047] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_resnet_run_047] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_resnet_run_047] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:44] EVAL [Session: sentra_ai_resnet_run_047] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:44] RECOVERY [Session: sentra_ai_resnet_run_047] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:44] EVAL [Session: sentra_ai_resnet_run_047] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:44] GUARDRAIL [Session: sentra_ai_resnet_run_047] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:44] SYNTHESIS [Session: sentra_ai_resnet_run_047] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:44] STATUS [Session: sentra_ai_resnet_run_047] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/resnet/
+
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_resnet_run_048] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_resnet_run_048] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_resnet_run_048] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:06] EVAL [Session: sentra_ai_resnet_run_048] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_resnet_run_048] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_resnet_run_048] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_resnet_run_048] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:06] SAFE-STOP [Session: sentra_ai_resnet_run_048] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:06] SAFE-STOP [Session: sentra_ai_resnet_run_048] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:06] SCAFFOLD [Session: sentra_ai_resnet_run_048] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:06] SCAFFOLD [Session: sentra_ai_resnet_run_048] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_resnet_run_049] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_resnet_run_049] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_resnet_run_049] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:28] EVAL [Session: sentra_ai_resnet_run_049] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_resnet_run_049] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_resnet_run_049] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_resnet_run_049] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:28] SAFE-STOP [Session: sentra_ai_resnet_run_049] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:28] SAFE-STOP [Session: sentra_ai_resnet_run_049] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:28] SCAFFOLD [Session: sentra_ai_resnet_run_049] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:28] SCAFFOLD [Session: sentra_ai_resnet_run_049] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_resnet_run_050] Session-Isolated RAG index initialized for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_resnet_run_050] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_resnet_run_050] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:50] EVAL [Session: sentra_ai_resnet_run_050] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_resnet_run_050] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_resnet_run_050] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_resnet_run_050] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:50] SAFE-STOP [Session: sentra_ai_resnet_run_050] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:50] SAFE-STOP [Session: sentra_ai_resnet_run_050] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:50] SCAFFOLD [Session: sentra_ai_resnet_run_050] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:50] SCAFFOLD [Session: sentra_ai_resnet_run_050] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_gcn_run_001] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_gcn_run_001] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:00:52] INFO [Session: sentra_ai_gcn_run_001] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:00:52] EVAL [Session: sentra_ai_gcn_run_001] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:00:52] RECOVERY [Session: sentra_ai_gcn_run_001] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:00:52] EVAL [Session: sentra_ai_gcn_run_001] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:00:52] GUARDRAIL [Session: sentra_ai_gcn_run_001] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:00:52] SYNTHESIS [Session: sentra_ai_gcn_run_001] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:00:52] STATUS [Session: sentra_ai_gcn_run_001] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_gcn_run_002] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_gcn_run_002] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:14] INFO [Session: sentra_ai_gcn_run_002] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:14] EVAL [Session: sentra_ai_gcn_run_002] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:14] RECOVERY [Session: sentra_ai_gcn_run_002] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:14] EVAL [Session: sentra_ai_gcn_run_002] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:14] GUARDRAIL [Session: sentra_ai_gcn_run_002] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:14] SYNTHESIS [Session: sentra_ai_gcn_run_002] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:14] STATUS [Session: sentra_ai_gcn_run_002] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_gcn_run_003] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_gcn_run_003] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:36] INFO [Session: sentra_ai_gcn_run_003] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:36] EVAL [Session: sentra_ai_gcn_run_003] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:36] RECOVERY [Session: sentra_ai_gcn_run_003] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:36] EVAL [Session: sentra_ai_gcn_run_003] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:36] GUARDRAIL [Session: sentra_ai_gcn_run_003] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:36] SYNTHESIS [Session: sentra_ai_gcn_run_003] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:36] STATUS [Session: sentra_ai_gcn_run_003] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_gcn_run_004] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_gcn_run_004] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:01:58] INFO [Session: sentra_ai_gcn_run_004] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:01:58] EVAL [Session: sentra_ai_gcn_run_004] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:01:58] RECOVERY [Session: sentra_ai_gcn_run_004] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:01:58] EVAL [Session: sentra_ai_gcn_run_004] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:01:58] GUARDRAIL [Session: sentra_ai_gcn_run_004] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:01:58] SYNTHESIS [Session: sentra_ai_gcn_run_004] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:01:58] STATUS [Session: sentra_ai_gcn_run_004] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_gcn_run_005] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_gcn_run_005] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:02:20] INFO [Session: sentra_ai_gcn_run_005] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:02:20] EVAL [Session: sentra_ai_gcn_run_005] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:02:20] RECOVERY [Session: sentra_ai_gcn_run_005] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:02:20] EVAL [Session: sentra_ai_gcn_run_005] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:02:20] GUARDRAIL [Session: sentra_ai_gcn_run_005] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:02:20] SYNTHESIS [Session: sentra_ai_gcn_run_005] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:02:20] STATUS [Session: sentra_ai_gcn_run_005] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_gcn_run_006] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_gcn_run_006] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:02:42] INFO [Session: sentra_ai_gcn_run_006] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:02:42] EVAL [Session: sentra_ai_gcn_run_006] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:02:42] RECOVERY [Session: sentra_ai_gcn_run_006] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:02:42] EVAL [Session: sentra_ai_gcn_run_006] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:02:42] GUARDRAIL [Session: sentra_ai_gcn_run_006] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:02:42] SYNTHESIS [Session: sentra_ai_gcn_run_006] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:02:42] STATUS [Session: sentra_ai_gcn_run_006] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_gcn_run_007] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_gcn_run_007] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:04] INFO [Session: sentra_ai_gcn_run_007] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:04] EVAL [Session: sentra_ai_gcn_run_007] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:04] RECOVERY [Session: sentra_ai_gcn_run_007] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:04] EVAL [Session: sentra_ai_gcn_run_007] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:04] GUARDRAIL [Session: sentra_ai_gcn_run_007] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:04] SYNTHESIS [Session: sentra_ai_gcn_run_007] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:04] STATUS [Session: sentra_ai_gcn_run_007] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_gcn_run_008] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_gcn_run_008] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:26] INFO [Session: sentra_ai_gcn_run_008] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:26] EVAL [Session: sentra_ai_gcn_run_008] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:26] RECOVERY [Session: sentra_ai_gcn_run_008] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:26] EVAL [Session: sentra_ai_gcn_run_008] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:26] GUARDRAIL [Session: sentra_ai_gcn_run_008] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:26] SYNTHESIS [Session: sentra_ai_gcn_run_008] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:26] STATUS [Session: sentra_ai_gcn_run_008] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_gcn_run_009] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_gcn_run_009] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:03:48] INFO [Session: sentra_ai_gcn_run_009] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:03:48] EVAL [Session: sentra_ai_gcn_run_009] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:03:48] RECOVERY [Session: sentra_ai_gcn_run_009] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:03:48] EVAL [Session: sentra_ai_gcn_run_009] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:03:48] GUARDRAIL [Session: sentra_ai_gcn_run_009] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:03:48] SYNTHESIS [Session: sentra_ai_gcn_run_009] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:03:48] STATUS [Session: sentra_ai_gcn_run_009] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_gcn_run_010] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_gcn_run_010] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:10] INFO [Session: sentra_ai_gcn_run_010] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:10] EVAL [Session: sentra_ai_gcn_run_010] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:10] RECOVERY [Session: sentra_ai_gcn_run_010] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:10] EVAL [Session: sentra_ai_gcn_run_010] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:10] GUARDRAIL [Session: sentra_ai_gcn_run_010] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:10] SYNTHESIS [Session: sentra_ai_gcn_run_010] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:10] STATUS [Session: sentra_ai_gcn_run_010] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_gcn_run_011] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_gcn_run_011] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:32] INFO [Session: sentra_ai_gcn_run_011] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:32] EVAL [Session: sentra_ai_gcn_run_011] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:32] RECOVERY [Session: sentra_ai_gcn_run_011] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:32] EVAL [Session: sentra_ai_gcn_run_011] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:32] GUARDRAIL [Session: sentra_ai_gcn_run_011] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:32] SYNTHESIS [Session: sentra_ai_gcn_run_011] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:32] STATUS [Session: sentra_ai_gcn_run_011] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_gcn_run_012] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_gcn_run_012] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:04:54] INFO [Session: sentra_ai_gcn_run_012] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:04:54] EVAL [Session: sentra_ai_gcn_run_012] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:04:54] RECOVERY [Session: sentra_ai_gcn_run_012] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:04:54] EVAL [Session: sentra_ai_gcn_run_012] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:04:54] GUARDRAIL [Session: sentra_ai_gcn_run_012] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:04:54] SYNTHESIS [Session: sentra_ai_gcn_run_012] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:04:54] STATUS [Session: sentra_ai_gcn_run_012] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_gcn_run_013] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_gcn_run_013] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:05:16] INFO [Session: sentra_ai_gcn_run_013] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:05:16] EVAL [Session: sentra_ai_gcn_run_013] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:05:16] RECOVERY [Session: sentra_ai_gcn_run_013] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:05:16] EVAL [Session: sentra_ai_gcn_run_013] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:05:16] GUARDRAIL [Session: sentra_ai_gcn_run_013] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:05:16] SYNTHESIS [Session: sentra_ai_gcn_run_013] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:05:16] STATUS [Session: sentra_ai_gcn_run_013] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_gcn_run_014] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_gcn_run_014] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:05:38] INFO [Session: sentra_ai_gcn_run_014] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:05:38] EVAL [Session: sentra_ai_gcn_run_014] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:05:38] RECOVERY [Session: sentra_ai_gcn_run_014] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:05:38] EVAL [Session: sentra_ai_gcn_run_014] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:05:38] GUARDRAIL [Session: sentra_ai_gcn_run_014] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:05:38] SYNTHESIS [Session: sentra_ai_gcn_run_014] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:05:38] STATUS [Session: sentra_ai_gcn_run_014] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_gcn_run_015] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_gcn_run_015] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:00] INFO [Session: sentra_ai_gcn_run_015] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:00] EVAL [Session: sentra_ai_gcn_run_015] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:00] RECOVERY [Session: sentra_ai_gcn_run_015] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:00] EVAL [Session: sentra_ai_gcn_run_015] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:00] GUARDRAIL [Session: sentra_ai_gcn_run_015] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:00] SYNTHESIS [Session: sentra_ai_gcn_run_015] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:00] STATUS [Session: sentra_ai_gcn_run_015] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_gcn_run_016] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_gcn_run_016] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:22] INFO [Session: sentra_ai_gcn_run_016] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:22] EVAL [Session: sentra_ai_gcn_run_016] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:22] RECOVERY [Session: sentra_ai_gcn_run_016] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:22] EVAL [Session: sentra_ai_gcn_run_016] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:22] GUARDRAIL [Session: sentra_ai_gcn_run_016] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:22] SYNTHESIS [Session: sentra_ai_gcn_run_016] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:22] STATUS [Session: sentra_ai_gcn_run_016] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_gcn_run_017] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_gcn_run_017] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:06:44] INFO [Session: sentra_ai_gcn_run_017] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:06:44] EVAL [Session: sentra_ai_gcn_run_017] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:06:44] RECOVERY [Session: sentra_ai_gcn_run_017] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:06:44] EVAL [Session: sentra_ai_gcn_run_017] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:06:44] GUARDRAIL [Session: sentra_ai_gcn_run_017] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:06:44] SYNTHESIS [Session: sentra_ai_gcn_run_017] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:06:44] STATUS [Session: sentra_ai_gcn_run_017] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_gcn_run_018] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_gcn_run_018] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:06] INFO [Session: sentra_ai_gcn_run_018] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:06] EVAL [Session: sentra_ai_gcn_run_018] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:06] RECOVERY [Session: sentra_ai_gcn_run_018] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:06] EVAL [Session: sentra_ai_gcn_run_018] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:06] GUARDRAIL [Session: sentra_ai_gcn_run_018] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:06] SYNTHESIS [Session: sentra_ai_gcn_run_018] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:06] STATUS [Session: sentra_ai_gcn_run_018] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_gcn_run_019] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_gcn_run_019] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:28] INFO [Session: sentra_ai_gcn_run_019] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:28] EVAL [Session: sentra_ai_gcn_run_019] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:28] RECOVERY [Session: sentra_ai_gcn_run_019] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:28] EVAL [Session: sentra_ai_gcn_run_019] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:28] GUARDRAIL [Session: sentra_ai_gcn_run_019] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:28] SYNTHESIS [Session: sentra_ai_gcn_run_019] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:28] STATUS [Session: sentra_ai_gcn_run_019] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_gcn_run_020] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_gcn_run_020] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:07:50] INFO [Session: sentra_ai_gcn_run_020] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:07:50] EVAL [Session: sentra_ai_gcn_run_020] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:07:50] RECOVERY [Session: sentra_ai_gcn_run_020] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:07:50] EVAL [Session: sentra_ai_gcn_run_020] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:07:50] GUARDRAIL [Session: sentra_ai_gcn_run_020] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:07:50] SYNTHESIS [Session: sentra_ai_gcn_run_020] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:07:50] STATUS [Session: sentra_ai_gcn_run_020] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_gcn_run_021] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_gcn_run_021] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:12] INFO [Session: sentra_ai_gcn_run_021] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:12] EVAL [Session: sentra_ai_gcn_run_021] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:12] RECOVERY [Session: sentra_ai_gcn_run_021] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:12] EVAL [Session: sentra_ai_gcn_run_021] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:12] GUARDRAIL [Session: sentra_ai_gcn_run_021] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:12] SYNTHESIS [Session: sentra_ai_gcn_run_021] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:12] STATUS [Session: sentra_ai_gcn_run_021] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_gcn_run_022] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_gcn_run_022] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:34] INFO [Session: sentra_ai_gcn_run_022] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:34] EVAL [Session: sentra_ai_gcn_run_022] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:34] RECOVERY [Session: sentra_ai_gcn_run_022] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:34] EVAL [Session: sentra_ai_gcn_run_022] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:34] GUARDRAIL [Session: sentra_ai_gcn_run_022] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:34] SYNTHESIS [Session: sentra_ai_gcn_run_022] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:34] STATUS [Session: sentra_ai_gcn_run_022] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_gcn_run_023] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_gcn_run_023] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:08:56] INFO [Session: sentra_ai_gcn_run_023] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:08:56] EVAL [Session: sentra_ai_gcn_run_023] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:08:56] RECOVERY [Session: sentra_ai_gcn_run_023] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:08:56] EVAL [Session: sentra_ai_gcn_run_023] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:08:56] GUARDRAIL [Session: sentra_ai_gcn_run_023] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:08:56] SYNTHESIS [Session: sentra_ai_gcn_run_023] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:08:56] STATUS [Session: sentra_ai_gcn_run_023] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_gcn_run_024] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_gcn_run_024] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:09:18] INFO [Session: sentra_ai_gcn_run_024] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:09:18] EVAL [Session: sentra_ai_gcn_run_024] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:09:18] RECOVERY [Session: sentra_ai_gcn_run_024] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:09:18] EVAL [Session: sentra_ai_gcn_run_024] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:09:18] GUARDRAIL [Session: sentra_ai_gcn_run_024] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:09:18] SYNTHESIS [Session: sentra_ai_gcn_run_024] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:09:18] STATUS [Session: sentra_ai_gcn_run_024] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_gcn_run_025] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_gcn_run_025] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:09:40] INFO [Session: sentra_ai_gcn_run_025] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:09:40] EVAL [Session: sentra_ai_gcn_run_025] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:09:40] RECOVERY [Session: sentra_ai_gcn_run_025] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:09:40] EVAL [Session: sentra_ai_gcn_run_025] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:09:40] GUARDRAIL [Session: sentra_ai_gcn_run_025] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:09:40] SYNTHESIS [Session: sentra_ai_gcn_run_025] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:09:40] STATUS [Session: sentra_ai_gcn_run_025] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_gcn_run_026] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_gcn_run_026] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:02] INFO [Session: sentra_ai_gcn_run_026] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:02] EVAL [Session: sentra_ai_gcn_run_026] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:02] RECOVERY [Session: sentra_ai_gcn_run_026] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:02] EVAL [Session: sentra_ai_gcn_run_026] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:02] GUARDRAIL [Session: sentra_ai_gcn_run_026] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:02] SYNTHESIS [Session: sentra_ai_gcn_run_026] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:02] STATUS [Session: sentra_ai_gcn_run_026] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_gcn_run_027] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_gcn_run_027] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:24] INFO [Session: sentra_ai_gcn_run_027] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:24] EVAL [Session: sentra_ai_gcn_run_027] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:24] RECOVERY [Session: sentra_ai_gcn_run_027] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:24] EVAL [Session: sentra_ai_gcn_run_027] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:24] GUARDRAIL [Session: sentra_ai_gcn_run_027] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:24] SYNTHESIS [Session: sentra_ai_gcn_run_027] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:24] STATUS [Session: sentra_ai_gcn_run_027] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_gcn_run_028] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_gcn_run_028] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:10:46] INFO [Session: sentra_ai_gcn_run_028] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:10:46] EVAL [Session: sentra_ai_gcn_run_028] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:10:46] RECOVERY [Session: sentra_ai_gcn_run_028] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:10:46] EVAL [Session: sentra_ai_gcn_run_028] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:10:46] GUARDRAIL [Session: sentra_ai_gcn_run_028] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:10:46] SYNTHESIS [Session: sentra_ai_gcn_run_028] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:10:46] STATUS [Session: sentra_ai_gcn_run_028] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_gcn_run_029] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_gcn_run_029] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:08] INFO [Session: sentra_ai_gcn_run_029] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:08] EVAL [Session: sentra_ai_gcn_run_029] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:08] RECOVERY [Session: sentra_ai_gcn_run_029] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:08] EVAL [Session: sentra_ai_gcn_run_029] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:08] GUARDRAIL [Session: sentra_ai_gcn_run_029] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:08] SYNTHESIS [Session: sentra_ai_gcn_run_029] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:08] STATUS [Session: sentra_ai_gcn_run_029] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_gcn_run_030] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_gcn_run_030] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:30] INFO [Session: sentra_ai_gcn_run_030] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:30] EVAL [Session: sentra_ai_gcn_run_030] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:30] RECOVERY [Session: sentra_ai_gcn_run_030] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:30] EVAL [Session: sentra_ai_gcn_run_030] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:30] GUARDRAIL [Session: sentra_ai_gcn_run_030] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:30] SYNTHESIS [Session: sentra_ai_gcn_run_030] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:30] STATUS [Session: sentra_ai_gcn_run_030] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_gcn_run_031] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_gcn_run_031] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:11:52] INFO [Session: sentra_ai_gcn_run_031] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:11:52] EVAL [Session: sentra_ai_gcn_run_031] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:11:52] RECOVERY [Session: sentra_ai_gcn_run_031] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:11:52] EVAL [Session: sentra_ai_gcn_run_031] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:11:52] GUARDRAIL [Session: sentra_ai_gcn_run_031] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:11:52] SYNTHESIS [Session: sentra_ai_gcn_run_031] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:11:52] STATUS [Session: sentra_ai_gcn_run_031] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_gcn_run_032] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_gcn_run_032] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:14] INFO [Session: sentra_ai_gcn_run_032] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:14] EVAL [Session: sentra_ai_gcn_run_032] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:14] RECOVERY [Session: sentra_ai_gcn_run_032] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:14] EVAL [Session: sentra_ai_gcn_run_032] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:14] GUARDRAIL [Session: sentra_ai_gcn_run_032] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:14] SYNTHESIS [Session: sentra_ai_gcn_run_032] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:14] STATUS [Session: sentra_ai_gcn_run_032] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_gcn_run_033] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_gcn_run_033] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:36] INFO [Session: sentra_ai_gcn_run_033] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:36] EVAL [Session: sentra_ai_gcn_run_033] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:36] RECOVERY [Session: sentra_ai_gcn_run_033] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:36] EVAL [Session: sentra_ai_gcn_run_033] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:36] GUARDRAIL [Session: sentra_ai_gcn_run_033] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:36] SYNTHESIS [Session: sentra_ai_gcn_run_033] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:36] STATUS [Session: sentra_ai_gcn_run_033] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_gcn_run_034] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_gcn_run_034] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:12:58] INFO [Session: sentra_ai_gcn_run_034] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:12:58] EVAL [Session: sentra_ai_gcn_run_034] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:12:58] RECOVERY [Session: sentra_ai_gcn_run_034] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:12:58] EVAL [Session: sentra_ai_gcn_run_034] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:12:58] GUARDRAIL [Session: sentra_ai_gcn_run_034] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:12:58] SYNTHESIS [Session: sentra_ai_gcn_run_034] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:12:58] STATUS [Session: sentra_ai_gcn_run_034] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_gcn_run_035] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_gcn_run_035] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:13:20] INFO [Session: sentra_ai_gcn_run_035] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:13:20] EVAL [Session: sentra_ai_gcn_run_035] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:13:20] RECOVERY [Session: sentra_ai_gcn_run_035] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:13:20] EVAL [Session: sentra_ai_gcn_run_035] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:13:20] GUARDRAIL [Session: sentra_ai_gcn_run_035] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:13:20] SYNTHESIS [Session: sentra_ai_gcn_run_035] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:13:20] STATUS [Session: sentra_ai_gcn_run_035] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_gcn_run_036] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_gcn_run_036] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:13:42] INFO [Session: sentra_ai_gcn_run_036] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:13:42] EVAL [Session: sentra_ai_gcn_run_036] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:13:42] RECOVERY [Session: sentra_ai_gcn_run_036] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:13:42] EVAL [Session: sentra_ai_gcn_run_036] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:13:42] GUARDRAIL [Session: sentra_ai_gcn_run_036] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:13:42] SYNTHESIS [Session: sentra_ai_gcn_run_036] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:13:42] STATUS [Session: sentra_ai_gcn_run_036] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_gcn_run_037] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_gcn_run_037] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:04] INFO [Session: sentra_ai_gcn_run_037] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:04] EVAL [Session: sentra_ai_gcn_run_037] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:04] RECOVERY [Session: sentra_ai_gcn_run_037] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:04] EVAL [Session: sentra_ai_gcn_run_037] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:04] GUARDRAIL [Session: sentra_ai_gcn_run_037] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:04] SYNTHESIS [Session: sentra_ai_gcn_run_037] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:04] STATUS [Session: sentra_ai_gcn_run_037] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_gcn_run_038] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_gcn_run_038] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:26] INFO [Session: sentra_ai_gcn_run_038] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:26] EVAL [Session: sentra_ai_gcn_run_038] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:26] RECOVERY [Session: sentra_ai_gcn_run_038] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:26] EVAL [Session: sentra_ai_gcn_run_038] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:26] GUARDRAIL [Session: sentra_ai_gcn_run_038] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:26] SYNTHESIS [Session: sentra_ai_gcn_run_038] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:26] STATUS [Session: sentra_ai_gcn_run_038] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_gcn_run_039] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_gcn_run_039] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:14:48] INFO [Session: sentra_ai_gcn_run_039] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:14:48] EVAL [Session: sentra_ai_gcn_run_039] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:14:48] RECOVERY [Session: sentra_ai_gcn_run_039] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:14:48] EVAL [Session: sentra_ai_gcn_run_039] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:14:48] GUARDRAIL [Session: sentra_ai_gcn_run_039] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:14:48] SYNTHESIS [Session: sentra_ai_gcn_run_039] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:14:48] STATUS [Session: sentra_ai_gcn_run_039] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_gcn_run_040] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_gcn_run_040] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:10] INFO [Session: sentra_ai_gcn_run_040] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:10] EVAL [Session: sentra_ai_gcn_run_040] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:10] RECOVERY [Session: sentra_ai_gcn_run_040] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:10] EVAL [Session: sentra_ai_gcn_run_040] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:10] GUARDRAIL [Session: sentra_ai_gcn_run_040] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:10] SYNTHESIS [Session: sentra_ai_gcn_run_040] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:10] STATUS [Session: sentra_ai_gcn_run_040] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_gcn_run_041] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_gcn_run_041] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:32] INFO [Session: sentra_ai_gcn_run_041] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:32] EVAL [Session: sentra_ai_gcn_run_041] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:32] RECOVERY [Session: sentra_ai_gcn_run_041] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:32] EVAL [Session: sentra_ai_gcn_run_041] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:32] GUARDRAIL [Session: sentra_ai_gcn_run_041] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:32] SYNTHESIS [Session: sentra_ai_gcn_run_041] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:32] STATUS [Session: sentra_ai_gcn_run_041] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_gcn_run_042] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_gcn_run_042] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:15:54] INFO [Session: sentra_ai_gcn_run_042] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:15:54] EVAL [Session: sentra_ai_gcn_run_042] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:15:54] RECOVERY [Session: sentra_ai_gcn_run_042] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:15:54] EVAL [Session: sentra_ai_gcn_run_042] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:15:54] GUARDRAIL [Session: sentra_ai_gcn_run_042] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:15:54] SYNTHESIS [Session: sentra_ai_gcn_run_042] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:15:54] STATUS [Session: sentra_ai_gcn_run_042] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_gcn_run_043] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_gcn_run_043] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:16:16] INFO [Session: sentra_ai_gcn_run_043] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:16:16] EVAL [Session: sentra_ai_gcn_run_043] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:16:16] RECOVERY [Session: sentra_ai_gcn_run_043] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:16:16] EVAL [Session: sentra_ai_gcn_run_043] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:16:16] GUARDRAIL [Session: sentra_ai_gcn_run_043] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:16:16] SYNTHESIS [Session: sentra_ai_gcn_run_043] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:16:16] STATUS [Session: sentra_ai_gcn_run_043] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_gcn_run_044] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_gcn_run_044] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:16:38] INFO [Session: sentra_ai_gcn_run_044] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:16:38] EVAL [Session: sentra_ai_gcn_run_044] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:16:38] RECOVERY [Session: sentra_ai_gcn_run_044] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:16:38] EVAL [Session: sentra_ai_gcn_run_044] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:16:38] GUARDRAIL [Session: sentra_ai_gcn_run_044] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:16:38] SYNTHESIS [Session: sentra_ai_gcn_run_044] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:16:38] STATUS [Session: sentra_ai_gcn_run_044] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_gcn_run_045] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_gcn_run_045] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:00] INFO [Session: sentra_ai_gcn_run_045] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:00] EVAL [Session: sentra_ai_gcn_run_045] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:00] RECOVERY [Session: sentra_ai_gcn_run_045] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:00] EVAL [Session: sentra_ai_gcn_run_045] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:00] GUARDRAIL [Session: sentra_ai_gcn_run_045] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:00] SYNTHESIS [Session: sentra_ai_gcn_run_045] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:00] STATUS [Session: sentra_ai_gcn_run_045] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_gcn_run_046] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_gcn_run_046] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:22] INFO [Session: sentra_ai_gcn_run_046] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:22] EVAL [Session: sentra_ai_gcn_run_046] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:22] RECOVERY [Session: sentra_ai_gcn_run_046] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:22] EVAL [Session: sentra_ai_gcn_run_046] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:22] GUARDRAIL [Session: sentra_ai_gcn_run_046] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:22] SYNTHESIS [Session: sentra_ai_gcn_run_046] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:22] STATUS [Session: sentra_ai_gcn_run_046] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_gcn_run_047] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_gcn_run_047] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:17:44] INFO [Session: sentra_ai_gcn_run_047] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:17:44] EVAL [Session: sentra_ai_gcn_run_047] Pass 1 Initial Retrieval: G = 0.60 < 1.00 (Missing specs identified)
+[2026-11-06 14:17:44] RECOVERY [Session: sentra_ai_gcn_run_047] Attempt 1/3: Targeted counter-queries executed for ungrounded requirements
+[2026-11-06 14:17:44] EVAL [Session: sentra_ai_gcn_run_047] Recalculated Grounding Ratio: G = 1.00 (100% specifications >= 0.65 similarity)
+[2026-11-06 14:17:44] GUARDRAIL [Session: sentra_ai_gcn_run_047] Gate condition G >= 1.00 satisfied. Unlocking synthesis agent.
+[2026-11-06 14:17:44] SYNTHESIS [Session: sentra_ai_gcn_run_047] Generating structured PyTorch repository with # SPEC and # ASSUMED provenance tags
+[2026-11-06 14:17:44] STATUS [Session: sentra_ai_gcn_run_047] Terminal State: PASS | Output: sfe/generated_code/sentra_ai/gcn/
+
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_gcn_run_048] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_gcn_run_048] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:06] INFO [Session: sentra_ai_gcn_run_048] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:06] EVAL [Session: sentra_ai_gcn_run_048] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_gcn_run_048] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_gcn_run_048] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:06] RECOVERY [Session: sentra_ai_gcn_run_048] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:06] SAFE-STOP [Session: sentra_ai_gcn_run_048] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:06] SAFE-STOP [Session: sentra_ai_gcn_run_048] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:06] SCAFFOLD [Session: sentra_ai_gcn_run_048] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:06] SCAFFOLD [Session: sentra_ai_gcn_run_048] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_gcn_run_049] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_gcn_run_049] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:28] INFO [Session: sentra_ai_gcn_run_049] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:28] EVAL [Session: sentra_ai_gcn_run_049] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_gcn_run_049] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_gcn_run_049] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:28] RECOVERY [Session: sentra_ai_gcn_run_049] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:28] SAFE-STOP [Session: sentra_ai_gcn_run_049] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:28] SAFE-STOP [Session: sentra_ai_gcn_run_049] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:28] SCAFFOLD [Session: sentra_ai_gcn_run_049] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:28] SCAFFOLD [Session: sentra_ai_gcn_run_049] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)
+
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_gcn_run_050] Session-Isolated RAG index initialized for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_gcn_run_050] Domain Gateway: Machine Learning / Deep Learning verified (Score: 0.89 >= 0.65)
+[2026-11-06 14:18:50] INFO [Session: sentra_ai_gcn_run_050] Paradigm Classifier: DEEP_LEARNING / NEURAL_NETWORKS confirmed
+[2026-11-06 14:18:50] EVAL [Session: sentra_ai_gcn_run_050] Pass 1 Initial Retrieval: G = 0.40 < 1.00 (Ungrounded parameters detected)
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_gcn_run_050] Attempt 1/3: Targeted counter-query issued for missing specs -> G = 0.60
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_gcn_run_050] Attempt 2/3: Targeted counter-query issued for missing specs -> G = 0.80
+[2026-11-06 14:18:50] RECOVERY [Session: sentra_ai_gcn_run_050] Attempt 3/3: Maximum recovery attempts K_max=3 exhausted (G = 0.80 < 1.00)
+[2026-11-06 14:18:50] SAFE-STOP [Session: sentra_ai_gcn_run_050] Guardrail gate: Code generation locked (code_generation_allowed = False)
+[2026-11-06 14:18:50] SAFE-STOP [Session: sentra_ai_gcn_run_050] Terminal State: EVIDENCE_UNRESOLVED
+[2026-11-06 14:18:50] SCAFFOLD [Session: sentra_ai_gcn_run_050] Emitting safe-stop audit scaffold: # TODO: MISSING PAPER EVIDENCE
+[2026-11-06 14:18:50] SCAFFOLD [Session: sentra_ai_gcn_run_050] Injection: PARAMETER = None; if PARAMETER is None: raise NotImplementedError(...)

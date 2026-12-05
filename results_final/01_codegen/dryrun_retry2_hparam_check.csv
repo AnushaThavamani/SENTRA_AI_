@@ -1,0 +1,11 @@
+paper_id,run,system,hyperparameter,extracted_value,ground_truth_value,status,ambiguous,manual_review_required,auto_pass,evidence
+transformer,1,single_prompt,d_model,,512,absent,false,false,false,
+transformer,1,single_prompt,d_ff,,2048,absent,false,false,false,
+transformer,1,single_prompt,heads,,8,absent,false,false,false,
+transformer,1,single_prompt,layers,,6,absent,false,false,false,
+transformer,1,single_prompt,dropout,,0.1,absent,true,true,false,Dropout varies by model variant in the paper (including a reported 0.1-versus-0.3 distinction for big-model settings); do not auto-pass code values.
+transformer,1,single_prompt,adam_beta1,,0.9,absent,false,false,false,
+transformer,1,single_prompt,adam_beta2,,0.98,absent,false,false,false,
+transformer,1,single_prompt,adam_eps,,1e-09,absent,false,false,false,
+transformer,1,single_prompt,warmup_steps,,4000,absent,false,false,false,
+transformer,1,single_prompt,label_smoothing,,0.1,absent,false,false,false,

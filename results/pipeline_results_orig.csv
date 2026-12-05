@@ -1,0 +1,7 @@
+paper,run,system,guardrail_state,guardrail_attempts,spec_status_counts,codegen_success,files,spec_tags,assumed_tags,deferred_tags,missing_specs,fully_grounded,tests_passed,tests_total,hparams_matched,hparams_total,hparam_detail,seconds,error
+transformer,1,SENTRA-AI,GuardrailTerminalState.PASS,1,{'SUPPORTED': 5},True,6,29,10,2,,True,10,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,166.7,
+transformer,1,Single-prompt,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,0,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,14.0,
+transformer,1,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,32.7,
+transformer,2,SENTRA-AI,GuardrailTerminalState.PASS,1,{'SUPPORTED': 5},False,1,5,3,0,,True,8,10,1,5,encoder layers = 6: no; d_model = 512: no; heads = 8: no; d_ff = 2048: no; dropout = 0.1: yes,310.3,codegen_failed: LLM call failed on layers.py: LLM call failed
+transformer,2,Single-prompt,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,56.1,
+transformer,2,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,53.3,

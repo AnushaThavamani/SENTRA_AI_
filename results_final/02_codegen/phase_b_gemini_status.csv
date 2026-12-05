@@ -1,0 +1,13 @@
+metric,value,basis
+provider_model,gemini-3.5-flash-lite,configured Gemini model
+temperature,0.15,from provider configuration
+request_started_count,10,computed from llm_calls.jsonl
+request_completed_count,9,computed from llm_calls.jsonl
+request_aborted_count,1,includes the quota-blocked in-flight request
+http_attempt_count,12,computed from llm_calls.jsonl
+quota_blocked_request_attempts,3,HTTP attempts before stop
+new_result_rows,0,computed from pipeline_results_resume_gemini.csv
+new_test_rows,0,computed from pipeline_tests_resume_gemini.csv
+unfilled_slots,21,original three-paper matrix minus saved result rows
+partial_transformer_run3_sentra_files,2,metadata-only project; do not overwrite
+failure,Gemini returned HTTP 429 quota exceeded. The runner was stopped during the provider adapter retry delay; no further project slots were launched.,provider error

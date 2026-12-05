@@ -1,0 +1,10 @@
+paper,run,system,guardrail_state,guardrail_attempts,spec_status_counts,codegen_success,files,spec_tags,assumed_tags,deferred_tags,missing_specs,fully_grounded,tests_passed,tests_total,hparams_matched,hparams_total,hparam_detail,seconds,error
+transformer,1,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,81.2,
+transformer,2,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,47.0,
+transformer,3,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,encoder layers = 6: yes; d_model = 512: yes; heads = 8: yes; d_ff = 2048: yes; dropout = 0.1: yes,42.1,
+resnet,1,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,2,10,4,5,momentum = 0.9: yes; weight decay = 1e-4: yes; lr = 0.1: yes; batch size = 256: no; 3x3 conv: yes,34.3,
+resnet,2,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,2,10,4,5,momentum = 0.9: yes; weight decay = 1e-4: yes; lr = 0.1: yes; batch size = 256: no; 3x3 conv: yes,34.5,
+resnet,3,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,2,10,4,5,momentum = 0.9: yes; weight decay = 1e-4: yes; lr = 0.1: yes; batch size = 256: no; 3x3 conv: yes,45.8,
+gcn,1,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,hidden = 16: yes; dropout = 0.5: yes; weight decay = 5e-4: yes; lr = 0.01: yes; two layers: yes,57.5,
+gcn,2,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,hidden = 16: yes; dropout = 0.5: yes; weight decay = 5e-4: yes; lr = 0.01: yes; two layers: yes,61.7,
+gcn,3,RAG-only,n/a,n/a,n/a,True,1,0,0,0,n/a,n/a,3,10,5,5,hidden = 16: yes; dropout = 0.5: yes; weight decay = 5e-4: yes; lr = 0.01: yes; two layers: yes,59.8,

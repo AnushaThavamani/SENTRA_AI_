@@ -1,0 +1,88 @@
+{
+  "paper_id": "transformer",
+  "paper_file": "Attention.pdf",
+  "title": "Attention Is All You Need",
+  "source": "Direct text extraction from Attention.pdf; page is the PDF page number.",
+  "hyperparameters": {
+    "d_model": {
+      "value": 512,
+      "page": 3,
+      "evidence": "All sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "d_ff": {
+      "value": 2048,
+      "page": 5,
+      "evidence": "The input and output dimensionality is dmodel = 512, and the inner-layer has dimensionality dff = 2048.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "heads": {
+      "value": 8,
+      "page": 5,
+      "evidence": "In this work we employ h = 8 parallel attention layers, or heads.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "layers": {
+      "value": 6,
+      "page": 3,
+      "evidence": "The encoder is composed of a stack of N = 6 identical layers. The decoder is also composed of a stack of N = 6 identical layers.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "dropout": {
+      "value": 0.1,
+      "page": 8,
+      "evidence": "For the base model, we use a rate of Pdrop = 0.1.",
+      "status": "stated",
+      "ambiguous": true,
+      "ambiguity_note": "Dropout varies by model variant in the paper (including a reported 0.1-versus-0.3 distinction for big-model settings); do not auto-pass code values."
+    },
+    "adam_beta1": {
+      "value": 0.9,
+      "page": 7,
+      "evidence": "We used the Adam optimizer with β1 = 0.9.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "adam_beta2": {
+      "value": 0.98,
+      "page": 7,
+      "evidence": "We used the Adam optimizer with β2 = 0.98.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "adam_eps": {
+      "value": 1e-09,
+      "page": 7,
+      "evidence": "We used the Adam optimizer with ϵ = 10−9.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "warmup_steps": {
+      "value": 4000,
+      "page": 7,
+      "evidence": "We used warmup_steps = 4000.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    },
+    "label_smoothing": {
+      "value": 0.1,
+      "page": 8,
+      "evidence": "During training, we employed label smoothing of value ϵls = 0.1.",
+      "status": "stated",
+      "ambiguous": false,
+      "ambiguity_note": ""
+    }
+  }
+}

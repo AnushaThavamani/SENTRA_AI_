@@ -1,0 +1,7 @@
+system,question_set,status,questions,scored_answerable,answer_accuracy_pct,correct_abstention_rate_pct,incorrect_refusal_rate_pct,answered_unanswerable_count,failed_count,note
+SENTRA-AI,1,auto-labelled,30,21,66.7,0.0,9.5,9,0,"auto-labelled, pending human verification"
+SENTRA-AI,2,auto-labelled,30,21,66.7,22.2,14.3,7,0,"auto-labelled, pending human verification"
+Baseline A,1,auto-labelled,30,21,90.5,0.0,0.0,9,0,"auto-labelled, pending human verification"
+Baseline A,2,auto-labelled,30,21,95.2,55.6,0.0,4,0,"auto-labelled, pending human verification"
+Baseline B,1,auto-labelled,30,21,85.7,55.6,0.0,4,0,"auto-labelled, pending human verification"
+Baseline B,2,auto-labelled,30,21,90.5,33.3,0.0,6,0,"auto-labelled, pending human verification"

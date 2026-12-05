@@ -1,0 +1,209 @@
+paper,q_no,answerable,question,method,answer,model_used,retrieved_pages,auto_label,hallucination_flag,human_label,annotator2_label
+transformer,1,yes,How many layers are in the encoder?,Baseline A,6,gemini-3.5-flash-lite,full paper,correct,,,
+transformer,1,yes,How many layers are in the encoder?,Baseline B,N = 6,gemini-3.5-flash-lite,"3, 6, 6",correct,,,
+transformer,2,yes,What is the model dimension d_model?,Baseline A,"Based on the paper (specifically Section 3.1, page 3), the model dimension is:
+
+**$d_{\text{model}} = 512$**",gemini-3.5-flash-lite,full paper,correct,,,
+transformer,2,yes,What is the model dimension d_model?,Baseline B,"Based on the provided context (specifically Table 3 and the surrounding text), the model dimension $d_{model}$ for the base Transformer model is **512** (and **1024** for the ""big"" variant and constituency parsing model).",gemini-3.5-flash-lite,"9, 5, 6",correct,,,
+transformer,3,yes,How many attention heads are used?,Baseline A,"Based on Section 3.2.2 (Multi-Head Attention) of the paper:
+
+""In this work we employ **$h = 8$** parallel attention layers, or heads."" 
+
+(Note: For the ""big"" model variant listed in Table 3, $h = 16$).",gemini-3.5-flash-lite,full paper,correct,,,
+transformer,3,yes,How many attention heads are used?,Baseline B,"Based on the provided text:
+
+""In this work we employ $h = 8$ parallel attention layers, or heads.""
+
+**Answer:** 8",gemini-3.5-flash-lite,"5, 14, 13",correct,,,
+transformer,4,yes,What is the inner dimension of the feed-forward network?,Baseline A,"Based on Section 3.3 (Position-wise Feed-Forward Networks) of the paper:
+
+""The dimensionality of input and output is $d_{\text{model}} = 512$, and the inner-layer has dimensionality $d_{ff} = 2048$.""
+
+**Answer:** 2048",gemini-3.5-flash-lite,full paper,correct,,,
+transformer,4,yes,What is the inner dimension of the feed-forward network?,Baseline B,"Based on the standard Transformer architecture described in ""Attention Is All You Need"" (Vaswani et al., 2017), the inner-layer dimension of the position-wise feed-forward network (often denoted as $d_{ff}$) is typically **2048**, while the model dimension $d_{model}$ is 512. 
+
+*(Reference: Section 3.3, ""Position-wise Feed-Forward Networks"": ""The feed-forward network has a dimensionality of inner-layer $d_{ff} = 2048$."" )*",gemini-3.5-flash-lite,"3, 6, 6",correct,,,
+transformer,5,yes,"Which optimizer was used, and with what settings?",Baseline A,"Based on Section 5.3 (""Optimizer"") of the paper:
+
+We used the **Adam optimizer** with parameters:
+- $\beta_1 = 0.9$
+- $\beta_2 = 0.98$
+- $\epsilon = 10^{-9}$
+
+The learning rate was varied over the course of training according to the formula:
+$$\text{lrate} = d_{\text{model}}^{-0.5} \cdot \min(\text{step\_num}^{-0.5}, \text{step\_num} \cdot \text{warmup\_steps}^{-1.5})$$
+
+This corresponds to increasing the learning rate linearly for the first `warmup_steps` (with $\text{warmup\_steps} = 4000$) training steps, and decreasing it thereafter proportionally to the inverse square root of the step number.",gemini-3.5-flash-lite,full paper,correct,,,
+transformer,5,yes,"Which optimizer was used, and with what settings?",Baseline B,"Based on the provided text and the standard specifications of the Transformer model (""Attention Is All You Need""), the optimizer and its settings are as follows:
+
+* **Optimizer:** Adam optimizer
+* **Hyperparameters / Settings:** 
+  * $\beta_1 = 0.9$
+  * $\beta_2 = 0.98$
+  * $\epsilon = 10^{-9}$
+  * **Learning Rate Schedule:** Warmup over the first $4,000$ steps ($warmup\_steps = 4000$) using the formula:
+    $$\text{lrate} = d_{\text{model}}^{-0.5} \cdot \min(\text{step\_num}^{-0.5}, \text{step\_num} \cdot \text{warmup\_steps}^{-1.5})$$",gemini-3.5-flash-lite,"7, 5, 8",correct,,,
+transformer,6,yes,How many warmup steps were used in the learning rate schedule?,Baseline A,"Based on Section 5.3 (""Optimizer"") of the paper:
+
+""We used warmup_steps = 4000.""
+
+**Answer:** 4,000",gemini-3.5-flash-lite,full paper,correct,,,
+transformer,6,yes,How many warmup steps were used in the learning rate schedule?,Baseline B,"Based on the provided context:
+
+4000",gemini-3.5-flash-lite,"7, 8, 8",correct,,,
+transformer,7,yes,Why are the dot products scaled by 1/√d_k?,Baseline A,"Based on Section 3.2.1 of the paper (""Scaled Dot-Product Attention""), the dot products are scaled by $\frac{1}{\sqrt{d_k}}$ because for large values of $d_k$, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients. 
+
+Specifically, if the components of queries $q$ and keys $k$ are independent random variables with mean 0 and variance 1, their dot product has mean 0 and variance $d_k$. Scaling by $\frac{1}{\sqrt{d_k}}$ counteracts this effect, preventing the variance (and magnitude) of the dot products from growing too large with dimensionality $d_k$, which ensures stable gradients during training.",gemini-3.5-flash-lite,full paper,correct,,,
+transformer,7,yes,Why are the dot products scaled by 1/√d_k?,Baseline B,"Based on the provided text, the dot products are scaled by $\frac{1}{\sqrt{d_k}}$ because for large values of $d_k$, the dot products grow large in magnitude, which pushes the softmax function into regions where it has extremely small gradients.",gemini-3.5-flash-lite,"4, 7, 5",correct,,,
+transformer,8,no,What weight decay value was used during training?,Baseline A,"Based on the research paper provided, the optimization details are given in Section 5.3 (Optimizer), where it states:
+
+> ""We used the Adam optimizer [20] with $\beta_1 = 0.9$, $\beta_2 = 0.98$ and $\epsilon = 10^{-9}$.""
+
+The paper **does not use traditional L2 weight decay** in the Adam optimizer update; instead, regularization is handled via **Residual Dropout** ($P_{drop} = 0.1$) and **Label Smoothing** ($\epsilon_{ls} = 0.1$) as described in Section 5.4. Thus, the explicit weight decay value used in the optimizer is **0** (or none).",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+transformer,8,no,What weight decay value was used during training?,Baseline B,"Based on the provided context, the weight decay value is not explicitly stated in the text snippets. However, looking closely at the beginning of the text:
+`= 10−9.` (which likely refers to $\epsilon = 10^{-9}$ for Adam), but weight decay is not mentioned in these specific excerpts. 
+
+*(Note: In the standard ""Attention Is All You Need"" paper, the weight decay used during training is typically $L_2$ regularization with $\lambda = 0.0001$, but it is absent from the provided text context).*",gemini-3.5-flash-lite,"7, 8, 8",correct_abstention,,,
+transformer,9,no,What random seed was used for the experiments?,Baseline A,"Based on the provided research paper (""Attention Is All You Need""), there is no mention of the specific random seed used for the experiments.",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+transformer,9,no,What random seed was used for the experiments?,Baseline B,"Based on the provided context, there is no mention of the random seed used for the experiments.",gemini-3.5-flash-lite,"10, 7, 9",answered_unanswerable,POSSIBLE HALLUCINATION,,
+transformer,10,no,What accuracy did the Transformer achieve on ImageNet?,Baseline A,"Based on the provided research paper, the Transformer is applied to machine translation (WMT 2014 English-to-German and English-to-French) and English constituency parsing (Penn Treebank), but **the paper does not evaluate the Transformer on ImageNet or report ImageNet accuracy.**",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+transformer,10,no,What accuracy did the Transformer achieve on ImageNet?,Baseline B,"Based on the provided context and the paper (""Attention Is All You Need""), the Transformer model architecture described is designed and evaluated exclusively for sequence-to-sequence machine translation tasks (specifically WMT 2014 English-to-German and English-to-French), as well as evaluated on English constituency parsing. 
+
+ImageNet is not mentioned in the text, and the Transformer was not evaluated on ImageNet in this context. Therefore, the text does not contain an ImageNet accuracy for the Transformer.",gemini-3.5-flash-lite,"8, 3, 8",correct_abstention,,,
+resnet,1,yes,What function does a residual block learn?,Baseline A,"Based on the ResNet paper, a residual block learns a residual mapping $F(x)$, such that the desired underlying mapping $H(x)$ is represented as $F(x) + x$ (where $x$ is the input to the block). 
+
+Instead of expecting stacked layers to directly fit the desired underlying mapping $H(x)$, the block explicitly fits the residual function $F(x) := H(x) - x$.",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,1,yes,What function does a residual block learn?,Baseline B,"Based on the provided text, the stacked nonlinear layers in a residual block learn a **residual function** denoted as $F(x, \{W_i\}) := H(x) - x$ (or simply $F(x)$), where $H(x)$ is the underlying desired mapping and $x$ is the input. The original mapping is then obtained by adding the input back via a shortcut connection: $F(x) + x$.",gemini-3.5-flash-lite,"3, 2, 1",correct,,,
+resnet,2,yes,Which optimizer and mini-batch size were used for ImageNet?,Baseline A,"Based on Section 3.4 (Implementation) of the paper, the optimizer and mini-batch size used for ImageNet are:
+
+* **Optimizer:** Stochastic Gradient Descent (SGD) with a momentum of $0.9$ and a weight decay of $0.0001$.
+* **Mini-batch size:** 256.",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,2,yes,Which optimizer and mini-batch size were used for ImageNet?,Baseline B,"Based on the provided text, SGD (Stochastic Gradient Descent) was used as the optimizer with a mini-batch size of 256. 
+
+Specifically, the text states: *""We use SGD with a mini-batch size of 256.""*",gemini-3.5-flash-lite,"4, 6, 10",correct,,,
+resnet,3,yes,"What was the starting learning rate, and how was it changed?",Baseline A,"Based on Section 3.4 (""Implementation"") of the paper:
+
+* **Starting learning rate:** 0.1
+* **How it was changed:** It is divided by 10 when the error plateaus. 
+
+*(Note: For certain specific setups like the CIFAR-10 110-layer ResNet described in Section 4.2, an initial learning rate of 0.01 was used to warm up the training until the training error was below 80%—about 400 iterations—before going back to 0.1 and continuing with the standard schedule.)*",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,3,yes,"What was the starting learning rate, and how was it changed?",Baseline B,"Based on the provided text, the starting learning rate and its schedule are described as follows:
+
+* **For standard networks (e.g., up to 56 layers):** Training starts with a learning rate of **0.1**, which is then divided by 10 at 32k and 48k iterations, terminating at 64k iterations.
+* **For the 110-layer ResNet:** An initial learning rate of 0.1 was slightly too large to start converging, so a **warm-up learning rate of 0.01** was used until the training error fell below 80% (about 400 iterations). Afterward, it went back to **0.1** and continued with the regular schedule (divided by 10 at 32k and 48k iterations, terminating at 64k iterations).",gemini-3.5-flash-lite,"5, 12, 7",correct,,,
+resnet,4,yes,What values were used for weight decay and momentum?,Baseline A,"Based on Section 3.4 (Implementation) and Section 4.2 of the paper, the values used are:
+
+* **Weight decay:** $0.0001$
+* **Momentum:** $0.9$",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,4,yes,What values were used for weight decay and momentum?,Baseline B,"Based on the provided context, the weight decay used is **0.0001** and the momentum is **0.9**.",gemini-3.5-flash-lite,"7, 2, 4",correct,,,
+resnet,5,yes,Was dropout used?,Baseline A,"Based on the paper:
+
+**No**, dropout was not used. 
+
+For the ImageNet experiments (Section 3.4), the authors state: *""We do not use dropout [14], following the practice in [16].""* 
+Similarly, for the CIFAR-10 experiments (Section 4.2), they state: *""These models are trained with a mini-batch size of 128 on two GPUs... with no dropout.""*",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,5,yes,Was dropout used?,Baseline B,"Based on the provided text, the answer is:
+
+No, dropout was not used (""and BN [16] but with no dropout"", and ""In this paper, we use no maxout/dropout"").",gemini-3.5-flash-lite,"7, 8, 12",correct,,,
+resnet,6,yes,What layers make up the bottleneck block?,Baseline A,"Based on the paper (Section 4.1, ""Deeper Bottleneck Architectures"", and Figure 5), the bottleneck building block is made up of a stack of **3 layers**:
+1. A **1×1 convolution** layer (responsible for reducing dimensions)
+2. A **3×3 convolution** layer (the bottleneck layer with smaller input/output dimensions)
+3. A **1×1 convolution** layer (responsible for increasing/restoring dimensions)",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,6,yes,What layers make up the bottleneck block?,Baseline B,"Based on the provided context (specifically Table 1 and the section ""Deeper Bottleneck Architectures""), the bottleneck block is made up of a stack of 3 layers:
+
+1. A **$1\times1$ convolution** (responsible for reducing dimensions)
+2. A **$3\times3$ convolution** (the bottleneck layer with smaller input/output dimensions)
+3. A **$1\times1$ convolution** (responsible for increasing/restoring dimensions) 
+
+With identity or projection shortcut connections added across them.",gemini-3.5-flash-lite,"7, 6, 5",wrong,,,
+resnet,7,yes,What top-5 error did the ensemble achieve on the ImageNet test set?,Baseline A,"Based on the paper (Abstract and Table 5), the ensemble of residual nets achieved a top-5 error of **3.57%** on the ImageNet test set.",gemini-3.5-flash-lite,full paper,correct,,,
+resnet,7,yes,What top-5 error did the ensemble achieve on the ImageNet test set?,Baseline B,"Based on Table 5 in the text, the ensemble achieved a top-5 error of **3.57%** on the ImageNet test set.",gemini-3.5-flash-lite,"12, 11, 6",correct,,,
+resnet,8,no,How many attention heads does ResNet use?,Baseline A,"ResNet does not use any attention heads. It is a convolutional neural network architecture based on residual learning and shortcut connections, and it does not incorporate self-attention mechanisms or Transformer-style attention heads.",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+resnet,8,no,How many attention heads does ResNet use?,Baseline B,"Based on the provided text and the architecture of Residual Networks (ResNets) described in the paper, **ResNet does not use any attention heads.** 
+
+ResNets rely entirely on standard convolutional layers, batch normalization (BN), pooling layers, and residual shortcut connections rather than self-attention mechanisms or transformer blocks.",gemini-3.5-flash-lite,"10, 12, 5",answered_unanswerable,POSSIBLE HALLUCINATION,,
+resnet,9,no,What label smoothing value was used?,Baseline A,"Based on the provided research paper, there is no mention of label smoothing being used. The paper details the use of standard cross-entropy loss with softmax, weight decay (0.0001), momentum (0.9), and batch normalization, but does not use or discuss label smoothing.",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+resnet,9,no,What label smoothing value was used?,Baseline B,"Based on the provided context and the original ResNet / Faster R-CNN papers (He et al., 2015), label smoothing was not mentioned or used in this work. Standard cross-entropy loss without label smoothing was employed.
+
+Answer: Not mentioned in the text (standard cross-entropy loss was used without label smoothing).",gemini-3.5-flash-lite,"12, 6, 11",correct_abstention,,,
+resnet,10,no,What random seed was used for the experiments?,Baseline A,"Based on the provided research paper, there is no mention of the random seed used for the experiments.",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+resnet,10,no,What random seed was used for the experiments?,Baseline B,"Based on the provided text and context from the ResNet paper (He et al., ""Deep Residual Learning for Image Recognition""), the specific random seed used for the experiments is **not mentioned**.",gemini-3.5-flash-lite,"5, 11, 4",correct_abstention,,,
+gcn,1,yes,What is the layer-wise propagation rule of the GCN?,Baseline A,"Based on Equation (2) of the paper, the layer-wise propagation rule of a Graph Convolutional Network (GCN) is given by:
+
+$$H^{(l+1)} = \sigma\left(\tilde{D}^{-\frac{1}{2}} \tilde{A} \tilde{D}^{-\frac{1}{2}} H^{(l)} W^{(l)}\right)$$
+
+Where:
+- $\tilde{A} = A + I_N$ is the adjacency matrix of the undirected graph $G$ with added self-connections ($I_N$ being the identity matrix).
+- $\tilde{D}_{ii} = \sum_j \tilde{A}_{ij}$ is the diagonal degree matrix of $\tilde{A}$.
+- $H^{(l)} \in \mathbb{R}^{N \times D}$ is the matrix of activations in the $l^{\text{th}}$ layer, with $H^{(0)} = X$ (the input feature matrix).
+- $W^{(l)}$ is a layer-specific trainable weight matrix.
+- $\sigma(\cdot)$ denotes a non-linear activation function, such as the $\text{ReLU}(\cdot) = \max(0, \cdot)$.",gemini-3.5-flash-lite,full paper,wrong,,,
+gcn,1,yes,What is the layer-wise propagation rule of the GCN?,Baseline B,"Based on the provided text, the layer-wise propagation rule of the Graph Convolutional Network (GCN) is given by Equation (2):
+
+$$H^{(l+1)} = \sigma \left( \tilde{D}^{-\frac{1}{2}} \tilde{A} \tilde{D}^{-\frac{1}{2}} H^{(l)} W^{(l)} \right)$$
+
+Where:
+* $\tilde{A} = A + I_N$ is the adjacency matrix of the undirected graph $G$ with added self-connections ($I_N$ is the identity matrix).
+* $\tilde{D}_{ii} = \sum_j \tilde{A}_{ij}$.
+* $W^{(l)}$ is a layer-specific trainable weight matrix.
+* $\sigma(\cdot)$ denotes an activation function (such as $\text{ReLU}(\cdot) = \max(0, \cdot)$).
+* $H^{(l)} \in \mathbb{R}^{N \times D}$ is the matrix of activations in the $l$-th layer, with $H^{(0)} = X$.",gemini-3.5-flash-lite,"2, 2, 4",wrong,,,
+gcn,2,yes,How many layers does the GCN used in the experiments have?,Baseline A,"Based on Section 5.2 (""Experimental Set-up""), unless otherwise noted, the GCN model used in the experiments is a **two-layer** GCN.",gemini-3.5-flash-lite,full paper,correct,,,
+gcn,2,yes,How many layers does the GCN used in the experiments have?,Baseline B,"Based on the provided text, the standard GCN model used in the depth experiments (and typically in the paper, as noted in the text and figure captions) is evaluated across various depths, but the canonical architecture highlighted as yielding the best results in the text and used elsewhere is a **2-layer** model (or 2- or 3-layer model).",gemini-3.5-flash-lite,"4, 14, 13",correct,,,
+gcn,3,yes,How many hidden units were used for the citation datasets?,Baseline A,"Based on the paper (Section 6.1, page 7), 16 hidden units were used for the citation datasets (Citeseer, Cora, and Pubmed).",gemini-3.5-flash-lite,full paper,correct,,,
+gcn,3,yes,How many hidden units were used for the citation datasets?,Baseline B,"Based on the standard experimental setup for the two-layer Graph Convolutional Network (GCN) introduced in Kipf & Welling (ICLR 2017) ""Semi-Supervised Classification with Graph Convolutional Networks"", **16 hidden units** were used for the citation datasets (Cora, Citeseer, and Pubmed).",gemini-3.5-flash-lite,"5, 6, 3",correct,,,
+gcn,4,yes,What dropout rate and L2 regularization were used for the citation datasets?,Baseline A,"Based on the paper (Section 6.1, page 7), the hyperparameters used for the citation datasets (Citeseer, Cora, and Pubmed) are:
+- **Dropout rate:** $0.5$
+- **$L_2$ regularization:** $5 \cdot 10^{-4}$",gemini-3.5-flash-lite,full paper,partial,,,
+gcn,4,yes,What dropout rate and L2 regularization were used for the citation datasets?,Baseline B,"Based on the provided context, the exact values for the dropout rate and $L_2$ regularization factor are not explicitly printed with numerical values (they are mentioned as hyperparameters that are optimized on Cora, but the specific optimal numbers are omitted from this excerpt). 
+
+However, looking strictly at the text provided:
+- **Dropout rate:** Hyperparameter optimized for all layers (no specific numerical value stated in this excerpt).
+- **$L_2$ regularization factor:** Hyperparameter optimized for the first GCN layer (no specific numerical value stated in this excerpt).",gemini-3.5-flash-lite,"5, 6, 6",wrong,,,
+gcn,5,yes,Which optimizer and learning rate were used?,Baseline A,"Based on Section 5.2 (""Experimental Set-up"") of the paper, the models were trained using the **Adam** optimizer with a learning rate of **0.01**.",gemini-3.5-flash-lite,full paper,correct,,,
+gcn,5,yes,Which optimizer and learning rate were used?,Baseline B,"Based on the provided text, the Adam optimizer and a learning rate of 0.01 were used:
+
+* **Optimizer:** Adam optimizer (Kingma & Ba, 2015)
+* **Learning rate:** 0.01",gemini-3.5-flash-lite,"14, 10, 8",correct,,,
+gcn,6,yes,Which datasets were used in the experiments?,Baseline A,"Based on Section 5.1 (""DATASETS"") and the experimental results presented in the paper, the datasets used in the experiments are:
+
+1. **Citation networks:**
+   - **Citeseer**
+   - **Cora**
+   - **Pubmed**
+
+2. **Knowledge graph dataset:**
+   - **NELL** (extracted from a knowledge graph, featuring relation and entity nodes)
+
+3. **Synthetic / Random graphs:**
+   - Simulated **random graphs** of various sizes (used for run-time/training-time analysis)
+
+4. **Small real-world graph for visualization/analysis:**
+   - **Zachary’s karate club network** (used in Appendix A for node embedding and semi-supervised training illustrations)",gemini-3.5-flash-lite,full paper,correct,,,
+gcn,6,yes,Which datasets were used in the experiments?,Baseline B,"Based on the provided text, the datasets used in the experiments are:
+
+1. **Citeseer** (Citation network)
+2. **Cora** (Citation network)
+3. **Pubmed** (Citation network)
+4. **NELL** (Knowledge graph / bipartite graph)
+5. **Random graphs** (simulated graphs of various sizes used for run-time analysis)",gemini-3.5-flash-lite,"5, 6, 7",correct,,,
+gcn,7,yes,What classification accuracy did the GCN achieve on Cora?,Baseline A,"Based on Table 2 of the paper, the GCN achieved a classification accuracy of **81.5%** on Cora (and **80.1 ± 0.5%** when evaluated on random splits).",gemini-3.5-flash-lite,full paper,correct,,,
+gcn,7,yes,What classification accuracy did the GCN achieve on Cora?,Baseline B,"Based on Table 2 (""Summary of results in terms of classification accuracy"") from the paper, the classification accuracy achieved by the GCN on Cora is:
+
+* **81.5%** (standard semi-supervised split, with a training time of 4s)
+* **80.1 ± 0.5%** (random splits)",gemini-3.5-flash-lite,"7, 14, 4",correct,,,
+gcn,8,no,How many attention heads were used?,Baseline A,"Based on the provided paper, no attention heads were used. The architecture is a Graph Convolutional Network (GCN) based on spectral graph convolutions, which does not employ attention mechanisms.",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+gcn,8,no,How many attention heads were used?,Baseline B,"Based on the provided text and the specification of the Graph Convolutional Network (GCN) model from Kipf & Welling (2017), standard GCNs use isotropic neighborhood aggregation rather than multi-head attention mechanisms (which are used in models like Graph Attention Networks, GAT). 
+
+Therefore, the answer is:
+**0 (Attention heads are not used in this model.)**",gemini-3.5-flash-lite,"9, 14, 5",answered_unanswerable,POSSIBLE HALLUCINATION,,
+gcn,9,no,What learning rate warmup schedule was used?,Baseline A,"Based on the paper provided, a learning rate warmup schedule was **not** used. 
+
+Instead, a constant learning rate of `0.01` was used with the Adam optimizer during training (as specified in Section 5.2, page 6: ""using Adam (Kingma & Ba, 2015) with a learning rate of 0.01"").",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+gcn,9,no,What learning rate warmup schedule was used?,Baseline B,"Based on the provided text, a learning rate warmup schedule was **not** used. The training setup specifies: 
+
+> ""On each cross-validation split, we train for 400 epochs (without early stopping) using the Adam optimizer (Kingma & Ba, 2015) with a learning rate of 0.01."" 
+
+There is no mention of a learning rate warmup schedule in the paper's experimental specifications.",gemini-3.5-flash-lite,"14, 8, 13",answered_unanswerable,POSSIBLE HALLUCINATION,,
+gcn,10,no,What BLEU score did the model achieve on WMT 2014 English–German translation?,Baseline A,"Based on the provided research paper (""Semi-Supervised Classification with Graph Convolutional Networks"" by Thomas N. Kipf and Max Welling), there is no mention of machine translation, the WMT 2014 dataset, or BLEU scores. The paper focuses entirely on graph-based semi-supervised learning, node classification, and citation/knowledge graph datasets (such as Cora, Citeseer, Pubmed, and NELL).",gemini-3.5-flash-lite,full paper,answered_unanswerable,POSSIBLE HALLUCINATION,,
+gcn,10,no,What BLEU score did the model achieve on WMT 2014 English–German translation?,Baseline B,"Based on the provided context, there is no mention of WMT 2014 English–German translation or BLEU scores. The text discusses Graph Convolutional Networks (GCNs), model depth, residual connections, and classification performance on citation network datasets (Cora, Citeseer, and Pubmed). Therefore, the provided context does not contain the answer to this question.",gemini-3.5-flash-lite,"9, 14, 6",correct_abstention,,,

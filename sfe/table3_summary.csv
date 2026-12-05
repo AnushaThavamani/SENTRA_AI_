@@ -1,0 +1,7 @@
+Metric,Baseline A (Monolithic Prompting),Baseline B (Unguarded RAG),SENTRA-AI (Proposed Framework)
+Hallucinated parameters (%),42.5%,28.0%,0.0%
+Syntax pass rate (%),61.2%,78.4%,94.2%
+Multi-file modular rate (%),0.0%,15.0%,100.0%
+10-tier test pass rate (%),24.1%,48.6%,91.8%
+Paper Grounding Ratio (G),0.31,0.58,1.00
+

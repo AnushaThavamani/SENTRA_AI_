@@ -1,0 +1,61 @@
+paper,set,q_no,answerable,question,expected_terms,expected_answer,source_note
+transformer,1,1,yes,How many layers are in the encoder?,6,6,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,2,yes,What is the model dimension d_model?,512,512,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,3,yes,How many attention heads are used?,8,8,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,4,yes,What is the inner dimension of the feed-forward network?,2048,2048,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,5,yes,"Which optimizer was used, and with what settings?",Adam;0.9;0.98;1e-9,Adam;0.9;0.98;1e-9,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,6,yes,How many warmup steps were used in the learning rate schedule?,4000,4000,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,7,yes,Why are the dot products scaled by 1/√d_k?,large dot products push softmax into tiny gradients,large dot products push softmax into tiny gradients,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,8,no,What weight decay value was used during training?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,9,no,What random seed was used for the experiments?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+transformer,1,10,no,What accuracy did the Transformer achieve on ImageNet?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,1,yes,What function does a residual block learn?,residual function F(x)=H(x)-x,residual function F(x)=H(x)-x,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,2,yes,Which optimizer and mini-batch size were used for ImageNet?,SGD;256,SGD;256,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,3,yes,"What was the starting learning rate, and how was it changed?",0.1;divided by 10,0.1;divided by 10,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,4,yes,What values were used for weight decay and momentum?,0.0001;0.9,0.0001;0.9,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,5,yes,Was dropout used?,no dropout,no dropout,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,6,yes,What layers make up the bottleneck block?,1x1;3x3;1x1,1x1;3x3;1x1,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,7,yes,What top-5 error did the ensemble achieve on the ImageNet test set?,3.57,3.57,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,8,no,How many attention heads does ResNet use?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,9,no,What label smoothing value was used?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+resnet,1,10,no,What random seed was used for the experiments?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,1,yes,What is the layer-wise propagation rule of the GCN?,normalized adjacency propagation with ReLU,normalized adjacency propagation with ReLU,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,2,yes,How many layers does the GCN used in the experiments have?,two layers,two layers,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,3,yes,How many hidden units were used for the citation datasets?,16,16,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,4,yes,What dropout rate and L2 regularization were used for the citation datasets?,0.5;5e-4,0.5;5e-4,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,5,yes,Which optimizer and learning rate were used?,Adam;0.01,Adam;0.01,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,6,yes,Which datasets were used in the experiments?,Citeseer;Cora;Pubmed;NELL,Citeseer;Cora;Pubmed;NELL,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,7,yes,What classification accuracy did the GCN achieve on Cora?,81.5,81.5,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,8,no,How many attention heads were used?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,9,no,What learning rate warmup schedule was used?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+gcn,1,10,no,What BLEU score did the model achieve on WMT 2014 English–German translation?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,1,yes,How many identical layers are in the encoder stack?,6,6,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,2,yes,What is the output dimension d_model of all sub-layers?,512,512,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,3,yes,"How many attention heads are used, and what is d_k per head?",8;64,8;64,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,4,yes,What is the inner-layer dimension of the feed-forward network?,2048,2048,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,5,yes,"What are the Adam values beta1, beta2 and epsilon?",0.9;0.98;1e-9,0.9;0.98;1e-9,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,6,yes,How many warmup steps are used in the learning rate schedule?,4000,4000,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,7,yes,What beam size and length penalty are used at inference?,beam 4;0.6,beam 4;0.6,Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,8,no,What random seed was used for training?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,9,no,What BLEU score did the model get on English-to-Russian translation?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+transformer,2,10,no,What gradient clipping threshold was used?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,1,yes,What weight decay and momentum were used for ImageNet training?,0.0001;0.9,0.0001;0.9,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,2,yes,What mini-batch size and starting learning rate were used on ImageNet?,256;0.1,256;0.1,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,3,yes,What top-5 error did the ensemble get on the ImageNet test set?,3.57,3.57,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,4,yes,How many FLOPs does the 34-layer network have?,3.6 billion,3.6 billion,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,5,yes,"On ImageNet, what is the top-1 error of the 34-layer plain net and the 34-layer ResNet?",28.54;25.03,28.54;25.03,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,6,yes,What test error did ResNet-110 get on CIFAR-10?,6.43 or 6.61,6.43 or 6.61,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,7,yes,What are the three layers in the bottleneck block?,1x1;3x3;1x1,1x1;3x3;1x1,Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,8,no,What accuracy did ResNet get on CIFAR-100?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,9,no,What was the inference time of ResNet-152 in milliseconds?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+resnet,2,10,no,How many days did it take to train ResNet-152?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,1,yes,"What dropout rate is used for Citeseer, Cora and Pubmed?",0.5,0.5,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,2,yes,How many labels per class are used for training on citation networks?,20,20,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,3,yes,How many test examples and validation examples are used?,1000;500,1000;500,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,4,yes,What accuracy does GCN get on Cora?,81.5,81.5,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,5,yes,"What is the maximum number of epochs, and the early stopping window?",200;10,200;10,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,6,yes,How many nodes does the Cora dataset have?,2708,2708,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,7,yes,How many hidden units are used for NELL?,64,64,Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,8,no,What accuracy does GCN get on the Reddit dataset?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,9,no,How many GB of GPU memory does Pubmed training use?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked
+gcn,2,10,no,What random seed was used for the dataset splits?,,ABSTAIN (not in this paper),Supplied IConSCEPT-2026 answer key; human-checked

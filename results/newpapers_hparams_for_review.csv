@@ -1,0 +1,139 @@
+paper_slot,arxiv_id,run,system,hparam_name,code_value,paper_text_lines
+transformer,2010.11929,1,SENTRA-AI,batch_size,16,(no matching line found)
+transformer,2010.11929,1,SENTRA-AI,batch_size,2,(no matching line found)
+transformer,2010.11929,1,SENTRA-AI,d_ff,2048,(no matching line found)
+transformer,2010.11929,1,SENTRA-AI,d_model,512,(no matching line found)
+transformer,2010.11929,1,SENTRA-AI,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,1,SENTRA-AI,dropout,0.1,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,1,SENTRA-AI,lr,0.0,Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021
+transformer,2010.11929,1,SENTRA-AI,num_heads,8,(no matching line found)
+transformer,2010.11929,1,SENTRA-AI,num_layers,6,(no matching line found)
+transformer,2010.11929,1,Single-prompt,depth,12,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,1,Single-prompt,depth,24,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,1,Single-prompt,depth,32,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,1,Single-prompt,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,1,Single-prompt,dim,1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,1,Single-prompt,num_heads,12,(no matching line found)
+transformer,2010.11929,1,Single-prompt,num_heads,16,(no matching line found)
+transformer,2010.11929,1,Single-prompt,patch_size,14,(no matching line found)
+transformer,2010.11929,1,Single-prompt,patch_size,16,(no matching line found)
+transformer,2010.11929,1,RAG-only,depth,12,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,1,RAG-only,depth,24,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,1,RAG-only,depth,32,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,1,RAG-only,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,1,RAG-only,dim,1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,1,RAG-only,dropout,0.0,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,1,RAG-only,num_heads,12,(no matching line found)
+transformer,2010.11929,1,RAG-only,num_heads,16,(no matching line found)
+transformer,2010.11929,1,RAG-only,patch_size,14,(no matching line found)
+transformer,2010.11929,1,RAG-only,patch_size,16,(no matching line found)
+transformer,2010.11929,2,SENTRA-AI,batch_size,2,(no matching line found)
+transformer,2010.11929,2,SENTRA-AI,batch_size,8,(no matching line found)
+transformer,2010.11929,2,SENTRA-AI,d_ff,2048,(no matching line found)
+transformer,2010.11929,2,SENTRA-AI,d_model,512,(no matching line found)
+transformer,2010.11929,2,SENTRA-AI,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,2,SENTRA-AI,dropout,0.1,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,2,SENTRA-AI,lr,0.0,Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021
+transformer,2010.11929,2,SENTRA-AI,num_heads,8,(no matching line found)
+transformer,2010.11929,2,SENTRA-AI,num_layers,6,(no matching line found)
+transformer,2010.11929,2,Single-prompt,Channels,3,"image, C is the number of channels, (P, P) is the resolution of each image patch, and N = HW/P 2 || using L2 (i.e., 256 regressions on the 3 RGB channels). Surprisingly, we found that all worked quite"
+transformer,2010.11929,2,Single-prompt,depth,12,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,2,Single-prompt,depth,24,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,2,Single-prompt,depth,32,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,2,Single-prompt,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,2,Single-prompt,dim,1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,2,Single-prompt,dropout,0.0,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,2,Single-prompt,num_heads,12,(no matching line found)
+transformer,2010.11929,2,Single-prompt,num_heads,16,(no matching line found)
+transformer,2010.11929,2,Single-prompt,patch_size,14,(no matching line found)
+transformer,2010.11929,2,Single-prompt,patch_size,16,(no matching line found)
+transformer,2010.11929,2,RAG-only,batch_size,4,(no matching line found)
+transformer,2010.11929,2,RAG-only,depth,12,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,2,RAG-only,depth,24,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,2,RAG-only,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,2,RAG-only,dim,1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,2,RAG-only,dropout,0.0,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,2,RAG-only,lr,3e-4,Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021
+transformer,2010.11929,2,RAG-only,num_heads,12,(no matching line found)
+transformer,2010.11929,2,RAG-only,num_heads,16,(no matching line found)
+transformer,2010.11929,2,RAG-only,patch_size,16,(no matching line found)
+transformer,2010.11929,2,RAG-only,weight_decay,0.1,(no matching line found)
+transformer,2010.11929,3,SENTRA-AI,batch_size,2,(no matching line found)
+transformer,2010.11929,3,SENTRA-AI,d_ff,2048,(no matching line found)
+transformer,2010.11929,3,SENTRA-AI,d_model,512,(no matching line found)
+transformer,2010.11929,3,SENTRA-AI,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,3,SENTRA-AI,dropout,0.1,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,3,SENTRA-AI,lr,0,Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021
+transformer,2010.11929,3,SENTRA-AI,lr,0.0,Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021 || Published as a conference paper at ICLR 2021
+transformer,2010.11929,3,SENTRA-AI,num_heads,8,(no matching line found)
+transformer,2010.11929,3,SENTRA-AI,num_layers,2,(no matching line found)
+transformer,2010.11929,3,Single-prompt,d_model,1024,(no matching line found)
+transformer,2010.11929,3,Single-prompt,d_model,1280,(no matching line found)
+transformer,2010.11929,3,Single-prompt,d_model,768,(no matching line found)
+transformer,2010.11929,3,Single-prompt,depth,12,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,3,Single-prompt,depth,24,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,3,Single-prompt,depth,32,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,3,Single-prompt,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,3,Single-prompt,dim,1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,3,Single-prompt,patch_size,14,(no matching line found)
+transformer,2010.11929,3,Single-prompt,patch_size,16,(no matching line found)
+transformer,2010.11929,3,RAG-only,depth,12,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,3,RAG-only,depth,24,"attention distance increases with network depth. Globally, we ﬁnd that the model attends to image || Network depth (layer) || patches. Right: Size of attended area by head and network depth. Each dot shows the mean attention"
+transformer,2010.11929,3,RAG-only,dim,-1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,3,RAG-only,dim,1,"ﬂatten the patches and map to D dimensions with a trainable linear projection (Eq. 1). We refer to || CNNs. In CNNs, locality, two-dimensional neighborhood structure, and translation equivariance are || tionally equivariant, while the self-attention layers are global. The two-dimensional neighborhood"
+transformer,2010.11929,3,RAG-only,dropout,0.0,"parameters – weight decay, dropout, and label smoothing. Figure 3 shows the results after ﬁne- || Dropout || to be key when training models from scratch on ImageNet. Dropout, when used, is applied after"
+transformer,2010.11929,3,RAG-only,num_heads,12,(no matching line found)
+transformer,2010.11929,3,RAG-only,num_heads,16,(no matching line found)
+transformer,2010.11929,3,RAG-only,patch_size,16,(no matching line found)
+resnet,1511.06434,1,SENTRA-AI,batch_size,128,(no matching line found)
+resnet,1511.06434,1,SENTRA-AI,batch_size,4,(no matching line found)
+resnet,1511.06434,1,SENTRA-AI,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,1,Single-prompt,batch_size,128,(no matching line found)
+resnet,1511.06434,1,Single-prompt,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,1,RAG-only,batch_size,128,(no matching line found)
+resnet,1511.06434,1,RAG-only,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,2,SENTRA-AI,batch_size,128,(no matching line found)
+resnet,1511.06434,2,SENTRA-AI,batch_size,4,(no matching line found)
+resnet,1511.06434,2,Single-prompt,batch_size,128,(no matching line found)
+resnet,1511.06434,2,Single-prompt,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,2,RAG-only,batch_size,64,(no matching line found)
+resnet,1511.06434,2,RAG-only,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,3,SENTRA-AI,batch_size,128,(no matching line found)
+resnet,1511.06434,3,SENTRA-AI,batch_size,4,(no matching line found)
+resnet,1511.06434,3,SENTRA-AI,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,3,Single-prompt,batch_size,128,(no matching line found)
+resnet,1511.06434,3,Single-prompt,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+resnet,1511.06434,3,RAG-only,batch_size,128,(no matching line found)
+resnet,1511.06434,3,RAG-only,lr,0.0002,Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016 || Under review as a conference paper at ICLR 2016
+gcn,1505.04597,1,SENTRA-AI,batch_size,2,(no matching line found)
+gcn,1505.04597,1,SENTRA-AI,dim,1,(no matching line found)
+gcn,1505.04597,1,SENTRA-AI,epochs,1,(no matching line found)
+gcn,1505.04597,1,SENTRA-AI,epochs,2,(no matching line found)
+gcn,1505.04597,1,SENTRA-AI,epochs,5,(no matching line found)
+gcn,1505.04597,1,SENTRA-AI,learning_rate,1e-4,(no matching line found)
+gcn,1505.04597,1,SENTRA-AI,lr,1e-4,"have already existed for a long time [8], their success was limited due to the"
+gcn,1505.04597,1,Single-prompt,batch_size,1,(no matching line found)
+gcn,1505.04597,1,Single-prompt,dim,1,(no matching line found)
+gcn,1505.04597,1,RAG-only,batch_size,1,(no matching line found)
+gcn,1505.04597,1,RAG-only,dim,1,(no matching line found)
+gcn,1505.04597,2,SENTRA-AI,batch_size,1,(no matching line found)
+gcn,1505.04597,2,SENTRA-AI,batch_size,2,(no matching line found)
+gcn,1505.04597,2,SENTRA-AI,channels,1,"box corresponds to a multi-channel feature map. The number of channels is denoted || part we have also a large number of feature channels, which allow the network || channels. Every step in the expansive path consists of an upsampling of the"
+gcn,1505.04597,2,SENTRA-AI,dim,1,(no matching line found)
+gcn,1505.04597,2,SENTRA-AI,lr,1e-4,"have already existed for a long time [8], their success was limited due to the"
+gcn,1505.04597,2,Single-prompt,dim,1,(no matching line found)
+gcn,1505.04597,2,RAG-only,batch_size,1,(no matching line found)
+gcn,1505.04597,2,RAG-only,dim,1,(no matching line found)
+gcn,1505.04597,2,RAG-only,lr,0.01,"have already existed for a long time [8], their success was limited due to the"
+gcn,1505.04597,2,RAG-only,momentum,0.99,reduce the batch to a single image. Accordingly we use a high momentum (0.99)
+gcn,1505.04597,3,SENTRA-AI,batch_size,2,(no matching line found)
+gcn,1505.04597,3,SENTRA-AI,batch_size,4,(no matching line found)
+gcn,1505.04597,3,SENTRA-AI,dim,1,(no matching line found)
+gcn,1505.04597,3,SENTRA-AI,epochs,5,(no matching line found)
+gcn,1505.04597,3,SENTRA-AI,lr,1e-4,"have already existed for a long time [8], their success was limited due to the"
+gcn,1505.04597,3,SENTRA-AI,weight_decay,1e-5,(no matching line found)
+gcn,1505.04597,3,Single-prompt,batch_size,1,(no matching line found)
+gcn,1505.04597,3,Single-prompt,channels,1,"box corresponds to a multi-channel feature map. The number of channels is denoted || part we have also a large number of feature channels, which allow the network || channels. Every step in the expansive path consists of an upsampling of the"
+gcn,1505.04597,3,Single-prompt,dim,1,(no matching line found)
+gcn,1505.04597,3,RAG-only,batch_size,1,(no matching line found)
+gcn,1505.04597,3,RAG-only,dim,1,(no matching line found)

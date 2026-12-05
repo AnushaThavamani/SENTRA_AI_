@@ -1,0 +1,2 @@
+paper_id,run,system,project_path,code_files,codegen_success,terminal_state,attempt_count,spec_status_counts,spec_tags,assumed_tags,deferred_tags,generation_blocked,tests_passed,tests_total,model,temperature,error
+transformer,1,single_prompt,results_final/01_codegen/projects/transformer/run1_retry3/single_prompt,0,False,,,,0,0,0,false,0,10,llama-3.3-70b-versatile,0.15,HTTPError: HTTP Error 403: Forbidden

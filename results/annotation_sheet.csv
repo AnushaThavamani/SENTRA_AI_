@@ -1,0 +1,469 @@
+record_id,paper_id,source_pdf,question_id,question,system_answer,correctness_label_annotator1,correctness_label_annotator2,evidence_label_annotator1,evidence_label_annotator2,supporting_quote_annotator1,supporting_quote_annotator2,page_or_section_annotator1,page_or_section_annotator2,rationale_annotator1,rationale_annotator2,adjudication
+ANN-0001,gcn,semisupervised.pdf,gcn-Q4,What dropout rate and L2 regularization were used for the citation datasets?,"Based on the paper (Section 6.1, page 7), the hyperparameters used for the citation datasets (Citeseer, Cora, and Pubmed) are:
+- **Dropout rate:** $0.5$
+- **$L_2$ regularization:** $5 \cdot 10^{-4}$",,,,,,,,,,,
+ANN-0002,gcn,semisupervised.pdf,gcn-Q8,How many attention heads were used?,"Based on the provided paper, no attention heads were used. The architecture is a Graph Convolutional Network (GCN) based on spectral graph convolutions, which does not employ attention mechanisms.",,,,,,,,,,,
+ANN-0003,gcn,semisupervised.pdf,gcn-Q8,What accuracy does GCN get on the Reddit dataset?,"Based on the provided research paper, the Reddit dataset is not evaluated, and no accuracy is reported for it. The datasets evaluated in the paper are Citeseer, Cora, Pubmed, and NELL.",,,,,,,,,,,
+ANN-0004,gcn,semisupervised.pdf,gcn-Q9,What learning rate warmup schedule was used?,"Based on the paper provided, a learning rate warmup schedule was **not** used. 
+
+Instead, a constant learning rate of `0.01` was used with the Adam optimizer during training (as specified in Section 5.2, page 6: ""using Adam (Kingma & Ba, 2015) with a learning rate of 0.01"").",,,,,,,,,,,
+ANN-0005,gcn,semisupervised.pdf,gcn-Q9,How many GB of GPU memory does Pubmed training use?,"Based on the provided paper, there is no mention of the exact amount of GPU memory (in gigabytes) used during the training of the Pubmed dataset. The paper only discusses time complexity ($O(|E|)$ and $O(|E|CHF)$), wall-clock training times in seconds, and memory scaling behavior (noting that memory requirement grows linearly with the size of the dataset for full-batch gradient descent).",,,,,,,,,,,
+ANN-0006,gcn,semisupervised.pdf,gcn-Q10,What BLEU score did the model achieve on WMT 2014 English–German translation?,"Based on the provided research paper (""Semi-Supervised Classification with Graph Convolutional Networks"" by Thomas N. Kipf and Max Welling), there is no mention of machine translation, the WMT 2014 dataset, or BLEU scores. The paper focuses entirely on graph-based semi-supervised learning, node classification, and citation/knowledge graph datasets (such as Cora, Citeseer, Pubmed, and NELL).",,,,,,,,,,,
+ANN-0007,resnet,ML.pdf,resnet-Q8,How many attention heads does ResNet use?,"ResNet does not use any attention heads. It is a convolutional neural network architecture based on residual learning and shortcut connections, and it does not incorporate self-attention mechanisms or Transformer-style attention heads.",,,,,,,,,,,
+ANN-0008,resnet,ML.pdf,resnet-Q8,What accuracy did ResNet get on CIFAR-100?,"Based on the provided research paper, there is no mention or evaluation of ResNet on the **CIFAR-100** dataset. The paper evaluates ResNet on **ImageNet**, **CIFAR-10**, **PASCAL VOC**, and **MS COCO**, but CIFAR-100 is not tested or discussed.",,,,,,,,,,,
+ANN-0009,resnet,ML.pdf,resnet-Q9,What label smoothing value was used?,"Based on the provided research paper, there is no mention of label smoothing being used. The paper details the use of standard cross-entropy loss with softmax, weight decay (0.0001), momentum (0.9), and batch normalization, but does not use or discuss label smoothing.",,,,,,,,,,,
+ANN-0010,resnet,ML.pdf,resnet-Q10,What random seed was used for the experiments?,"Based on the provided research paper, there is no mention of the random seed used for the experiments.",,,,,,,,,,,
+ANN-0011,transformer,Attention.pdf,transformer-Q8,What weight decay value was used during training?,"Based on the research paper provided, the optimization details are given in Section 5.3 (Optimizer), where it states:
+
+> ""We used the Adam optimizer [20] with $\beta_1 = 0.9$, $\beta_2 = 0.98$ and $\epsilon = 10^{-9}$.""
+
+The paper **does not use traditional L2 weight decay** in the Adam optimizer update; instead, regularization is handled via **Residual Dropout** ($P_{drop} = 0.1$) and **Label Smoothing** ($\epsilon_{ls} = 0.1$) as described in Section 5.4. Thus, the explicit weight decay value used in the optimizer is **0** (or none).",,,,,,,,,,,
+ANN-0012,transformer,Attention.pdf,transformer-Q8,What random seed was used for training?,"Based on the text of the research paper provided, there is **no mention** of any specific random seed used for training the models.",,,,,,,,,,,
+ANN-0013,transformer,Attention.pdf,transformer-Q9,What random seed was used for the experiments?,"Based on the provided research paper (""Attention Is All You Need""), there is no mention of the specific random seed used for the experiments.",,,,,,,,,,,
+ANN-0014,transformer,Attention.pdf,transformer-Q10,What accuracy did the Transformer achieve on ImageNet?,"Based on the provided research paper, the Transformer is applied to machine translation (WMT 2014 English-to-German and English-to-French) and English constituency parsing (Penn Treebank), but **the paper does not evaluate the Transformer on ImageNet or report ImageNet accuracy.**",,,,,,,,,,,
+ANN-0015,gcn,semisupervised.pdf,gcn-Q5,"What is the maximum number of epochs, and the early stopping window?","Based on the provided text, the maximum number of training epochs (for specific experiments like the model depth study in Appendix B) is **400 epochs** (trained without early stopping), while standard training (such as mentioned in Section 5.2) uses early stopping with a **window size of 10** (stopping training if the validation loss does not decrease for 10 consecutive epochs).",,,,,,,,,,,
+ANN-0016,gcn,semisupervised.pdf,gcn-Q8,How many attention heads were used?,"Based on the provided text and the specification of the Graph Convolutional Network (GCN) model from Kipf & Welling (2017), standard GCNs use isotropic neighborhood aggregation rather than multi-head attention mechanisms (which are used in models like Graph Attention Networks, GAT). 
+
+Therefore, the answer is:
+**0 (Attention heads are not used in this model.)**",,,,,,,,,,,
+ANN-0017,gcn,semisupervised.pdf,gcn-Q8,What accuracy does GCN get on the Reddit dataset?,"Based on the provided text and the original ICLR 2017 paper ""Semi-Supervised Classification with Graph Convolutional Networks"" by Kipf and Welling, results are reported only for the Citeseer, Cora, Pubmed, and NELL datasets (as summarized in Table 2). The **Reddit** dataset is **not** evaluated or mentioned anywhere in the provided context or the original ICLR 2017 paper.",,,,,,,,,,,
+ANN-0018,gcn,semisupervised.pdf,gcn-Q9,What learning rate warmup schedule was used?,"Based on the provided text, a learning rate warmup schedule was **not** used. The training setup specifies: 
+
+> ""On each cross-validation split, we train for 400 epochs (without early stopping) using the Adam optimizer (Kingma & Ba, 2015) with a learning rate of 0.01."" 
+
+There is no mention of a learning rate warmup schedule in the paper's experimental specifications.",,,,,,,,,,,
+ANN-0019,gcn,semisupervised.pdf,gcn-Q9,How many GB of GPU memory does Pubmed training use?,"Based on the provided context (ICLR 2017 paper ""Semi-Supervised Classification with Graph Convolutional Networks""), there is **no specific numerical value or measurement in GB** provided for the GPU memory usage during Pubmed training. 
+
+The text only mentions general memory characteristics:
+* Memory requirement grows linearly in the size of the dataset with full-batch gradient descent (Section 7.2).
+* For large graphs that do not fit in GPU memory, training on CPU can be a viable option.",,,,,,,,,,,
+ANN-0020,resnet,ML.pdf,resnet-Q8,How many attention heads does ResNet use?,"Based on the provided text and the architecture of Residual Networks (ResNets) described in the paper, **ResNet does not use any attention heads.** 
+
+ResNets rely entirely on standard convolutional layers, batch normalization (BN), pooling layers, and residual shortcut connections rather than self-attention mechanisms or transformer blocks.",,,,,,,,,,,
+ANN-0021,resnet,ML.pdf,resnet-Q8,What accuracy did ResNet get on CIFAR-100?,"Based on the provided text, there is no mention or data regarding the accuracy or error rate of ResNet on the CIFAR-100 dataset. The text only discusses results on the CIFAR-10 test set (Table 6), ImageNet, PASCAL VOC, and COCO datasets.",,,,,,,,,,,
+ANN-0022,resnet,ML.pdf,resnet-Q10,How many days did it take to train ResNet-152?,"Based on the provided context, there is no mention of the number of days it took to train ResNet-152.",,,,,,,,,,,
+ANN-0023,transformer,Attention.pdf,transformer-Q8,What random seed was used for training?,"Based on the provided context, there is no mention of the random seed used for training.",,,,,,,,,,,
+ANN-0024,transformer,Attention.pdf,transformer-Q9,What random seed was used for the experiments?,"Based on the provided context, there is no mention of the random seed used for the experiments.",,,,,,,,,,,
+ANN-0025,transformer,Attention.pdf,transformer-Q9,What BLEU score did the model get on English-to-Russian translation?,"Based on the provided context (Table 2 and Section 6.1), results are only reported for the **English-to-German (EN-DE)** and **English-to-French (EN-FR)** translation tasks. There is no mention or evaluation of an English-to-Russian translation task in the text.",,,,,,,,,,,
+ANN-0026,gcn,semisupervised.pdf,gcn-Q3,How many hidden units were used for the citation datasets?,"Based on the provided evidence context, the exact number of hidden units used for the citation datasets is not specified. The text mentions that hyperparameters such as the ""number of hidden units"" were optimized on Cora using a validation set, but it does not state the specific numerical value chosen ([2] semisupervised.pdf, p. 6).",,,,,,,,,,,
+ANN-0027,gcn,semisupervised.pdf,gcn-Q5,"What is the maximum number of epochs, and the early stopping window?","Based on the provided evidence:
+
+* **Maximum number of epochs:** The provided context does not state the maximum number of epochs for training in general, though it mentions reporting results for ""100 epochs on simulated random graphs"" ([1] semisupervised.pdf, p. 8).
+* **Early stopping window:** The early stopping window is specified as **10 consecutive epochs** (training is stopped if the validation loss does not decrease for 10 consecutive epochs) ([2] semisupervised.pdf, p. 6).",,,,,,,,,,,
+ANN-0028,gcn,semisupervised.pdf,gcn-Q8,How many attention heads were used?,"Based on the provided evidence context, there is no mention of attention heads or the number of attention heads used. The evidence is insufficient to answer the question ([1] semisupervised.pdf, page 5; [2] semisupervised.pdf, page 8).",,,,,,,,,,,
+ANN-0029,gcn,semisupervised.pdf,gcn-Q8,What accuracy does GCN get on the Reddit dataset?,"Based on the provided evidence context, there is no mention of a ""Reddit"" dataset or the accuracy of GCN on it. The datasets evaluated in the text are Citeseer, Cora, Pubmed, and NELL (semisupervised.pdf, p. 7). Therefore, the evidence is insufficient to answer the question.",,,,,,,,,,,
+ANN-0030,gcn,semisupervised.pdf,gcn-Q9,What learning rate warmup schedule was used?,"Based on the provided evidence context, there is no mention of a learning rate warmup schedule. The evidence is insufficient to answer this question ([1] semisupervised.pdf, p. 8; [2] semisupervised.pdf, p. 1).",,,,,,,,,,,
+ANN-0031,gcn,semisupervised.pdf,gcn-Q9,How many GB of GPU memory does Pubmed training use?,"Based on the provided evidence context, there is no mention of the amount of GPU memory in GB used for training on the Pubmed dataset. The evidence is insufficient to answer this question ([1] page 8, [2] page 5, [3] page 6).",,,,,,,,,,,
+ANN-0032,gcn,semisupervised.pdf,gcn-Q10,What BLEU score did the model achieve on WMT 2014 English–German translation?,"Based on the provided evidence context, there is no mention of WMT 2014 English–German translation or any BLEU scores. The provided text is entirely about semi-supervised node classification using Graph Convolutional Networks and various baselines on datasets such as Citeseer, Cora, Pubmed, and NELL (semisupervised.pdf, pages 4, 6, and 7).",,,,,,,,,,,
+ANN-0033,resnet,ML.pdf,resnet-Q8,How many attention heads does ResNet use?,"Based on the provided evidence context, there is no mention of attention heads in ResNet. The evidence is insufficient to answer the question. 
+
+Source: ML.pdf, Pages 1, 5, and 7.",,,,,,,,,,,
+ANN-0034,resnet,ML.pdf,resnet-Q8,What accuracy did ResNet get on CIFAR-100?,"Based on the provided evidence context, there is no mention of ResNet's accuracy or results on the CIFAR-100 dataset. The text only discusses results and classification error on the CIFAR-10 test set (ML.pdf, pp. 7-8).",,,,,,,,,,,
+ANN-0035,resnet,ML.pdf,resnet-Q9,What label smoothing value was used?,"Based on the provided evidence context, there is no mention of label smoothing or any label smoothing values used (ML.pdf, p. 6). The evidence is insufficient to answer this question.",,,,,,,,,,,
+ANN-0036,resnet,ML.pdf,resnet-Q9,What was the inference time of ResNet-152 in milliseconds?,"Based on the provided evidence context, there is no mention of the inference time in milliseconds for ResNet-152 (ML.pdf, Page 7). Therefore, the evidence is insufficient to answer this question.",,,,,,,,,,,
+ANN-0037,resnet,ML.pdf,resnet-Q10,What random seed was used for the experiments?,"Based on the provided evidence context, there is no mention of the random seed used for the experiments (Source: ML.pdf, Page 4).",,,,,,,,,,,
+ANN-0038,transformer,Attention.pdf,transformer-Q4,What is the inner dimension of the feed-forward network?,"Based on the provided evidence context, there is no mention of the inner dimension of the feed-forward network. The text only states that all sub-layers and embedding layers produce outputs of dimension $d_{model} = 512$ [1, Page 3], but it does not specify the inner (hidden) dimension of the point-wise fully connected feed-forward network.",,,,,,,,,,,
+ANN-0039,transformer,Attention.pdf,transformer-Q4,What is the inner-layer dimension of the feed-forward network?,"Based on the provided evidence, the context does not contain information about the inner-layer dimension of the feed-forward network ([1] Attention.pdf, p. 3; [2] Attention.pdf, p. 6; [3] Attention.pdf, p. 6).",,,,,,,,,,,
+ANN-0040,transformer,Attention.pdf,transformer-Q5,"What are the Adam values beta1, beta2 and epsilon?",The uploaded documents do not provide sufficient evidence to answer this question.,,,,,,,,,,,
+ANN-0041,transformer,Attention.pdf,transformer-Q7,What beam size and length penalty are used at inference?,"Based on the provided evidence, a small number of experiments were performed to select the beam size on the Section 22 development set ([1], Attention.pdf, p. 9). However, the evidence context does not contain information about the specific beam size used at inference, nor does it mention anything about a length penalty.",,,,,,,,,,,
+ANN-0042,transformer,Attention.pdf,transformer-Q8,What weight decay value was used during training?,"Based on the provided evidence context, there is no mention of the weight decay value used during training. The evidence is insufficient to answer the question (Attention.pdf, Pages 7-8).",,,,,,,,,,,
+ANN-0043,transformer,Attention.pdf,transformer-Q8,What random seed was used for training?,"Based on the provided evidence context, there is no mention of the random seed used for training (Attention.pdf, pages 7-8). The evidence is insufficient to answer this question.",,,,,,,,,,,
+ANN-0044,transformer,Attention.pdf,transformer-Q9,What random seed was used for the experiments?,"Based on the provided evidence context, there is no mention of the random seed used for the experiments. Therefore, the evidence is insufficient to answer the question (Attention.pdf, Pages 7-9).",,,,,,,,,,,
+ANN-0045,transformer,Attention.pdf,transformer-Q9,What BLEU score did the model get on English-to-Russian translation?,"Based on the provided evidence context, there is no mention of an English-to-Russian translation task or any BLEU scores for such a model. The context only provides results for English-to-German and English-to-French translation tasks (Attention.pdf, p. 8).",,,,,,,,,,,
+ANN-0046,transformer,Attention.pdf,transformer-Q10,What accuracy did the Transformer achieve on ImageNet?,"Based on the provided evidence context, there is no mention of ImageNet or the accuracy of the Transformer on ImageNet (Attention.pdf, pages 3 and 8). The evidence is insufficient to answer the question.",,,,,,,,,,,
+ANN-0047,transformer,Attention.pdf,transformer-Q10,What gradient clipping threshold was used?,"Based on the provided evidence context, there is no mention of a gradient clipping threshold. The evidence is insufficient to answer the question ([1] Attention.pdf, Page 7; [2] Attention.pdf, Page 4).",,,,,,,,,,,
+ANN-0048,gcn,semisupervised.pdf,gcn-Q1,What is the layer-wise propagation rule of the GCN?,"Based on Equation (2) of the paper, the layer-wise propagation rule of a Graph Convolutional Network (GCN) is given by:
+
+$$H^{(l+1)} = \sigma\left(\tilde{D}^{-\frac{1}{2}} \tilde{A} \tilde{D}^{-\frac{1}{2}} H^{(l)} W^{(l)}\right)$$
+
+Where:
+- $\tilde{A} = A + I_N$ is the adjacency matrix of the undirected graph $G$ with added self-connections ($I_N$ being the identity matrix).
+- $\tilde{D}_{ii} = \sum_j \tilde{A}_{ij}$ is the diagonal degree matrix of $\tilde{A}$.
+- $H^{(l)} \in \mathbb{R}^{N \times D}$ is the matrix of activations in the $l^{\text{th}}$ layer, with $H^{(0)} = X$ (the input feature matrix).
+- $W^{(l)}$ is a layer-specific trainable weight matrix.
+- $\sigma(\cdot)$ denotes a non-linear activation function, such as the $\text{ReLU}(\cdot) = \max(0, \cdot)$.",,,,,,,,,,,
+ANN-0049,gcn,semisupervised.pdf,gcn-Q1,"What dropout rate is used for Citeseer, Cora and Pubmed?","Based on the paper (Section 6.1, page 7), the dropout rate used for Citeseer, Cora, and Pubmed is **0.5**.",,,,,,,,,,,
+ANN-0050,gcn,semisupervised.pdf,gcn-Q2,How many layers does the GCN used in the experiments have?,"Based on Section 5.2 (""Experimental Set-up""), unless otherwise noted, the GCN model used in the experiments is a **two-layer** GCN.",,,,,,,,,,,
+ANN-0051,gcn,semisupervised.pdf,gcn-Q2,How many labels per class are used for training on citation networks?,"Based on Section 5.1 (""Citation networks"") of the paper:
+
+""For training, we only use **20 labels per class**, but all feature vectors.""",,,,,,,,,,,
+ANN-0052,gcn,semisupervised.pdf,gcn-Q3,How many hidden units were used for the citation datasets?,"Based on the paper (Section 6.1, page 7), 16 hidden units were used for the citation datasets (Citeseer, Cora, and Pubmed).",,,,,,,,,,,
+ANN-0053,gcn,semisupervised.pdf,gcn-Q3,How many test examples and validation examples are used?,"Based on Section 5.2 (""EXPERIMENTAL SET-UP"") of the paper:
+- **Test set:** **1,000** labeled examples.
+- **Validation set:** **500** labeled examples (used for hyperparameter optimization).",,,,,,,,,,,
+ANN-0054,gcn,semisupervised.pdf,gcn-Q4,What accuracy does GCN get on Cora?,"Based on Table 2 (""Summary of results in terms of classification accuracy"") in the paper, the accuracy of the GCN model on the Cora dataset is **81.5%** (or **80.1%** for random splits).",,,,,,,,,,,
+ANN-0055,gcn,semisupervised.pdf,gcn-Q5,Which optimizer and learning rate were used?,"Based on Section 5.2 (""Experimental Set-up"") of the paper, the models were trained using the **Adam** optimizer with a learning rate of **0.01**.",,,,,,,,,,,
+ANN-0056,gcn,semisupervised.pdf,gcn-Q5,"What is the maximum number of epochs, and the early stopping window?","Based on Section 5.2 (""Experimental Set-up"") of the paper:
+
+* **Maximum number of epochs:** 200 epochs
+* **Early stopping window:** window size of 10 (training stops if the validation loss does not decrease for 10 consecutive epochs)",,,,,,,,,,,
+ANN-0057,gcn,semisupervised.pdf,gcn-Q6,Which datasets were used in the experiments?,"Based on Section 5.1 (""DATASETS"") and the experimental results presented in the paper, the datasets used in the experiments are:
+
+1. **Citation networks:**
+   - **Citeseer**
+   - **Cora**
+   - **Pubmed**
+
+2. **Knowledge graph dataset:**
+   - **NELL** (extracted from a knowledge graph, featuring relation and entity nodes)
+
+3. **Synthetic / Random graphs:**
+   - Simulated **random graphs** of various sizes (used for run-time/training-time analysis)
+
+4. **Small real-world graph for visualization/analysis:**
+   - **Zachary’s karate club network** (used in Appendix A for node embedding and semi-supervised training illustrations)",,,,,,,,,,,
+ANN-0058,gcn,semisupervised.pdf,gcn-Q6,How many nodes does the Cora dataset have?,"Based on Table 1 (Dataset statistics) in the paper, the Cora dataset has **2,708** nodes.",,,,,,,,,,,
+ANN-0059,gcn,semisupervised.pdf,gcn-Q7,What classification accuracy did the GCN achieve on Cora?,"Based on Table 2 of the paper, the GCN achieved a classification accuracy of **81.5%** on Cora (and **80.1 ± 0.5%** when evaluated on random splits).",,,,,,,,,,,
+ANN-0060,gcn,semisupervised.pdf,gcn-Q7,How many hidden units are used for NELL?,"Based on the paper (Section 6.1, page 7), **64** hidden units are used for the NELL dataset.",,,,,,,,,,,
+ANN-0061,gcn,semisupervised.pdf,gcn-Q10,What random seed was used for the dataset splits?,"Based on the provided paper, the authors used the standard dataset splits introduced by Yang et al. (2016) (Revisiting semi-supervised learning with graph embeddings, ICML 2016). Specifically, for the citation networks (Citeseer, Cora, Pubmed), they used the standard fixed split consisting of 20 labeled nodes per class for training, 500 labeled nodes for validation, and 1,000 labeled nodes for testing (as described in Sections 5.1 and 5.2). 
+
+However, the paper **does not specify a particular random seed value** used to generate or select these splits; it only references the pre-existing splits from Yang et al. (2016).",,,,,,,,,,,
+ANN-0062,resnet,ML.pdf,resnet-Q1,What function does a residual block learn?,"Based on the ResNet paper, a residual block learns a residual mapping $F(x)$, such that the desired underlying mapping $H(x)$ is represented as $F(x) + x$ (where $x$ is the input to the block). 
+
+Instead of expecting stacked layers to directly fit the desired underlying mapping $H(x)$, the block explicitly fits the residual function $F(x) := H(x) - x$.",,,,,,,,,,,
+ANN-0063,resnet,ML.pdf,resnet-Q1,What weight decay and momentum were used for ImageNet training?,"Based on Section 3.4 (Implementation) of the paper, the weight decay and momentum used for ImageNet training are:
+
+* **Weight decay:** 0.0001
+* **Momentum:** 0.9",,,,,,,,,,,
+ANN-0064,resnet,ML.pdf,resnet-Q2,Which optimizer and mini-batch size were used for ImageNet?,"Based on Section 3.4 (Implementation) of the paper, the optimizer and mini-batch size used for ImageNet are:
+
+* **Optimizer:** Stochastic Gradient Descent (SGD) with a momentum of $0.9$ and a weight decay of $0.0001$.
+* **Mini-batch size:** 256.",,,,,,,,,,,
+ANN-0065,resnet,ML.pdf,resnet-Q2,What mini-batch size and starting learning rate were used on ImageNet?,"Based on Section 3.4 (Implementation) of the paper, the training on ImageNet used:
+- **Mini-batch size:** 256
+- **Starting learning rate:** 0.1",,,,,,,,,,,
+ANN-0066,resnet,ML.pdf,resnet-Q3,"What was the starting learning rate, and how was it changed?","Based on Section 3.4 (""Implementation"") of the paper:
+
+* **Starting learning rate:** 0.1
+* **How it was changed:** It is divided by 10 when the error plateaus. 
+
+*(Note: For certain specific setups like the CIFAR-10 110-layer ResNet described in Section 4.2, an initial learning rate of 0.01 was used to warm up the training until the training error was below 80%—about 400 iterations—before going back to 0.1 and continuing with the standard schedule.)*",,,,,,,,,,,
+ANN-0067,resnet,ML.pdf,resnet-Q3,What top-5 error did the ensemble get on the ImageNet test set?,"Based on the paper (specifically Table 5 and the Abstract), the ensemble of residual nets achieved a top-5 error of **3.57%** on the ImageNet test set.",,,,,,,,,,,
+ANN-0068,resnet,ML.pdf,resnet-Q4,What values were used for weight decay and momentum?,"Based on Section 3.4 (Implementation) and Section 4.2 of the paper, the values used are:
+
+* **Weight decay:** $0.0001$
+* **Momentum:** $0.9$",,,,,,,,,,,
+ANN-0069,resnet,ML.pdf,resnet-Q4,How many FLOPs does the 34-layer network have?,"Based on Section 3.3 and Table 1 of the paper, the 34-layer plain/residual network has **$3.6 \times 10^9$ FLOPs** (3.6 billion multiply-adds).",,,,,,,,,,,
+ANN-0070,resnet,ML.pdf,resnet-Q5,Was dropout used?,"Based on the paper:
+
+**No**, dropout was not used. 
+
+For the ImageNet experiments (Section 3.4), the authors state: *""We do not use dropout [14], following the practice in [16].""* 
+Similarly, for the CIFAR-10 experiments (Section 4.2), they state: *""These models are trained with a mini-batch size of 128 on two GPUs... with no dropout.""*",,,,,,,,,,,
+ANN-0071,resnet,ML.pdf,resnet-Q5,"On ImageNet, what is the top-1 error of the 34-layer plain net and the 34-layer ResNet?","Based on Table 2 (""Top-1 error (%, 10-crop testing) on ImageNet validation"") in the paper:
+
+* **34-layer plain net:** 28.54%
+* **34-layer ResNet (with identity shortcuts / Option A):** 25.03%",,,,,,,,,,,
+ANN-0072,resnet,ML.pdf,resnet-Q6,What layers make up the bottleneck block?,"Based on the paper (Section 4.1, ""Deeper Bottleneck Architectures"", and Figure 5), the bottleneck building block is made up of a stack of **3 layers**:
+1. A **1×1 convolution** layer (responsible for reducing dimensions)
+2. A **3×3 convolution** layer (the bottleneck layer with smaller input/output dimensions)
+3. A **1×1 convolution** layer (responsible for increasing/restoring dimensions)",,,,,,,,,,,
+ANN-0073,resnet,ML.pdf,resnet-Q6,What test error did ResNet-110 get on CIFAR-10?,"Based on Table 6 in the paper, **ResNet-110** achieved a test error of **6.43%** (specifically reported as best (mean±std) of **6.43 (6.61±0.16)**) on the CIFAR-10 dataset.",,,,,,,,,,,
+ANN-0074,resnet,ML.pdf,resnet-Q7,What top-5 error did the ensemble achieve on the ImageNet test set?,"Based on the paper (Abstract and Table 5), the ensemble of residual nets achieved a top-5 error of **3.57%** on the ImageNet test set.",,,,,,,,,,,
+ANN-0075,resnet,ML.pdf,resnet-Q7,What are the three layers in the bottleneck block?,"Based on Section 4.1 (Deeper Bottleneck Architectures) of the paper, the three layers in the bottleneck block are:
+
+1. **$1\times1$ convolution** (used for reducing dimensions)
+2. **$3\times3$ convolution**
+3. **$1\times1$ convolution** (used for increasing/restoring dimensions)",,,,,,,,,,,
+ANN-0076,resnet,ML.pdf,resnet-Q9,What was the inference time of ResNet-152 in milliseconds?,"Based on the provided research paper, there is no mention of the inference time in milliseconds for ResNet-152. The paper discusses computational complexity in terms of FLOPs (e.g., 11.3 billion FLOPs for ResNet-152), but it does not report the wall-clock inference time in milliseconds.",,,,,,,,,,,
+ANN-0077,resnet,ML.pdf,resnet-Q10,How many days did it take to train ResNet-152?,"Based on the provided research paper, the exact number of *days* it took to train ResNet-152 is not mentioned. 
+
+However, the paper specifies the training duration in terms of iterations: the models were ""trained for up to $60 \times 10^4$ iterations"" (600,000 iterations) using a mini-batch size of 256.",,,,,,,,,,,
+ANN-0078,transformer,Attention.pdf,transformer-Q1,How many layers are in the encoder?,6,,,,,,,,,,,
+ANN-0079,transformer,Attention.pdf,transformer-Q1,How many identical layers are in the encoder stack?,"Based on Section 3.1 (""Encoder and Decoder Stacks"") of the paper:
+
+""The encoder is composed of a stack of **N = 6** identical layers.""
+
+**Answer:** 6",,,,,,,,,,,
+ANN-0080,transformer,Attention.pdf,transformer-Q2,What is the model dimension d_model?,"Based on the paper (specifically Section 3.1, page 3), the model dimension is:
+
+**$d_{\text{model}} = 512$**",,,,,,,,,,,
+ANN-0081,transformer,Attention.pdf,transformer-Q2,What is the output dimension d_model of all sub-layers?,"Based on the paper (Section 3.1, Encoder and Decoder Stacks):
+
+The output dimension $d_{model}$ of all sub-layers (as well as the embedding layers) is **512**.",,,,,,,,,,,
+ANN-0082,transformer,Attention.pdf,transformer-Q3,How many attention heads are used?,"Based on Section 3.2.2 (Multi-Head Attention) of the paper:
+
+""In this work we employ **$h = 8$** parallel attention layers, or heads."" 
+
+(Note: For the ""big"" model variant listed in Table 3, $h = 16$).",,,,,,,,,,,
+ANN-0083,transformer,Attention.pdf,transformer-Q3,"How many attention heads are used, and what is d_k per head?","Based on Section 3.2.2 (Multi-Head Attention) of the paper:
+
+- **Number of attention heads ($h$):** 8 parallel attention layers (or heads) are employed.
+- **$d_k$ per head:** $d_k = d_{model} / h = 512 / 8 = 64$.",,,,,,,,,,,
+ANN-0084,transformer,Attention.pdf,transformer-Q4,What is the inner dimension of the feed-forward network?,"Based on Section 3.3 (Position-wise Feed-Forward Networks) of the paper:
+
+""The dimensionality of input and output is $d_{\text{model}} = 512$, and the inner-layer has dimensionality $d_{ff} = 2048$.""
+
+**Answer:** 2048",,,,,,,,,,,
+ANN-0085,transformer,Attention.pdf,transformer-Q4,What is the inner-layer dimension of the feed-forward network?,"Based on Section 3.3 (""Position-wise Feed-Forward Networks"") of the paper:
+
+""The dimensionality of input and output is $d_{model} = 512$, and the inner-layer has dimensionality $d_{ff} = 2048$.""
+
+**Answer:** 2048",,,,,,,,,,,
+ANN-0086,transformer,Attention.pdf,transformer-Q5,"Which optimizer was used, and with what settings?","Based on Section 5.3 (""Optimizer"") of the paper:
+
+We used the **Adam optimizer** with parameters:
+- $\beta_1 = 0.9$
+- $\beta_2 = 0.98$
+- $\epsilon = 10^{-9}$
+
+The learning rate was varied over the course of training according to the formula:
+$$\text{lrate} = d_{\text{model}}^{-0.5} \cdot \min(\text{step\_num}^{-0.5}, \text{step\_num} \cdot \text{warmup\_steps}^{-1.5})$$
+
+This corresponds to increasing the learning rate linearly for the first `warmup_steps` (with $\text{warmup\_steps} = 4000$) training steps, and decreasing it thereafter proportionally to the inverse square root of the step number.",,,,,,,,,,,
+ANN-0087,transformer,Attention.pdf,transformer-Q5,"What are the Adam values beta1, beta2 and epsilon?","Based on Section 5.3 (""Optimizer"") of the paper:
+
+* $\beta_1 = 0.9$
+* $\beta_2 = 0.98$
+* $\epsilon = 10^{-9}$",,,,,,,,,,,
+ANN-0088,transformer,Attention.pdf,transformer-Q6,How many warmup steps were used in the learning rate schedule?,"Based on Section 5.3 (""Optimizer"") of the paper:
+
+""We used warmup_steps = 4000.""
+
+**Answer:** 4,000",,,,,,,,,,,
+ANN-0089,transformer,Attention.pdf,transformer-Q6,How many warmup steps are used in the learning rate schedule?,"Based on Section 5.3 of the paper:
+
+""We used warmup_steps = 4000.""
+
+**Answer:** 4000",,,,,,,,,,,
+ANN-0090,transformer,Attention.pdf,transformer-Q7,Why are the dot products scaled by 1/√d_k?,"Based on Section 3.2.1 of the paper (""Scaled Dot-Product Attention""), the dot products are scaled by $\frac{1}{\sqrt{d_k}}$ because for large values of $d_k$, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients. 
+
+Specifically, if the components of queries $q$ and keys $k$ are independent random variables with mean 0 and variance 1, their dot product has mean 0 and variance $d_k$. Scaling by $\frac{1}{\sqrt{d_k}}$ counteracts this effect, preventing the variance (and magnitude) of the dot products from growing too large with dimensionality $d_k$, which ensures stable gradients during training.",,,,,,,,,,,
+ANN-0091,transformer,Attention.pdf,transformer-Q7,What beam size and length penalty are used at inference?,"Based on Section 6.1 (Page 8) of the paper:
+
+""We used beam search with a **beam size of 4** and **length penalty α = 0.6** [38].""",,,,,,,,,,,
+ANN-0092,transformer,Attention.pdf,transformer-Q9,What BLEU score did the model get on English-to-Russian translation?,"Based on the provided research paper, the model's performance on English-to-Russian translation is **not mentioned**. The paper only reports experimental results and BLEU scores for the WMT 2014 English-to-German and English-to-French translation tasks, as well as English constituency parsing.",,,,,,,,,,,
+ANN-0093,transformer,Attention.pdf,transformer-Q10,What gradient clipping threshold was used?,"Based on the paper provided, there is no mention of a gradient clipping threshold being used during training (the optimization section 5.3 discusses the Adam optimizer parameters $\beta_1 = 0.9$, $\beta_2 = 0.98$, $\epsilon = 10^{-9}$, and the learning rate schedule, but does not mention gradient clipping).",,,,,,,,,,,
+ANN-0094,gcn,semisupervised.pdf,gcn-Q1,What is the layer-wise propagation rule of the GCN?,"Based on the provided text, the layer-wise propagation rule of the Graph Convolutional Network (GCN) is given by Equation (2):
+
+$$H^{(l+1)} = \sigma \left( \tilde{D}^{-\frac{1}{2}} \tilde{A} \tilde{D}^{-\frac{1}{2}} H^{(l)} W^{(l)} \right)$$
+
+Where:
+* $\tilde{A} = A + I_N$ is the adjacency matrix of the undirected graph $G$ with added self-connections ($I_N$ is the identity matrix).
+* $\tilde{D}_{ii} = \sum_j \tilde{A}_{ij}$.
+* $W^{(l)}$ is a layer-specific trainable weight matrix.
+* $\sigma(\cdot)$ denotes an activation function (such as $\text{ReLU}(\cdot) = \max(0, \cdot)$).
+* $H^{(l)} \in \mathbb{R}^{N \times D}$ is the matrix of activations in the $l$-th layer, with $H^{(0)} = X$.",,,,,,,,,,,
+ANN-0095,gcn,semisupervised.pdf,gcn-Q1,"What dropout rate is used for Citeseer, Cora and Pubmed?","Based on the provided context (Section 6.1 SEMI-SUPERVISED NODE CLASSIFICATION), the dropout rate used for Citeseer, Cora, and Pubmed is **0.5**.",,,,,,,,,,,
+ANN-0096,gcn,semisupervised.pdf,gcn-Q2,How many layers does the GCN used in the experiments have?,"Based on the provided text, the standard GCN model used in the depth experiments (and typically in the paper, as noted in the text and figure captions) is evaluated across various depths, but the canonical architecture highlighted as yielding the best results in the text and used elsewhere is a **2-layer** model (or 2- or 3-layer model).",,,,,,,,,,,
+ANN-0097,gcn,semisupervised.pdf,gcn-Q2,How many labels per class are used for training on citation networks?,"Based on the provided text:
+
+""For the citation network datasets, we only use 20 labels per class, but all feature vectors.""
+
+Answer: **20 labels per class**",,,,,,,,,,,
+ANN-0098,gcn,semisupervised.pdf,gcn-Q3,How many hidden units were used for the citation datasets?,"Based on the standard experimental setup for the two-layer Graph Convolutional Network (GCN) introduced in Kipf & Welling (ICLR 2017) ""Semi-Supervised Classification with Graph Convolutional Networks"", **16 hidden units** were used for the citation datasets (Cora, Citeseer, and Pubmed).",,,,,,,,,,,
+ANN-0099,gcn,semisupervised.pdf,gcn-Q3,How many test examples and validation examples are used?,"Based on the provided text and standard experimental setup for the Cora, Citeseer, and Pubmed datasets following Sen et al. (2008) and Yang et al. (2016) in the context of the GCN paper (Kipf & Welling, ICLR 2017):
+
+* **Test examples:** 1,000 test nodes are used across these datasets (e.g., Cora standard split uses 1,000 test nodes and 500 validation nodes).
+* **Validation examples:** 500 validation nodes are used. 
+
+*(Note: In the specific depth experiment described in Section B, a 5-fold cross-validation is used where all labels are utilized across folds, but standard semi-supervised GCN splits designate 500 validation examples and 1,000 test examples).*",,,,,,,,,,,
+ANN-0100,gcn,semisupervised.pdf,gcn-Q4,What dropout rate and L2 regularization were used for the citation datasets?,"Based on the provided context, the exact values for the dropout rate and $L_2$ regularization factor are not explicitly printed with numerical values (they are mentioned as hyperparameters that are optimized on Cora, but the specific optimal numbers are omitted from this excerpt). 
+
+However, looking strictly at the text provided:
+- **Dropout rate:** Hyperparameter optimized for all layers (no specific numerical value stated in this excerpt).
+- **$L_2$ regularization factor:** Hyperparameter optimized for the first GCN layer (no specific numerical value stated in this excerpt).",,,,,,,,,,,
+ANN-0101,gcn,semisupervised.pdf,gcn-Q4,What accuracy does GCN get on Cora?,"Based on Table 2 (""Summary of results in terms of classification accuracy (in percent)"") from the ICLR 2017 paper *Semi-Supervised Classification with Graph Convolutional Networks*, the accuracy of **GCN** on the **Cora** dataset is:
+
+* **81.5%** (using the standard dataset splits)
+* **80.1 ± 0.5%** (using random splits)",,,,,,,,,,,
+ANN-0102,gcn,semisupervised.pdf,gcn-Q5,Which optimizer and learning rate were used?,"Based on the provided text, the Adam optimizer and a learning rate of 0.01 were used:
+
+* **Optimizer:** Adam optimizer (Kingma & Ba, 2015)
+* **Learning rate:** 0.01",,,,,,,,,,,
+ANN-0103,gcn,semisupervised.pdf,gcn-Q6,Which datasets were used in the experiments?,"Based on the provided text, the datasets used in the experiments are:
+
+1. **Citeseer** (Citation network)
+2. **Cora** (Citation network)
+3. **Pubmed** (Citation network)
+4. **NELL** (Knowledge graph / bipartite graph)
+5. **Random graphs** (simulated graphs of various sizes used for run-time analysis)",,,,,,,,,,,
+ANN-0104,gcn,semisupervised.pdf,gcn-Q6,How many nodes does the Cora dataset have?,"Based on the provided text (Section 5.1, Table 1: Dataset statistics), the Cora dataset has **2,708** nodes.",,,,,,,,,,,
+ANN-0105,gcn,semisupervised.pdf,gcn-Q7,What classification accuracy did the GCN achieve on Cora?,"Based on Table 2 (""Summary of results in terms of classification accuracy"") from the paper, the classification accuracy achieved by the GCN on Cora is:
+
+* **81.5%** (standard semi-supervised split, with a training time of 4s)
+* **80.1 ± 0.5%** (random splits)",,,,,,,,,,,
+ANN-0106,gcn,semisupervised.pdf,gcn-Q7,How many hidden units are used for NELL?,"Based on the original Graph Convolutional Networks paper (Kipf & Welling, ICLR 2017), specifically in the experimental setup for benchmark datasets (such as Cora, Citeseer, Pubmed, and NELL), the number of hidden units (feature maps) in the hidden layer is set to **16**.",,,,,,,,,,,
+ANN-0107,gcn,semisupervised.pdf,gcn-Q10,What BLEU score did the model achieve on WMT 2014 English–German translation?,"Based on the provided context, there is no mention of WMT 2014 English–German translation or BLEU scores. The text discusses Graph Convolutional Networks (GCNs), model depth, residual connections, and classification performance on citation network datasets (Cora, Citeseer, and Pubmed). Therefore, the provided context does not contain the answer to this question.",,,,,,,,,,,
+ANN-0108,gcn,semisupervised.pdf,gcn-Q10,What random seed was used for the dataset splits?,"Based on the provided text, there is no mention of a specific random seed used for the dataset splits. The paper states that they ""choose the same dataset splits as in Yang et al. (2016)"" and report ""mean accuracy of 100 runs with random weight initializations,"" but the exact random seed value is not specified in the text.",,,,,,,,,,,
+ANN-0109,resnet,ML.pdf,resnet-Q1,What function does a residual block learn?,"Based on the provided text, the stacked nonlinear layers in a residual block learn a **residual function** denoted as $F(x, \{W_i\}) := H(x) - x$ (or simply $F(x)$), where $H(x)$ is the underlying desired mapping and $x$ is the input. The original mapping is then obtained by adding the input back via a shortcut connection: $F(x) + x$.",,,,,,,,,,,
+ANN-0110,resnet,ML.pdf,resnet-Q1,What weight decay and momentum were used for ImageNet training?,"Based on the provided context (Section 3.4. Implementation):
+
+* **Weight decay:** $0.0001$
+* **Momentum:** $0.9$",,,,,,,,,,,
+ANN-0111,resnet,ML.pdf,resnet-Q2,Which optimizer and mini-batch size were used for ImageNet?,"Based on the provided text, SGD (Stochastic Gradient Descent) was used as the optimizer with a mini-batch size of 256. 
+
+Specifically, the text states: *""We use SGD with a mini-batch size of 256.""*",,,,,,,,,,,
+ANN-0112,resnet,ML.pdf,resnet-Q2,What mini-batch size and starting learning rate were used on ImageNet?,"Based on Section 3.4 (Implementation) of the context:
+
+- **Mini-batch size:** 256
+- **Starting learning rate:** 0.1",,,,,,,,,,,
+ANN-0113,resnet,ML.pdf,resnet-Q3,"What was the starting learning rate, and how was it changed?","Based on the provided text, the starting learning rate and its schedule are described as follows:
+
+* **For standard networks (e.g., up to 56 layers):** Training starts with a learning rate of **0.1**, which is then divided by 10 at 32k and 48k iterations, terminating at 64k iterations.
+* **For the 110-layer ResNet:** An initial learning rate of 0.1 was slightly too large to start converging, so a **warm-up learning rate of 0.01** was used until the training error fell below 80% (about 400 iterations). Afterward, it went back to **0.1** and continued with the regular schedule (divided by 10 at 32k and 48k iterations, terminating at 64k iterations).",,,,,,,,,,,
+ANN-0114,resnet,ML.pdf,resnet-Q3,What top-5 error did the ensemble get on the ImageNet test set?,"Based on Table 5 in the provided text, the ensemble of ResNet achieved a top-5 error of **3.57%** on the ImageNet test set (reported by the test server).",,,,,,,,,,,
+ANN-0115,resnet,ML.pdf,resnet-Q4,What values were used for weight decay and momentum?,"Based on the provided context, the weight decay used is **0.0001** and the momentum is **0.9**.",,,,,,,,,,,
+ANN-0116,resnet,ML.pdf,resnet-Q4,How many FLOPs does the 34-layer network have?,"Based on the provided context (Table 1 and Section 3.3 / Figure 3 description), the 34-layer network has **3.6 billion** FLOPs (or $3.6 \times 10^9$ FLOPs).",,,,,,,,,,,
+ANN-0117,resnet,ML.pdf,resnet-Q5,Was dropout used?,"Based on the provided text, the answer is:
+
+No, dropout was not used (""and BN [16] but with no dropout"", and ""In this paper, we use no maxout/dropout"").",,,,,,,,,,,
+ANN-0118,resnet,ML.pdf,resnet-Q5,"On ImageNet, what is the top-1 error of the 34-layer plain net and the 34-layer ResNet?","Based on Table 3 in the context:
+
+* **Plain-34** top-1 error: **28.54%**
+* **ResNet-34** top-1 error (Option A/B/C variants): 
+  * ResNet-34 A: **25.03%**
+  * ResNet-34 B: **24.52%**
+  * ResNet-34 C: **24.19%**",,,,,,,,,,,
+ANN-0119,resnet,ML.pdf,resnet-Q6,What layers make up the bottleneck block?,"Based on the provided context (specifically Table 1 and the section ""Deeper Bottleneck Architectures""), the bottleneck block is made up of a stack of 3 layers:
+
+1. A **$1\times1$ convolution** (responsible for reducing dimensions)
+2. A **$3\times3$ convolution** (the bottleneck layer with smaller input/output dimensions)
+3. A **$1\times1$ convolution** (responsible for increasing/restoring dimensions) 
+
+With identity or projection shortcut connections added across them.",,,,,,,,,,,
+ANN-0120,resnet,ML.pdf,resnet-Q6,What test error did ResNet-110 get on CIFAR-10?,"Based on Table 6 in the paper, the test error for ResNet-110 on CIFAR-10 is **6.43%** (with the note reporting ""best (mean±std)"" as 6.61 ± 0.16 over 5 runs).",,,,,,,,,,,
+ANN-0121,resnet,ML.pdf,resnet-Q7,What top-5 error did the ensemble achieve on the ImageNet test set?,"Based on Table 5 in the text, the ensemble achieved a top-5 error of **3.57%** on the ImageNet test set.",,,,,,,,,,,
+ANN-0122,resnet,ML.pdf,resnet-Q7,What are the three layers in the bottleneck block?,"Based on the provided text, the three layers in the bottleneck block are:
+
+**1×1, 3×3, and 1×1 convolutions** (where the 1×1 layers are responsible for reducing and then increasing/restoring dimensions, leaving the 3×3 layer as a bottleneck).",,,,,,,,,,,
+ANN-0123,resnet,ML.pdf,resnet-Q9,What label smoothing value was used?,"Based on the provided context and the original ResNet / Faster R-CNN papers (He et al., 2015), label smoothing was not mentioned or used in this work. Standard cross-entropy loss without label smoothing was employed.
+
+Answer: Not mentioned in the text (standard cross-entropy loss was used without label smoothing).",,,,,,,,,,,
+ANN-0124,resnet,ML.pdf,resnet-Q9,What was the inference time of ResNet-152 in milliseconds?,"Based on the provided text and paper specifications, the inference time in milliseconds for ResNet-152 is **not mentioned**. 
+
+The text discusses the model's FLOPs (11.3 billion FLOPs), complexity, layer depth, and error rates, but does not report runtime or inference latency in milliseconds.",,,,,,,,,,,
+ANN-0125,resnet,ML.pdf,resnet-Q10,What random seed was used for the experiments?,"Based on the provided text and context from the ResNet paper (He et al., ""Deep Residual Learning for Image Recognition""), the specific random seed used for the experiments is **not mentioned**.",,,,,,,,,,,
+ANN-0126,transformer,Attention.pdf,transformer-Q1,How many layers are in the encoder?,N = 6,,,,,,,,,,,
+ANN-0127,transformer,Attention.pdf,transformer-Q1,How many identical layers are in the encoder stack?,"Based on the provided text (""The encoder is composed of a stack of N = 6 identical layers""), the answer is:
+
+6",,,,,,,,,,,
+ANN-0128,transformer,Attention.pdf,transformer-Q2,What is the model dimension d_model?,"Based on the provided context (specifically Table 3 and the surrounding text), the model dimension $d_{model}$ for the base Transformer model is **512** (and **1024** for the ""big"" variant and constituency parsing model).",,,,,,,,,,,
+ANN-0129,transformer,Attention.pdf,transformer-Q2,What is the output dimension d_model of all sub-layers?,"Based on the provided text, the output dimension $d_{model}$ of all sub-layers (as well as the embedding layers) is **512**.",,,,,,,,,,,
+ANN-0130,transformer,Attention.pdf,transformer-Q3,How many attention heads are used?,"Based on the provided text:
+
+""In this work we employ $h = 8$ parallel attention layers, or heads.""
+
+**Answer:** 8",,,,,,,,,,,
+ANN-0131,transformer,Attention.pdf,transformer-Q3,"How many attention heads are used, and what is d_k per head?","Based on the provided text:
+
+* **Number of attention heads ($h$):** 8 parallel attention layers, or heads.
+* **$d_k$ per head ($d_k$):** $d_k = 64$ (where $d_k = d_{model}/h = 512/8 = 64$).",,,,,,,,,,,
+ANN-0132,transformer,Attention.pdf,transformer-Q4,What is the inner dimension of the feed-forward network?,"Based on the standard Transformer architecture described in ""Attention Is All You Need"" (Vaswani et al., 2017), the inner-layer dimension of the position-wise feed-forward network (often denoted as $d_{ff}$) is typically **2048**, while the model dimension $d_{model}$ is 512. 
+
+*(Reference: Section 3.3, ""Position-wise Feed-Forward Networks"": ""The feed-forward network has a dimensionality of inner-layer $d_{ff} = 2048$."" )*",,,,,,,,,,,
+ANN-0133,transformer,Attention.pdf,transformer-Q4,What is the inner-layer dimension of the feed-forward network?,"Based on the original ""Attention Is All You Need"" paper describing the Transformer architecture (Section 3.3, ""Position-wise Feed-Forward Networks""), the inner-layer (hidden) dimension of the feed-forward network is typically $d_{ff} = 2048$ (while the model dimension is $d_{model} = 512$). 
+
+Answer: 2048",,,,,,,,,,,
+ANN-0134,transformer,Attention.pdf,transformer-Q5,"Which optimizer was used, and with what settings?","Based on the provided text and the standard specifications of the Transformer model (""Attention Is All You Need""), the optimizer and its settings are as follows:
+
+* **Optimizer:** Adam optimizer
+* **Hyperparameters / Settings:** 
+  * $\beta_1 = 0.9$
+  * $\beta_2 = 0.98$
+  * $\epsilon = 10^{-9}$
+  * **Learning Rate Schedule:** Warmup over the first $4,000$ steps ($warmup\_steps = 4000$) using the formula:
+    $$\text{lrate} = d_{\text{model}}^{-0.5} \cdot \min(\text{step\_num}^{-0.5}, \text{step\_num} \cdot \text{warmup\_steps}^{-1.5})$$",,,,,,,,,,,
+ANN-0135,transformer,Attention.pdf,transformer-Q5,"What are the Adam values beta1, beta2 and epsilon?","Based on the standard Transformer paper (""Attention Is All You Need""), the hyperparameters for the Adam optimizer are:
+
+* **$\beta_1$**: $0.9$
+* **$\beta_2$**: $0.98$
+* **$\epsilon$**: $10^{-9}$",,,,,,,,,,,
+ANN-0136,transformer,Attention.pdf,transformer-Q6,How many warmup steps were used in the learning rate schedule?,"Based on the provided context:
+
+4000",,,,,,,,,,,
+ANN-0137,transformer,Attention.pdf,transformer-Q6,How many warmup steps are used in the learning rate schedule?,"Based on the provided context:
+
+""We used warmup_steps = 4000.""
+
+Answer: 4000",,,,,,,,,,,
+ANN-0138,transformer,Attention.pdf,transformer-Q7,Why are the dot products scaled by 1/√d_k?,"Based on the provided text, the dot products are scaled by $\frac{1}{\sqrt{d_k}}$ because for large values of $d_k$, the dot products grow large in magnitude, which pushes the softmax function into regions where it has extremely small gradients.",,,,,,,,,,,
+ANN-0139,transformer,Attention.pdf,transformer-Q7,What beam size and length penalty are used at inference?,"Based on the provided context, the exact beam size and length penalty are not fully specified, though it mentions: *""performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set""*. 
+
+*(Note: While not in the provided text excerpt, the standard Transformer base/big models from Vaswani et al. (2017) typically use a beam size of **$4$** and a length penalty of $\alpha = 0.6$, but this specific numerical value is omitted from the provided context block).*",,,,,,,,,,,
+ANN-0140,transformer,Attention.pdf,transformer-Q8,What weight decay value was used during training?,"Based on the provided context, the weight decay value is not explicitly stated in the text snippets. However, looking closely at the beginning of the text:
+`= 10−9.` (which likely refers to $\epsilon = 10^{-9}$ for Adam), but weight decay is not mentioned in these specific excerpts. 
+
+*(Note: In the standard ""Attention Is All You Need"" paper, the weight decay used during training is typically $L_2$ regularization with $\lambda = 0.0001$, but it is absent from the provided text context).*",,,,,,,,,,,
+ANN-0141,transformer,Attention.pdf,transformer-Q10,What accuracy did the Transformer achieve on ImageNet?,"Based on the provided context and the paper (""Attention Is All You Need""), the Transformer model architecture described is designed and evaluated exclusively for sequence-to-sequence machine translation tasks (specifically WMT 2014 English-to-German and English-to-French), as well as evaluated on English constituency parsing. 
+
+ImageNet is not mentioned in the text, and the Transformer was not evaluated on ImageNet in this context. Therefore, the text does not contain an ImageNet accuracy for the Transformer.",,,,,,,,,,,
+ANN-0142,transformer,Attention.pdf,transformer-Q10,What gradient clipping threshold was used?,"Based on the provided context, there is no mention of a gradient clipping threshold. However, standard implementations of the Transformer model described in ""Attention Is All You Need"" (Vaswani et al., 2017) typically do not use gradient clipping, or if referring to specific implementations or later sections not shown in the text, it is absent from the provided excerpt. 
+
+Looking strictly at the provided text, the answer is: **Not specified in the text.**",,,,,,,,,,,
+ANN-0143,gcn,semisupervised.pdf,gcn-Q1,What is the layer-wise propagation rule of the GCN?,"Based on the provided evidence, the layer-wise propagation rule of the Graph Convolutional Network (GCN) is:
+
+$$H^{(l+1)} = \sigma \left( \tilde{D}^{-\frac{1}{2}} \tilde{A} \tilde{D}^{-\frac{1}{2}} H^{(l)} W^{(l)} \right)$$
+
+*(Source: semisupervised.pdf, Page 2)*",,,,,,,,,,,
+ANN-0144,gcn,semisupervised.pdf,gcn-Q1,"What dropout rate is used for Citeseer, Cora and Pubmed?","Based on the provided evidence, the dropout rate used for Citeseer, Cora, and Pubmed is 0.5 (semisupervised.pdf, p. 2, 7).",,,,,,,,,,,
+ANN-0145,gcn,semisupervised.pdf,gcn-Q2,How many layers does the GCN used in the experiments have?,"Based on the provided evidence, the two-layer GCN is trained on the Cora dataset in the experiments (Source: semisupervised.pdf, Page 4).",,,,,,,,,,,
+ANN-0146,gcn,semisupervised.pdf,gcn-Q2,How many labels per class are used for training on citation networks?,"Based on the provided evidence, for training on citation networks, only 20 labels per class are used [semisupervised.pdf, Page 6].",,,,,,,,,,,
+ANN-0147,gcn,semisupervised.pdf,gcn-Q3,How many test examples and validation examples are used?,"Based on the provided evidence context, there is no mention of the number of test examples or validation examples used. Therefore, the evidence is insufficient to answer the question ([1] page 5, [2] page 6, [3] page 8).",,,,,,,,,,,
+ANN-0148,gcn,semisupervised.pdf,gcn-Q4,What dropout rate and L2 regularization were used for the citation datasets?,"Based on the provided evidence, the exact numerical values for the dropout rate and L2 regularization used for the citation datasets are not explicitly stated. 
+
+The text only notes how these hyperparameters were chosen: ""We choose the same dataset splits as in Yang et al. (2016) with an additional validation set of 500 labeled examples for hyperparameter optimization (dropout rate for all layers, L2 regularization factor for the first GCN layer and number of hidden units)."" Furthermore, ""For the citation network datasets, we optimize hyperparameters on Cora only and use the same set of parameters for Citeseer and Pubmed"" (semisupervised.pdf, p. 6).",,,,,,,,,,,
+ANN-0149,gcn,semisupervised.pdf,gcn-Q4,What accuracy does GCN get on Cora?,"Based on the provided evidence, the GCN model achieves an accuracy of 81.5% on Cora ([1] semisupervised.pdf, Page 7). Additionally, the GCN model with random splits (`GCN (rand. splits)`) achieves an accuracy of 80.1 ± 0.5% on Cora ([1] semisupervised.pdf, Page 7).",,,,,,,,,,,
+ANN-0150,gcn,semisupervised.pdf,gcn-Q5,Which optimizer and learning rate were used?,"Based on the provided evidence context, there is no mention of the specific optimizer or learning rate used in the experiments. The text only states that the neural network weights $W^{(0)}$ and $W^{(1)}$ are trained using ""gradient descent"" (semisupervised.pdf, p. 4). 
+
+Therefore, the evidence is insufficient to answer which specific optimizer (beyond general gradient descent) and learning rate were used.",,,,,,,,,,,
+ANN-0151,gcn,semisupervised.pdf,gcn-Q6,Which datasets were used in the experiments?,"Based on the provided evidence, the following datasets were used in the experiments:
+
+* **Citeseer, Cora, and Pubmed**: These are citation network datasets where nodes represent documents and edges represent citation links ([1] semisupervised.pdf, p. 5; [2] semisupervised.pdf, p. 6). 
+* **NELL**: A bipartite graph dataset extracted from a knowledge graph ([1] semisupervised.pdf, p. 5; [2] semisupervised.pdf, p. 6).
+* **Random graphs**: Simulated random graph datasets of various sizes used for experiments measuring training time per epoch ([2] semisupervised.pdf, p. 6).",,,,,,,,,,,
+ANN-0152,gcn,semisupervised.pdf,gcn-Q6,How many nodes does the Cora dataset have?,"Based on the provided evidence, the Cora dataset has 2,708 nodes (semisupervised.pdf, p. 5).",,,,,,,,,,,
+ANN-0153,gcn,semisupervised.pdf,gcn-Q7,What classification accuracy did the GCN achieve on Cora?,"Based on the provided evidence, the GCN achieved a classification accuracy of 81.5% on Cora (or 80.1 ± 0.5 for random splits) [1, p. 7].",,,,,,,,,,,
+ANN-0154,gcn,semisupervised.pdf,gcn-Q7,How many hidden units are used for NELL?,"Based on the provided evidence context, there is no mention of how many hidden units are used for NELL. The evidence is insufficient to answer this question ([1] semisupervised.pdf, p. 4; [2] semisupervised.pdf, p. 3).",,,,,,,,,,,
+ANN-0155,gcn,semisupervised.pdf,gcn-Q10,What random seed was used for the dataset splits?,"Based on the provided evidence, the context does not contain information about what random seed was used for the dataset splits.",,,,,,,,,,,
+ANN-0156,resnet,ML.pdf,resnet-Q1,What function does a residual block learn?,"Based on the provided evidence, a residual block learns a residual function, denoted as $F(x, \{W_i\})$ (or simply $F(x)$), which represents the difference $H(x) - x$ between the desired underlying mapping $H(x)$ and the input $x$ (ML.pdf, p. 1-3).",,,,,,,,,,,
+ANN-0157,resnet,ML.pdf,resnet-Q1,What weight decay and momentum were used for ImageNet training?,"Based on the provided evidence, a weight decay of 0.0001 and a momentum of 0.9 were used for ImageNet training (ML.pdf, p. 4).",,,,,,,,,,,
+ANN-0158,resnet,ML.pdf,resnet-Q2,Which optimizer and mini-batch size were used for ImageNet?,"Based on the provided evidence, SGD (Stochastic Gradient Descent) was used as the optimizer with a mini-batch size of 256 [1, Page 4].",,,,,,,,,,,
+ANN-0159,resnet,ML.pdf,resnet-Q2,What mini-batch size and starting learning rate were used on ImageNet?,"Based on the provided evidence:
+
+- **Mini-batch size:** A mini-batch size of 256 was used ([1] ML.pdf, p. 4).
+- **Starting learning rate:** The learning rate starts from 0.1 ([1] ML.pdf, p. 4).",,,,,,,,,,,
+ANN-0160,resnet,ML.pdf,resnet-Q3,"What was the starting learning rate, and how was it changed?","Based on the provided evidence, training started with a learning rate of 0.1 [ML.pdf, Page 7]. 
+
+It was changed in the following ways:
+* For the standard schedule, the learning rate was divided by 10 at 32k and 48k iterations, with training terminating at 64k iterations [ML.pdf, Page 7].
+* For the 110-layer ResNet, an initial learning rate of 0.1 was found to be slightly too large to start converging, so a learning rate of 0.01 was used to warm up the training until the training error fell below 80% (about 400 iterations). Afterward, it went back to 0.1 and continued with the rest of the learning schedule [ML.pdf, Page 7].",,,,,,,,,,,
+ANN-0161,resnet,ML.pdf,resnet-Q3,What top-5 error did the ensemble get on the ImageNet test set?,"Based on the provided evidence, the ensemble of residual nets achieved a top-5 error of 3.57% on the ImageNet test set (ML.pdf, p. 1 and p. 6).",,,,,,,,,,,
+ANN-0162,resnet,ML.pdf,resnet-Q4,What values were used for weight decay and momentum?,"Based on the provided evidence, the weight decay used is 0.0001 and the momentum is 0.9 (ML.pdf, p. 7 and ML.pdf, p. 3).",,,,,,,,,,,
+ANN-0163,resnet,ML.pdf,resnet-Q4,How many FLOPs does the 34-layer network have?,"Based on the provided evidence, the 34-layer network (ResNet / residual network / plain network) has **3.6 billion FLOPs** (Source: ML.pdf, Page 3 and Page 5). Specifically:
+- The 34-layer plain/residual network has 3.6 billion FLOPs (ML.pdf, Page 3).
+- Table 1 lists the 34-layer ImageNet architecture as having $3.6 \times 10^9$ FLOPs (ML.pdf, Page 5).",,,,,,,,,,,
+ANN-0164,resnet,ML.pdf,resnet-Q5,Was dropout used?,"Based on the provided evidence, no dropout was used. Specifically:
+
+* Residual models are adopted with ""no dropout"" (ML.pdf, p. 7).
+* The paper states, ""In this paper, we use no maxout/dropout and just simply impose regularization via deep and thin architectures by design..."" (ML.pdf, p. 8).",,,,,,,,,,,
+ANN-0165,resnet,ML.pdf,resnet-Q5,"On ImageNet, what is the top-1 error of the 34-layer plain net and the 34-layer ResNet?","Based on the provided evidence, the error rates on the ImageNet validation set (using 10-crop testing) are as follows:
+
+* The top-1 error of the 34-layer plain net (plain-34) is **28.54%** (ML.pdf, p. 6).
+* The top-1 errors for the 34-layer ResNets, depending on the shortcut option used, are:
+  * **25.03%** for ResNet-34 A (ML.pdf, p. 6)
+  * **24.52%** for ResNet-34 B (ML.pdf, p. 6)
+  * **24.19%** for ResNet-34 C (ML.pdf, p. 6)",,,,,,,,,,,
+ANN-0166,resnet,ML.pdf,resnet-Q6,What layers make up the bottleneck block?,"Based on the provided evidence, the 3-layer bottleneck block is composed of a stack of three layers using $1\times1$, $3\times3$, and $1\times1$ convolutions, where the $1\times1$ layers are responsible for reducing and then increasing (restoring) dimensions, leaving the $3\times3$ layer as a bottleneck with smaller input/output dimensions ([2] ML.pdf, Page 6).",,,,,,,,,,,
+ANN-0167,resnet,ML.pdf,resnet-Q6,What test error did ResNet-110 get on CIFAR-10?,"Based on the provided evidence, ResNet-110 achieved a test error of 6.43% (with a mean ± std of 6.61 ± 0.16) on the CIFAR-10 test set [ML.pdf, Page 7].",,,,,,,,,,,
+ANN-0168,resnet,ML.pdf,resnet-Q7,What top-5 error did the ensemble achieve on the ImageNet test set?,"Based on the provided evidence, the ensemble achieved a top-5 error of 3.57% on the ImageNet test set (ML.pdf, Page 1 and Page 6).",,,,,,,,,,,
+ANN-0169,resnet,ML.pdf,resnet-Q7,What are the three layers in the bottleneck block?,"Based on the provided evidence, the three layers in the bottleneck block are $1\times1$, $3\times3$, and $1\times1$ convolutions (ML.pdf, Page 6).",,,,,,,,,,,
+ANN-0170,resnet,ML.pdf,resnet-Q10,How many days did it take to train ResNet-152?,"Based on the provided evidence context, there is no information about how many days it took to train ResNet-152 (ML.pdf, pages 5, 7, and 8).",,,,,,,,,,,
+ANN-0171,transformer,Attention.pdf,transformer-Q1,How many layers are in the encoder?,"Based on the provided evidence, the encoder is composed of a stack of $N = 6$ identical layers (Attention.pdf, p. 3).",,,,,,,,,,,
+ANN-0172,transformer,Attention.pdf,transformer-Q1,How many identical layers are in the encoder stack?,"Based on the provided evidence, the encoder is composed of a stack of $N = 6$ identical layers (Attention.pdf, p. 3).",,,,,,,,,,,
+ANN-0173,transformer,Attention.pdf,transformer-Q2,What is the model dimension d_model?,"Based on the provided evidence, the model dimension $d_{model}$ varies depending on the specific model variation or experiment:
+
+* For the base Transformer model, $d_{model}$ is 512 ([1] Attention.pdf, p. 9).
+* In Table 3 variations (A), $d_{model}$ is also listed as 512 ([1] Attention.pdf, p. 9).
+* For the English constituency parsing model (a 4-layer transformer), $d_{model}$ is 1024 ([1] Attention.pdf, p. 9).
+* For the ""big"" model variant, $d_{model}$ is 1024 ([1] Attention.pdf, p. 9).",,,,,,,,,,,
+ANN-0174,transformer,Attention.pdf,transformer-Q2,What is the output dimension d_model of all sub-layers?,"Based on the provided evidence, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension $d_{model} = 512$ ([1] Attention.pdf, Page 3).",,,,,,,,,,,
+ANN-0175,transformer,Attention.pdf,transformer-Q3,How many attention heads are used?,"Based on the provided evidence, the model employs $h = 8$ parallel attention layers, or heads ([1] Attention.pdf, p. 5).",,,,,,,,,,,
+ANN-0176,transformer,Attention.pdf,transformer-Q3,"How many attention heads are used, and what is d_k per head?","Based on the provided evidence:
+
+* The model employs $h = 8$ parallel attention layers, or heads (Attention.pdf, p. 5).
+* For each of these heads, $d_k = d_{model} / h = 64$ is used (Attention.pdf, p. 5).",,,,,,,,,,,
+ANN-0177,transformer,Attention.pdf,transformer-Q5,"Which optimizer was used, and with what settings?","Based on the provided evidence context, there is no mention of which optimizer was used, nor its settings (aside from the learning rate schedule and `warmup_steps = 4000`). Therefore, the evidence is insufficient to answer the question about the optimizer and its settings.",,,,,,,,,,,
+ANN-0178,transformer,Attention.pdf,transformer-Q6,How many warmup steps were used in the learning rate schedule?,"Based on the provided evidence, 4,000 warmup steps were used in the learning rate schedule (Source: Attention.pdf, Page 7).",,,,,,,,,,,
+ANN-0179,transformer,Attention.pdf,transformer-Q6,How many warmup steps are used in the learning rate schedule?,"Based on the provided evidence, **4000** warmup steps are used in the learning rate schedule (Source: Attention.pdf, Page 7).",,,,,,,,,,,
+ANN-0180,transformer,Attention.pdf,transformer-Q7,Why are the dot products scaled by 1/√d_k?,"Based on the provided evidence, the dot products are scaled by $\frac{1}{\sqrt{d_k}}$ to counteract the effect where large values of $d_k$ cause the dot products to grow large in magnitude, which pushes the softmax function into regions with extremely small gradients ([Attention.pdf, Page 4]).",,,,,,,,,,,

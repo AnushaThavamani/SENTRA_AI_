@@ -1,0 +1,4 @@
+system,set1_questions,set2_questions,total_questions,labelled_rows,pending_rows,scored_answerable,correct,correct_abstention,answered_unanswerable,failed,note
+SENTRA-AI,30,30,60,60,0,42,28,18,0,0,checked labels; pending human verification
+Baseline A,30,30,60,60,0,42,39,12,6,0,checked labels; pending human verification
+Baseline B,30,30,60,60,0,42,37,14,4,0,checked labels; pending human verification

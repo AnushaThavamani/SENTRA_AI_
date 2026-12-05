@@ -1,0 +1,3 @@
+case_id,category,expected,observed,passed,evidence_note
+CA-NEG-01,negative,CodeGenerationError before generation,blocked with CodeGenerationError,1,Direct CodeAgent policy guard check; no LLM call.
+CA-FAIL-01,failure,CodeGenResult.success=False with explicit LLM failure reason,success=False; error=LLM call failed on model.py: simulated LLM outage,1,Injected ConnectionError; no external LLM call.

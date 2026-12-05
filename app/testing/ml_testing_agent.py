@@ -954,7 +954,17 @@ class MLTestingAgent:
 
         # Inspect forward signature if available
         sig = inspect.signature(instance.forward) if hasattr(instance, "forward") else None
-        
+
+        # Determine required positional params (excluding self)
+        required = []
+        if sig is not None:
+            for name, p in sig.parameters.items():
+                if name == "self":
+                    continue
+                if p.kind in (inspect.Parameter.POSITIONAL_ONLY, inspect.Parameter.POSITIONAL_OR_KEYWORD):
+                    if p.default is inspect.Parameter.empty:
+                        required.append(name)
+
         # Check if first arg suggests image/conv vs sequence/text
         is_conv = False
         in_channels = 3
@@ -962,19 +972,40 @@ class MLTestingAgent:
             is_conv = True
 
         if is_conv:
-            return torch.randn(batch_size, in_channels, 32, 32)
-        
-        # Default sequence tensor (batch_size, seq_len, d_model=64) or integer token IDs
-        if sig:
-            first_param = list(sig.parameters.keys())[0] if sig.parameters else ""
-            if "token" in first_param or "idx" in first_param or "input_ids" in first_param:
-                return torch.randint(0, 100, (batch_size, seq_len))
+            base = torch.randn(batch_size, in_channels, 32, 32)
+        else:
+            first_param = list(sig.parameters.keys())[0] if sig and sig.parameters else ""
+            # skip self
+            if first_param == "self" and len(sig.parameters) > 1:
+                first_param = list(sig.parameters.keys())[1]
+            if first_param and ("token" in first_param or "idx" in first_param or "input_ids" in first_param):
+                base = torch.randint(0, 100, (batch_size, seq_len))
+            elif hasattr(instance, "fc1") and not hasattr(instance, "attention"):
+                base = torch.randn(batch_size, 64)
+            else:
+                base = torch.randn(batch_size, seq_len, 64)
 
-        # Check if model expects 2D (batch, dim) or 3D (batch, seq, dim)
-        if hasattr(instance, "fc1") and not hasattr(instance, "attention"):
-            return torch.randn(batch_size, 64)
+        # Single-param (or no signature): behave exactly as before
+        if not required or len(required) <= 1:
+            return base
 
-        return torch.randn(batch_size, seq_len, 64)
+        # Multi-param: build a dict so call sites use instance(**inputs)
+        inputs = {required[0]: base}
+        n_nodes = base.shape[-2] if base.dim() >= 2 else base.shape[0]
+        if n_nodes < 1:
+            n_nodes = 1
+        for name in required[1:]:
+            if "adj" in name.lower():
+                # dense row-normalised adjacency: identity + ring edges
+                a = torch.eye(n_nodes) + torch.diag(torch.ones(n_nodes-1), 1) + torch.diag(torch.ones(n_nodes-1), -1)
+                a[0, n_nodes-1] = 1.0
+                a[n_nodes-1, 0] = 1.0
+                deg = a.sum(dim=1, keepdim=True).clamp(min=1.0)
+                a = a / deg
+                inputs[name] = a
+            else:
+                inputs[name] = base.clone() if torch.is_tensor(base) else base
+        return inputs
 
     def _extract_primary_tensor(self, output: Any) -> Any:
         """Extracts the primary Tensor object from output tuples, dicts, or dataclasses."""

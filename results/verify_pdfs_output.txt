@@ -1,0 +1,12 @@
+2010.11929 | pages=22
+  expected title: An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale
+  title in text: True
+  first 200 chars: Published as a conference paper at ICLR 2021 AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE Alexey Dosovitskiy∗,†, Lucas Beyer∗, Alexander Kolesnikov∗, Dirk Weissenborn∗, X
+1511.06434 | pages=16
+  expected title: Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks
+  title in text: True
+  first 200 chars: Under review as a conference paper at ICLR 2016 UNSUPERVISED REPRESENTATION LEARNING WITH DEEP CONVOLUTIONAL GENERATIVE ADVERSARIAL NETWORKS Alec Radford & Luke Metz indico Research Boston, MA {alec,l
+1505.04597 | pages=8
+  expected title: U-Net: Convolutional Networks for Biomedical Image Segmentation
+  title in text: True
+  first 200 chars: U-Net: Convolutional Networks for Biomedical Image Segmentation Olaf Ronneberger, Philipp Fischer, and Thomas Brox Computer Science Department and BIOSS Centre for Biological Signalling Studies, Unive

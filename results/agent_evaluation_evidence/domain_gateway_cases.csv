@@ -1,0 +1,5 @@
+case_id,category,expected,observed,passed,research_calls,failure_behavior,evidence_note
+DG-POS-01,positive,SUPPORTED/APPLICABLE,SUPPORTED/APPLICABLE,1,2,,Deterministic stubbed downstream ResearchAgent; not an end-to-end corpus evaluation.
+DG-NEG-01,negative,UNSUPPORTED/IMPLEMENTATION_UNSUPPORTED,UNSUPPORTED/IMPLEMENTATION_UNSUPPORTED,1,2,,Deterministic stubbed downstream ResearchAgent; not an end-to-end corpus evaluation.
+DG-NEG-02,negative,SUPPORTED/IMPLEMENTATION_UNSUPPORTED,SUPPORTED/IMPLEMENTATION_UNSUPPORTED,1,2,,Deterministic stubbed downstream ResearchAgent; not an end-to-end corpus evaluation.
+DG-FAIL-01,failure,ConnectionError propagated,ConnectionError propagated,1,1,ConnectionError: simulated retriever outage,Deterministic stubbed downstream ResearchAgent; not an end-to-end corpus evaluation.

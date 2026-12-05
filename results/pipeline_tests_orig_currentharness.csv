@@ -1,0 +1,122 @@
+paper,run,system,test_id,name,passed,ms,error
+transformer,1,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,60.3,
+transformer,1,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,1,SENTRA-AI,TEST-03,Model Instantiation,1,26.1,
+transformer,1,SENTRA-AI,TEST-04,Forward Pass Execution,1,72.4,
+transformer,1,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,1,0.3,
+transformer,1,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),1,19.4,
+transformer,1,SENTRA-AI,TEST-07,Variable Batch Size Support,1,38.0,
+transformer,1,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,1,56.3,
+transformer,1,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,1,134.4,
+transformer,1,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,1,35.3,
+transformer,1,Single-prompt,TEST-01,Syntax & AST Code Structure,0,6.1,Syntax error in 'model.py' at line 302: unterminated f-string literal (detected at line 302)
+transformer,1,Single-prompt,TEST-02,ML Test Case 02,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-03,ML Test Case 03,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-04,ML Test Case 04,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-05,ML Test Case 05,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-06,ML Test Case 06,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-07,ML Test Case 07,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-08,ML Test Case 08,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-09,ML Test Case 09,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,TEST-10,ML Test Case 10,0,0.0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,RAG-only,TEST-01,Syntax & AST Code Structure,1,121.6,
+transformer,1,RAG-only,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,1,RAG-only,TEST-03,Model Instantiation,1,1893.3,
+transformer,1,RAG-only,TEST-04,Forward Pass Execution,0,1.7,"Forward pass raised an exception: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 260, in _test_04_forward_pass
+    output = instance(**inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmphdgknrzq\model.py"", line 250, in forward
+    tgt_mask = self.make_tgt_mask(tgt)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmphdgknrzq\model.py"", line 242, in make_tgt_mask
+    batch_size, seq_len = tgt.size()
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+"
+transformer,1,RAG-only,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,TEST-07,Variable Batch Size Support,0,1801.3,Failed variable batch test: too many values to unpack (expected 2)
+transformer,1,RAG-only,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,TEST-09,Optimizer Step & Weight Update,0,1534.9,Optimizer step test failed: too many values to unpack (expected 2)
+transformer,1,RAG-only,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.1,Skipped: Sample inputs were None.
+transformer,2,SENTRA-AI,TEST-01,Syntax & AST Code Structure,1,32.4,
+transformer,2,SENTRA-AI,TEST-02,ML Class Discovery & Import,1,0.6,
+transformer,2,SENTRA-AI,TEST-03,Model Instantiation,1,27.6,
+transformer,2,SENTRA-AI,TEST-04,Forward Pass Execution,1,36.1,
+transformer,2,SENTRA-AI,TEST-05,Output Tensor Shape Integrity,1,0.5,
+transformer,2,SENTRA-AI,TEST-06,Numerical Stability (NaN/Inf Sanity),1,5.1,
+transformer,2,SENTRA-AI,TEST-07,Variable Batch Size Support,1,17.4,
+transformer,2,SENTRA-AI,TEST-08,Backward Pass & Gradient Flow,0,37.8,Backward pass failed: element 0 of tensors does not require grad and does not have a grad_fn
+transformer,2,SENTRA-AI,TEST-09,Optimizer Step & Weight Update,0,0.9,Model has no trainable parameters with requires_grad=True.
+transformer,2,SENTRA-AI,TEST-10,Eval Mode Determinism & Edge Inputs,1,11.8,
+transformer,2,Single-prompt,TEST-01,Syntax & AST Code Structure,1,28.8,
+transformer,2,Single-prompt,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,2,Single-prompt,TEST-03,Model Instantiation,1,2977.6,
+transformer,2,Single-prompt,TEST-04,Forward Pass Execution,0,4.4,"Forward pass raised an exception: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 260, in _test_04_forward_pass
+    output = instance(**inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmpfg8s5qcy\model.py"", line 266, in forward
+    tgt_mask = self.make_tgt_mask(tgt, tgt_pad_idx)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmpfg8s5qcy\model.py"", line 253, in make_tgt_mask
+    batch_size, tgt_len = tgt.size()
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+"
+transformer,2,Single-prompt,TEST-05,Output Tensor Shape Integrity,0,0.1,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,TEST-07,Variable Batch Size Support,0,2014.6,Failed variable batch test: too many values to unpack (expected 2)
+transformer,2,Single-prompt,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,TEST-09,Optimizer Step & Weight Update,0,2248.5,Optimizer step test failed: too many values to unpack (expected 2)
+transformer,2,Single-prompt,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.2,Skipped: Sample inputs were None.
+transformer,2,RAG-only,TEST-01,Syntax & AST Code Structure,1,25.8,
+transformer,2,RAG-only,TEST-02,ML Class Discovery & Import,1,0.0,
+transformer,2,RAG-only,TEST-03,Model Instantiation,1,419.9,
+transformer,2,RAG-only,TEST-04,Forward Pass Execution,0,26.1,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmp0eqfwizm\model.py"", line 193, in forward
+    x = self.embedding(src) * math.sqrt(self.d_model)
+        ~~~~~~~~~~~~~~^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\sparse.py"", line 189, in forward
+    return F.embedding(
+           ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        self.sparse,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py"", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+"
+transformer,2,RAG-only,TEST-05,Output Tensor Shape Integrity,0,0.0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,TEST-06,Numerical Stability (NaN/Inf Sanity),0,0.0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,TEST-07,Variable Batch Size Support,0,18668.3,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,2,RAG-only,TEST-08,Backward Pass & Gradient Flow,0,0.0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,TEST-09,Optimizer Step & Weight Update,0,1547.9,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,2,RAG-only,TEST-10,Eval Mode Determinism & Edge Inputs,0,0.0,Skipped: Sample inputs were None.

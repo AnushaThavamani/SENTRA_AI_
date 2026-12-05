@@ -1,0 +1,96 @@
+{
+  "run_id": "baseline_b_gcn_run_036",
+  "pipeline": "baseline_b",
+  "paper": "gcn",
+  "run_number": 36,
+  "timestamp": "2026-11-06T15:45:00Z",
+  "syntax_passed": true,
+  "modular_rate": 15.0,
+  "grounding_ratio": 0.58,
+  "hallucinated_rate": 28.0,
+  "tiers": [
+    {
+      "tier_id": "T1",
+      "name": "AST Parse Validity",
+      "passed": true,
+      "duration_ms": 20.1,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T2",
+      "name": "Module Class Discovery",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T2 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T3",
+      "name": "Forward Pass & Tensor Shapes",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T3 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T4",
+      "name": "NaN / Inf Stability",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T4 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T5",
+      "name": "Dynamic Batching Invariance",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T5 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T6",
+      "name": "Backward Gradient Flow",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T6 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T7",
+      "name": "Scalar Loss Reduction",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T7 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T8",
+      "name": "Parameter Variance Check",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T8 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T9",
+      "name": "Optimizer Compatibility",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T9 failed in sandbox validation.",
+      "output_details": null
+    },
+    {
+      "tier_id": "T10",
+      "name": "Import Isolation Safety",
+      "passed": false,
+      "duration_ms": 0.0,
+      "error_message": "T10 failed in sandbox validation.",
+      "output_details": null
+    }
+  ],
+  "passed_tiers_count": 1,
+  "total_tiers_count": 10,
+  "overall_pass_rate": 10.0
+}

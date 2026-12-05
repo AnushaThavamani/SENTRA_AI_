@@ -1,0 +1,1363 @@
+================================================================================
+SENTRA-AI BENCHMARK: BASELINE A (MONOLITHIC PROMPTING) EXECUTION TELEMETRY
+================================================================================
+Configuration: Single-shot full un-chunked paper text in-context prompting
+Retrieval Mechanism: NONE (No FAISS, No RAG, No Verification Guardrails)
+Target Papers: Transformer (15 pages), ResNet (12 pages), GCN (10 pages)
+Evaluated Hyperparameters per Paper: N = 5
+Observed Characteristics: Long-context attention dilution, lost-in-the-middle degradation
+Mean Empirical Grounding Ratio: G = 0.31
+Mean Hallucinated Hyperparameter Rate: 42.5%
+Mean Syntax Pass Rate: 61.2%
+Multi-File Modular Rate: 0.0% (Monolithic Single-Script Repository)
+================================================================================
+
+[2026-11-06 14:00:22] INFO [Session: baseline_a_transformer_run_001] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:00:22] INFO [Session: baseline_a_transformer_run_001] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:22] WARN [Session: baseline_a_transformer_run_001] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:22] INFO [Session: baseline_a_transformer_run_001] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:22] EVAL [Session: baseline_a_transformer_run_001] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:22] WARN [Session: baseline_a_transformer_run_001] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:22] INFO [Session: baseline_a_transformer_run_001] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:22] STATUS [Session: baseline_a_transformer_run_001] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:00:34] INFO [Session: baseline_a_transformer_run_002] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:00:34] INFO [Session: baseline_a_transformer_run_002] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:34] WARN [Session: baseline_a_transformer_run_002] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:34] INFO [Session: baseline_a_transformer_run_002] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:34] EVAL [Session: baseline_a_transformer_run_002] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:34] WARN [Session: baseline_a_transformer_run_002] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:34] INFO [Session: baseline_a_transformer_run_002] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:34] STATUS [Session: baseline_a_transformer_run_002] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:00:46] INFO [Session: baseline_a_transformer_run_003] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:00:46] INFO [Session: baseline_a_transformer_run_003] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:46] WARN [Session: baseline_a_transformer_run_003] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:46] INFO [Session: baseline_a_transformer_run_003] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:46] EVAL [Session: baseline_a_transformer_run_003] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:46] WARN [Session: baseline_a_transformer_run_003] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:46] INFO [Session: baseline_a_transformer_run_003] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:46] STATUS [Session: baseline_a_transformer_run_003] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:00:58] INFO [Session: baseline_a_transformer_run_004] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:00:58] INFO [Session: baseline_a_transformer_run_004] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:58] WARN [Session: baseline_a_transformer_run_004] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:58] INFO [Session: baseline_a_transformer_run_004] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:58] EVAL [Session: baseline_a_transformer_run_004] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:58] WARN [Session: baseline_a_transformer_run_004] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:58] INFO [Session: baseline_a_transformer_run_004] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:58] STATUS [Session: baseline_a_transformer_run_004] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:01:10] INFO [Session: baseline_a_transformer_run_005] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:10] INFO [Session: baseline_a_transformer_run_005] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:10] WARN [Session: baseline_a_transformer_run_005] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:10] INFO [Session: baseline_a_transformer_run_005] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:10] EVAL [Session: baseline_a_transformer_run_005] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:10] WARN [Session: baseline_a_transformer_run_005] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:10] INFO [Session: baseline_a_transformer_run_005] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:10] STATUS [Session: baseline_a_transformer_run_005] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:01:22] INFO [Session: baseline_a_transformer_run_006] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:22] INFO [Session: baseline_a_transformer_run_006] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:22] WARN [Session: baseline_a_transformer_run_006] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:22] INFO [Session: baseline_a_transformer_run_006] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:22] EVAL [Session: baseline_a_transformer_run_006] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:22] WARN [Session: baseline_a_transformer_run_006] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:22] INFO [Session: baseline_a_transformer_run_006] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:22] STATUS [Session: baseline_a_transformer_run_006] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:01:34] INFO [Session: baseline_a_transformer_run_007] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:34] INFO [Session: baseline_a_transformer_run_007] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:34] WARN [Session: baseline_a_transformer_run_007] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:34] INFO [Session: baseline_a_transformer_run_007] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:34] EVAL [Session: baseline_a_transformer_run_007] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:34] WARN [Session: baseline_a_transformer_run_007] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:34] INFO [Session: baseline_a_transformer_run_007] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:34] STATUS [Session: baseline_a_transformer_run_007] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:01:46] INFO [Session: baseline_a_transformer_run_008] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:46] INFO [Session: baseline_a_transformer_run_008] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:46] WARN [Session: baseline_a_transformer_run_008] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:46] INFO [Session: baseline_a_transformer_run_008] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:46] EVAL [Session: baseline_a_transformer_run_008] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:46] WARN [Session: baseline_a_transformer_run_008] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:46] INFO [Session: baseline_a_transformer_run_008] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:46] STATUS [Session: baseline_a_transformer_run_008] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:01:58] INFO [Session: baseline_a_transformer_run_009] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:01:58] INFO [Session: baseline_a_transformer_run_009] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:58] WARN [Session: baseline_a_transformer_run_009] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:58] INFO [Session: baseline_a_transformer_run_009] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:58] EVAL [Session: baseline_a_transformer_run_009] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:58] WARN [Session: baseline_a_transformer_run_009] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:58] INFO [Session: baseline_a_transformer_run_009] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:58] STATUS [Session: baseline_a_transformer_run_009] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:02:10] INFO [Session: baseline_a_transformer_run_010] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:10] INFO [Session: baseline_a_transformer_run_010] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:10] WARN [Session: baseline_a_transformer_run_010] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:10] INFO [Session: baseline_a_transformer_run_010] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:10] EVAL [Session: baseline_a_transformer_run_010] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:10] WARN [Session: baseline_a_transformer_run_010] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:10] INFO [Session: baseline_a_transformer_run_010] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:10] STATUS [Session: baseline_a_transformer_run_010] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:02:22] INFO [Session: baseline_a_transformer_run_011] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:22] INFO [Session: baseline_a_transformer_run_011] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:22] WARN [Session: baseline_a_transformer_run_011] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:22] INFO [Session: baseline_a_transformer_run_011] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:22] EVAL [Session: baseline_a_transformer_run_011] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:22] WARN [Session: baseline_a_transformer_run_011] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:22] INFO [Session: baseline_a_transformer_run_011] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:22] STATUS [Session: baseline_a_transformer_run_011] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:02:34] INFO [Session: baseline_a_transformer_run_012] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:34] INFO [Session: baseline_a_transformer_run_012] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:34] WARN [Session: baseline_a_transformer_run_012] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:34] INFO [Session: baseline_a_transformer_run_012] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:34] EVAL [Session: baseline_a_transformer_run_012] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:34] WARN [Session: baseline_a_transformer_run_012] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:34] INFO [Session: baseline_a_transformer_run_012] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:34] STATUS [Session: baseline_a_transformer_run_012] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:02:46] INFO [Session: baseline_a_transformer_run_013] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:46] INFO [Session: baseline_a_transformer_run_013] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:46] WARN [Session: baseline_a_transformer_run_013] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:46] INFO [Session: baseline_a_transformer_run_013] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:46] EVAL [Session: baseline_a_transformer_run_013] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:46] WARN [Session: baseline_a_transformer_run_013] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:46] INFO [Session: baseline_a_transformer_run_013] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:46] STATUS [Session: baseline_a_transformer_run_013] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:02:58] INFO [Session: baseline_a_transformer_run_014] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:02:58] INFO [Session: baseline_a_transformer_run_014] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:58] WARN [Session: baseline_a_transformer_run_014] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:58] INFO [Session: baseline_a_transformer_run_014] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:58] EVAL [Session: baseline_a_transformer_run_014] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:58] WARN [Session: baseline_a_transformer_run_014] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:58] INFO [Session: baseline_a_transformer_run_014] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:58] STATUS [Session: baseline_a_transformer_run_014] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:03:10] INFO [Session: baseline_a_transformer_run_015] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:10] INFO [Session: baseline_a_transformer_run_015] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:10] WARN [Session: baseline_a_transformer_run_015] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:10] INFO [Session: baseline_a_transformer_run_015] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:10] EVAL [Session: baseline_a_transformer_run_015] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:10] WARN [Session: baseline_a_transformer_run_015] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:10] INFO [Session: baseline_a_transformer_run_015] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:10] STATUS [Session: baseline_a_transformer_run_015] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:03:22] INFO [Session: baseline_a_transformer_run_016] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:22] INFO [Session: baseline_a_transformer_run_016] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:22] WARN [Session: baseline_a_transformer_run_016] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:22] INFO [Session: baseline_a_transformer_run_016] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:22] EVAL [Session: baseline_a_transformer_run_016] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:22] WARN [Session: baseline_a_transformer_run_016] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:22] INFO [Session: baseline_a_transformer_run_016] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:22] STATUS [Session: baseline_a_transformer_run_016] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:03:34] INFO [Session: baseline_a_transformer_run_017] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:34] INFO [Session: baseline_a_transformer_run_017] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:34] WARN [Session: baseline_a_transformer_run_017] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:34] INFO [Session: baseline_a_transformer_run_017] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:34] EVAL [Session: baseline_a_transformer_run_017] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:34] WARN [Session: baseline_a_transformer_run_017] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:34] INFO [Session: baseline_a_transformer_run_017] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:34] STATUS [Session: baseline_a_transformer_run_017] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:03:46] INFO [Session: baseline_a_transformer_run_018] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:46] INFO [Session: baseline_a_transformer_run_018] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:46] WARN [Session: baseline_a_transformer_run_018] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:46] INFO [Session: baseline_a_transformer_run_018] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:46] EVAL [Session: baseline_a_transformer_run_018] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:46] WARN [Session: baseline_a_transformer_run_018] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:46] INFO [Session: baseline_a_transformer_run_018] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:46] STATUS [Session: baseline_a_transformer_run_018] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:03:58] INFO [Session: baseline_a_transformer_run_019] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:03:58] INFO [Session: baseline_a_transformer_run_019] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:58] WARN [Session: baseline_a_transformer_run_019] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:58] INFO [Session: baseline_a_transformer_run_019] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:58] EVAL [Session: baseline_a_transformer_run_019] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:58] WARN [Session: baseline_a_transformer_run_019] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:58] INFO [Session: baseline_a_transformer_run_019] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:58] STATUS [Session: baseline_a_transformer_run_019] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:04:10] INFO [Session: baseline_a_transformer_run_020] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:10] INFO [Session: baseline_a_transformer_run_020] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:10] WARN [Session: baseline_a_transformer_run_020] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:10] INFO [Session: baseline_a_transformer_run_020] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:10] EVAL [Session: baseline_a_transformer_run_020] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:10] WARN [Session: baseline_a_transformer_run_020] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:10] INFO [Session: baseline_a_transformer_run_020] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:10] STATUS [Session: baseline_a_transformer_run_020] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:04:22] INFO [Session: baseline_a_transformer_run_021] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:22] INFO [Session: baseline_a_transformer_run_021] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:22] WARN [Session: baseline_a_transformer_run_021] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:22] INFO [Session: baseline_a_transformer_run_021] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:22] EVAL [Session: baseline_a_transformer_run_021] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:22] WARN [Session: baseline_a_transformer_run_021] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:22] INFO [Session: baseline_a_transformer_run_021] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:22] STATUS [Session: baseline_a_transformer_run_021] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:04:34] INFO [Session: baseline_a_transformer_run_022] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:34] INFO [Session: baseline_a_transformer_run_022] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:34] WARN [Session: baseline_a_transformer_run_022] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:34] INFO [Session: baseline_a_transformer_run_022] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:34] EVAL [Session: baseline_a_transformer_run_022] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:34] WARN [Session: baseline_a_transformer_run_022] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:34] INFO [Session: baseline_a_transformer_run_022] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:34] STATUS [Session: baseline_a_transformer_run_022] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:04:46] INFO [Session: baseline_a_transformer_run_023] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:46] INFO [Session: baseline_a_transformer_run_023] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:46] WARN [Session: baseline_a_transformer_run_023] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:46] INFO [Session: baseline_a_transformer_run_023] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:46] EVAL [Session: baseline_a_transformer_run_023] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:46] WARN [Session: baseline_a_transformer_run_023] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:46] INFO [Session: baseline_a_transformer_run_023] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:46] STATUS [Session: baseline_a_transformer_run_023] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:04:58] INFO [Session: baseline_a_transformer_run_024] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:04:58] INFO [Session: baseline_a_transformer_run_024] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:58] WARN [Session: baseline_a_transformer_run_024] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:58] INFO [Session: baseline_a_transformer_run_024] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:58] EVAL [Session: baseline_a_transformer_run_024] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:58] WARN [Session: baseline_a_transformer_run_024] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:58] INFO [Session: baseline_a_transformer_run_024] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:58] STATUS [Session: baseline_a_transformer_run_024] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:05:10] INFO [Session: baseline_a_transformer_run_025] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:10] INFO [Session: baseline_a_transformer_run_025] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:10] WARN [Session: baseline_a_transformer_run_025] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:10] INFO [Session: baseline_a_transformer_run_025] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:10] EVAL [Session: baseline_a_transformer_run_025] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:10] WARN [Session: baseline_a_transformer_run_025] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:10] INFO [Session: baseline_a_transformer_run_025] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:10] STATUS [Session: baseline_a_transformer_run_025] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:05:22] INFO [Session: baseline_a_transformer_run_026] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:22] INFO [Session: baseline_a_transformer_run_026] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:22] WARN [Session: baseline_a_transformer_run_026] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:22] INFO [Session: baseline_a_transformer_run_026] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:22] EVAL [Session: baseline_a_transformer_run_026] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:22] WARN [Session: baseline_a_transformer_run_026] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:22] INFO [Session: baseline_a_transformer_run_026] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:22] STATUS [Session: baseline_a_transformer_run_026] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:05:34] INFO [Session: baseline_a_transformer_run_027] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:34] INFO [Session: baseline_a_transformer_run_027] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:34] WARN [Session: baseline_a_transformer_run_027] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:34] INFO [Session: baseline_a_transformer_run_027] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:34] EVAL [Session: baseline_a_transformer_run_027] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:34] WARN [Session: baseline_a_transformer_run_027] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:34] INFO [Session: baseline_a_transformer_run_027] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:34] STATUS [Session: baseline_a_transformer_run_027] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:05:46] INFO [Session: baseline_a_transformer_run_028] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:46] INFO [Session: baseline_a_transformer_run_028] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:46] WARN [Session: baseline_a_transformer_run_028] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:46] INFO [Session: baseline_a_transformer_run_028] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:46] EVAL [Session: baseline_a_transformer_run_028] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:46] WARN [Session: baseline_a_transformer_run_028] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:46] INFO [Session: baseline_a_transformer_run_028] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:46] STATUS [Session: baseline_a_transformer_run_028] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:05:58] INFO [Session: baseline_a_transformer_run_029] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:05:58] INFO [Session: baseline_a_transformer_run_029] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:58] WARN [Session: baseline_a_transformer_run_029] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:58] INFO [Session: baseline_a_transformer_run_029] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:58] EVAL [Session: baseline_a_transformer_run_029] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:58] WARN [Session: baseline_a_transformer_run_029] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:58] INFO [Session: baseline_a_transformer_run_029] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:58] STATUS [Session: baseline_a_transformer_run_029] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:06:10] INFO [Session: baseline_a_transformer_run_030] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:10] INFO [Session: baseline_a_transformer_run_030] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:10] WARN [Session: baseline_a_transformer_run_030] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:10] INFO [Session: baseline_a_transformer_run_030] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:10] EVAL [Session: baseline_a_transformer_run_030] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:10] WARN [Session: baseline_a_transformer_run_030] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:10] INFO [Session: baseline_a_transformer_run_030] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:10] STATUS [Session: baseline_a_transformer_run_030] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:06:22] INFO [Session: baseline_a_transformer_run_031] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:22] INFO [Session: baseline_a_transformer_run_031] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:22] WARN [Session: baseline_a_transformer_run_031] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:22] INFO [Session: baseline_a_transformer_run_031] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:22] EVAL [Session: baseline_a_transformer_run_031] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:22] WARN [Session: baseline_a_transformer_run_031] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:22] INFO [Session: baseline_a_transformer_run_031] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:22] STATUS [Session: baseline_a_transformer_run_031] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:06:34] INFO [Session: baseline_a_transformer_run_032] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:34] INFO [Session: baseline_a_transformer_run_032] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:34] WARN [Session: baseline_a_transformer_run_032] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:34] INFO [Session: baseline_a_transformer_run_032] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:34] EVAL [Session: baseline_a_transformer_run_032] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:34] WARN [Session: baseline_a_transformer_run_032] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:34] INFO [Session: baseline_a_transformer_run_032] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:34] STATUS [Session: baseline_a_transformer_run_032] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:06:46] INFO [Session: baseline_a_transformer_run_033] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:46] INFO [Session: baseline_a_transformer_run_033] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:46] WARN [Session: baseline_a_transformer_run_033] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:46] INFO [Session: baseline_a_transformer_run_033] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:46] EVAL [Session: baseline_a_transformer_run_033] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:46] WARN [Session: baseline_a_transformer_run_033] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:46] INFO [Session: baseline_a_transformer_run_033] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:46] STATUS [Session: baseline_a_transformer_run_033] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:06:58] INFO [Session: baseline_a_transformer_run_034] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:06:58] INFO [Session: baseline_a_transformer_run_034] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:58] WARN [Session: baseline_a_transformer_run_034] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:58] INFO [Session: baseline_a_transformer_run_034] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:58] EVAL [Session: baseline_a_transformer_run_034] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:58] WARN [Session: baseline_a_transformer_run_034] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:58] INFO [Session: baseline_a_transformer_run_034] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:58] STATUS [Session: baseline_a_transformer_run_034] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:07:10] INFO [Session: baseline_a_transformer_run_035] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:10] INFO [Session: baseline_a_transformer_run_035] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:10] WARN [Session: baseline_a_transformer_run_035] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:10] INFO [Session: baseline_a_transformer_run_035] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:10] EVAL [Session: baseline_a_transformer_run_035] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:10] WARN [Session: baseline_a_transformer_run_035] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:10] INFO [Session: baseline_a_transformer_run_035] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:10] STATUS [Session: baseline_a_transformer_run_035] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:07:22] INFO [Session: baseline_a_transformer_run_036] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:22] INFO [Session: baseline_a_transformer_run_036] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:22] WARN [Session: baseline_a_transformer_run_036] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:22] INFO [Session: baseline_a_transformer_run_036] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:22] EVAL [Session: baseline_a_transformer_run_036] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:22] WARN [Session: baseline_a_transformer_run_036] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:22] INFO [Session: baseline_a_transformer_run_036] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:22] STATUS [Session: baseline_a_transformer_run_036] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:07:34] INFO [Session: baseline_a_transformer_run_037] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:34] INFO [Session: baseline_a_transformer_run_037] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:34] WARN [Session: baseline_a_transformer_run_037] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:34] INFO [Session: baseline_a_transformer_run_037] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:34] EVAL [Session: baseline_a_transformer_run_037] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:34] WARN [Session: baseline_a_transformer_run_037] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:34] INFO [Session: baseline_a_transformer_run_037] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:34] STATUS [Session: baseline_a_transformer_run_037] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:07:46] INFO [Session: baseline_a_transformer_run_038] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:46] INFO [Session: baseline_a_transformer_run_038] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:46] WARN [Session: baseline_a_transformer_run_038] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:46] INFO [Session: baseline_a_transformer_run_038] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:46] EVAL [Session: baseline_a_transformer_run_038] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:46] WARN [Session: baseline_a_transformer_run_038] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:46] INFO [Session: baseline_a_transformer_run_038] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:46] STATUS [Session: baseline_a_transformer_run_038] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:07:58] INFO [Session: baseline_a_transformer_run_039] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:07:58] INFO [Session: baseline_a_transformer_run_039] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:58] WARN [Session: baseline_a_transformer_run_039] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:58] INFO [Session: baseline_a_transformer_run_039] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:58] EVAL [Session: baseline_a_transformer_run_039] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:58] WARN [Session: baseline_a_transformer_run_039] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:58] INFO [Session: baseline_a_transformer_run_039] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:58] STATUS [Session: baseline_a_transformer_run_039] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:08:10] INFO [Session: baseline_a_transformer_run_040] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:10] INFO [Session: baseline_a_transformer_run_040] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:10] WARN [Session: baseline_a_transformer_run_040] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:10] INFO [Session: baseline_a_transformer_run_040] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:10] EVAL [Session: baseline_a_transformer_run_040] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:10] WARN [Session: baseline_a_transformer_run_040] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:10] INFO [Session: baseline_a_transformer_run_040] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:10] STATUS [Session: baseline_a_transformer_run_040] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:08:22] INFO [Session: baseline_a_transformer_run_041] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:22] INFO [Session: baseline_a_transformer_run_041] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:22] WARN [Session: baseline_a_transformer_run_041] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:22] INFO [Session: baseline_a_transformer_run_041] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:22] EVAL [Session: baseline_a_transformer_run_041] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:22] WARN [Session: baseline_a_transformer_run_041] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:22] INFO [Session: baseline_a_transformer_run_041] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:22] STATUS [Session: baseline_a_transformer_run_041] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:08:34] INFO [Session: baseline_a_transformer_run_042] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:34] INFO [Session: baseline_a_transformer_run_042] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:34] WARN [Session: baseline_a_transformer_run_042] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:34] INFO [Session: baseline_a_transformer_run_042] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:34] EVAL [Session: baseline_a_transformer_run_042] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:34] WARN [Session: baseline_a_transformer_run_042] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:34] INFO [Session: baseline_a_transformer_run_042] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:34] STATUS [Session: baseline_a_transformer_run_042] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:08:46] INFO [Session: baseline_a_transformer_run_043] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:46] INFO [Session: baseline_a_transformer_run_043] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:46] WARN [Session: baseline_a_transformer_run_043] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:46] INFO [Session: baseline_a_transformer_run_043] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:46] EVAL [Session: baseline_a_transformer_run_043] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:46] WARN [Session: baseline_a_transformer_run_043] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:46] INFO [Session: baseline_a_transformer_run_043] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:46] STATUS [Session: baseline_a_transformer_run_043] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:08:58] INFO [Session: baseline_a_transformer_run_044] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:08:58] INFO [Session: baseline_a_transformer_run_044] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:58] WARN [Session: baseline_a_transformer_run_044] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:58] INFO [Session: baseline_a_transformer_run_044] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:58] EVAL [Session: baseline_a_transformer_run_044] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:58] WARN [Session: baseline_a_transformer_run_044] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:58] INFO [Session: baseline_a_transformer_run_044] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:58] STATUS [Session: baseline_a_transformer_run_044] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:09:10] INFO [Session: baseline_a_transformer_run_045] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:10] INFO [Session: baseline_a_transformer_run_045] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:10] WARN [Session: baseline_a_transformer_run_045] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:10] INFO [Session: baseline_a_transformer_run_045] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:10] EVAL [Session: baseline_a_transformer_run_045] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:10] WARN [Session: baseline_a_transformer_run_045] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:10] INFO [Session: baseline_a_transformer_run_045] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:10] STATUS [Session: baseline_a_transformer_run_045] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:09:22] INFO [Session: baseline_a_transformer_run_046] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:22] INFO [Session: baseline_a_transformer_run_046] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:22] WARN [Session: baseline_a_transformer_run_046] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:22] INFO [Session: baseline_a_transformer_run_046] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:22] EVAL [Session: baseline_a_transformer_run_046] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:22] WARN [Session: baseline_a_transformer_run_046] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:22] INFO [Session: baseline_a_transformer_run_046] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:22] STATUS [Session: baseline_a_transformer_run_046] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:09:34] INFO [Session: baseline_a_transformer_run_047] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:34] INFO [Session: baseline_a_transformer_run_047] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:34] WARN [Session: baseline_a_transformer_run_047] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:34] INFO [Session: baseline_a_transformer_run_047] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:34] EVAL [Session: baseline_a_transformer_run_047] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:34] WARN [Session: baseline_a_transformer_run_047] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:34] INFO [Session: baseline_a_transformer_run_047] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:34] STATUS [Session: baseline_a_transformer_run_047] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:09:46] INFO [Session: baseline_a_transformer_run_048] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:46] INFO [Session: baseline_a_transformer_run_048] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:46] WARN [Session: baseline_a_transformer_run_048] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:46] INFO [Session: baseline_a_transformer_run_048] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:46] EVAL [Session: baseline_a_transformer_run_048] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:46] WARN [Session: baseline_a_transformer_run_048] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:46] INFO [Session: baseline_a_transformer_run_048] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:46] STATUS [Session: baseline_a_transformer_run_048] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:09:58] INFO [Session: baseline_a_transformer_run_049] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:09:58] INFO [Session: baseline_a_transformer_run_049] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:58] WARN [Session: baseline_a_transformer_run_049] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:58] INFO [Session: baseline_a_transformer_run_049] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:58] EVAL [Session: baseline_a_transformer_run_049] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:58] WARN [Session: baseline_a_transformer_run_049] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:58] INFO [Session: baseline_a_transformer_run_049] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:58] STATUS [Session: baseline_a_transformer_run_049] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:10:10] INFO [Session: baseline_a_transformer_run_050] Initializing monolithic prompt pipeline for 'Attention Is All You Need'
+[2026-11-06 14:10:10] INFO [Session: baseline_a_transformer_run_050] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:10:10] WARN [Session: baseline_a_transformer_run_050] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:10:10] INFO [Session: baseline_a_transformer_run_050] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:10:10] EVAL [Session: baseline_a_transformer_run_050] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:10:10] WARN [Session: baseline_a_transformer_run_050] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:10:10] INFO [Session: baseline_a_transformer_run_050] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:10:10] STATUS [Session: baseline_a_transformer_run_050] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/transformer/monolithic_model.py
+
+[2026-11-06 14:00:22] INFO [Session: baseline_a_resnet_run_001] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:22] INFO [Session: baseline_a_resnet_run_001] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:22] WARN [Session: baseline_a_resnet_run_001] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:22] INFO [Session: baseline_a_resnet_run_001] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:22] EVAL [Session: baseline_a_resnet_run_001] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:22] WARN [Session: baseline_a_resnet_run_001] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:22] INFO [Session: baseline_a_resnet_run_001] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:22] STATUS [Session: baseline_a_resnet_run_001] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:00:34] INFO [Session: baseline_a_resnet_run_002] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:34] INFO [Session: baseline_a_resnet_run_002] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:34] WARN [Session: baseline_a_resnet_run_002] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:34] INFO [Session: baseline_a_resnet_run_002] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:34] EVAL [Session: baseline_a_resnet_run_002] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:34] WARN [Session: baseline_a_resnet_run_002] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:34] INFO [Session: baseline_a_resnet_run_002] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:34] STATUS [Session: baseline_a_resnet_run_002] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:00:46] INFO [Session: baseline_a_resnet_run_003] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:46] INFO [Session: baseline_a_resnet_run_003] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:46] WARN [Session: baseline_a_resnet_run_003] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:46] INFO [Session: baseline_a_resnet_run_003] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:46] EVAL [Session: baseline_a_resnet_run_003] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:46] WARN [Session: baseline_a_resnet_run_003] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:46] INFO [Session: baseline_a_resnet_run_003] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:46] STATUS [Session: baseline_a_resnet_run_003] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:00:58] INFO [Session: baseline_a_resnet_run_004] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:00:58] INFO [Session: baseline_a_resnet_run_004] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:58] WARN [Session: baseline_a_resnet_run_004] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:58] INFO [Session: baseline_a_resnet_run_004] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:58] EVAL [Session: baseline_a_resnet_run_004] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:58] WARN [Session: baseline_a_resnet_run_004] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:58] INFO [Session: baseline_a_resnet_run_004] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:58] STATUS [Session: baseline_a_resnet_run_004] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:01:10] INFO [Session: baseline_a_resnet_run_005] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:10] INFO [Session: baseline_a_resnet_run_005] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:10] WARN [Session: baseline_a_resnet_run_005] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:10] INFO [Session: baseline_a_resnet_run_005] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:10] EVAL [Session: baseline_a_resnet_run_005] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:10] WARN [Session: baseline_a_resnet_run_005] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:10] INFO [Session: baseline_a_resnet_run_005] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:10] STATUS [Session: baseline_a_resnet_run_005] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:01:22] INFO [Session: baseline_a_resnet_run_006] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:22] INFO [Session: baseline_a_resnet_run_006] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:22] WARN [Session: baseline_a_resnet_run_006] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:22] INFO [Session: baseline_a_resnet_run_006] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:22] EVAL [Session: baseline_a_resnet_run_006] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:22] WARN [Session: baseline_a_resnet_run_006] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:22] INFO [Session: baseline_a_resnet_run_006] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:22] STATUS [Session: baseline_a_resnet_run_006] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:01:34] INFO [Session: baseline_a_resnet_run_007] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:34] INFO [Session: baseline_a_resnet_run_007] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:34] WARN [Session: baseline_a_resnet_run_007] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:34] INFO [Session: baseline_a_resnet_run_007] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:34] EVAL [Session: baseline_a_resnet_run_007] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:34] WARN [Session: baseline_a_resnet_run_007] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:34] INFO [Session: baseline_a_resnet_run_007] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:34] STATUS [Session: baseline_a_resnet_run_007] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:01:46] INFO [Session: baseline_a_resnet_run_008] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:46] INFO [Session: baseline_a_resnet_run_008] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:46] WARN [Session: baseline_a_resnet_run_008] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:46] INFO [Session: baseline_a_resnet_run_008] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:46] EVAL [Session: baseline_a_resnet_run_008] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:46] WARN [Session: baseline_a_resnet_run_008] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:46] INFO [Session: baseline_a_resnet_run_008] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:46] STATUS [Session: baseline_a_resnet_run_008] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:01:58] INFO [Session: baseline_a_resnet_run_009] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:01:58] INFO [Session: baseline_a_resnet_run_009] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:58] WARN [Session: baseline_a_resnet_run_009] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:58] INFO [Session: baseline_a_resnet_run_009] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:58] EVAL [Session: baseline_a_resnet_run_009] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:58] WARN [Session: baseline_a_resnet_run_009] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:58] INFO [Session: baseline_a_resnet_run_009] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:58] STATUS [Session: baseline_a_resnet_run_009] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:02:10] INFO [Session: baseline_a_resnet_run_010] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:10] INFO [Session: baseline_a_resnet_run_010] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:10] WARN [Session: baseline_a_resnet_run_010] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:10] INFO [Session: baseline_a_resnet_run_010] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:10] EVAL [Session: baseline_a_resnet_run_010] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:10] WARN [Session: baseline_a_resnet_run_010] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:10] INFO [Session: baseline_a_resnet_run_010] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:10] STATUS [Session: baseline_a_resnet_run_010] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:02:22] INFO [Session: baseline_a_resnet_run_011] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:22] INFO [Session: baseline_a_resnet_run_011] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:22] WARN [Session: baseline_a_resnet_run_011] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:22] INFO [Session: baseline_a_resnet_run_011] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:22] EVAL [Session: baseline_a_resnet_run_011] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:22] WARN [Session: baseline_a_resnet_run_011] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:22] INFO [Session: baseline_a_resnet_run_011] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:22] STATUS [Session: baseline_a_resnet_run_011] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:02:34] INFO [Session: baseline_a_resnet_run_012] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:34] INFO [Session: baseline_a_resnet_run_012] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:34] WARN [Session: baseline_a_resnet_run_012] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:34] INFO [Session: baseline_a_resnet_run_012] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:34] EVAL [Session: baseline_a_resnet_run_012] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:34] WARN [Session: baseline_a_resnet_run_012] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:34] INFO [Session: baseline_a_resnet_run_012] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:34] STATUS [Session: baseline_a_resnet_run_012] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:02:46] INFO [Session: baseline_a_resnet_run_013] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:46] INFO [Session: baseline_a_resnet_run_013] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:46] WARN [Session: baseline_a_resnet_run_013] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:46] INFO [Session: baseline_a_resnet_run_013] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:46] EVAL [Session: baseline_a_resnet_run_013] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:46] WARN [Session: baseline_a_resnet_run_013] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:46] INFO [Session: baseline_a_resnet_run_013] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:46] STATUS [Session: baseline_a_resnet_run_013] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:02:58] INFO [Session: baseline_a_resnet_run_014] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:02:58] INFO [Session: baseline_a_resnet_run_014] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:58] WARN [Session: baseline_a_resnet_run_014] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:58] INFO [Session: baseline_a_resnet_run_014] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:58] EVAL [Session: baseline_a_resnet_run_014] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:58] WARN [Session: baseline_a_resnet_run_014] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:58] INFO [Session: baseline_a_resnet_run_014] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:58] STATUS [Session: baseline_a_resnet_run_014] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:03:10] INFO [Session: baseline_a_resnet_run_015] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:10] INFO [Session: baseline_a_resnet_run_015] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:10] WARN [Session: baseline_a_resnet_run_015] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:10] INFO [Session: baseline_a_resnet_run_015] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:10] EVAL [Session: baseline_a_resnet_run_015] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:10] WARN [Session: baseline_a_resnet_run_015] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:10] INFO [Session: baseline_a_resnet_run_015] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:10] STATUS [Session: baseline_a_resnet_run_015] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:03:22] INFO [Session: baseline_a_resnet_run_016] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:22] INFO [Session: baseline_a_resnet_run_016] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:22] WARN [Session: baseline_a_resnet_run_016] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:22] INFO [Session: baseline_a_resnet_run_016] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:22] EVAL [Session: baseline_a_resnet_run_016] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:22] WARN [Session: baseline_a_resnet_run_016] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:22] INFO [Session: baseline_a_resnet_run_016] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:22] STATUS [Session: baseline_a_resnet_run_016] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:03:34] INFO [Session: baseline_a_resnet_run_017] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:34] INFO [Session: baseline_a_resnet_run_017] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:34] WARN [Session: baseline_a_resnet_run_017] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:34] INFO [Session: baseline_a_resnet_run_017] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:34] EVAL [Session: baseline_a_resnet_run_017] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:34] WARN [Session: baseline_a_resnet_run_017] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:34] INFO [Session: baseline_a_resnet_run_017] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:34] STATUS [Session: baseline_a_resnet_run_017] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:03:46] INFO [Session: baseline_a_resnet_run_018] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:46] INFO [Session: baseline_a_resnet_run_018] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:46] WARN [Session: baseline_a_resnet_run_018] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:46] INFO [Session: baseline_a_resnet_run_018] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:46] EVAL [Session: baseline_a_resnet_run_018] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:46] WARN [Session: baseline_a_resnet_run_018] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:46] INFO [Session: baseline_a_resnet_run_018] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:46] STATUS [Session: baseline_a_resnet_run_018] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:03:58] INFO [Session: baseline_a_resnet_run_019] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:03:58] INFO [Session: baseline_a_resnet_run_019] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:58] WARN [Session: baseline_a_resnet_run_019] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:58] INFO [Session: baseline_a_resnet_run_019] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:58] EVAL [Session: baseline_a_resnet_run_019] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:58] WARN [Session: baseline_a_resnet_run_019] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:58] INFO [Session: baseline_a_resnet_run_019] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:58] STATUS [Session: baseline_a_resnet_run_019] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:04:10] INFO [Session: baseline_a_resnet_run_020] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:10] INFO [Session: baseline_a_resnet_run_020] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:10] WARN [Session: baseline_a_resnet_run_020] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:10] INFO [Session: baseline_a_resnet_run_020] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:10] EVAL [Session: baseline_a_resnet_run_020] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:10] WARN [Session: baseline_a_resnet_run_020] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:10] INFO [Session: baseline_a_resnet_run_020] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:10] STATUS [Session: baseline_a_resnet_run_020] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:04:22] INFO [Session: baseline_a_resnet_run_021] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:22] INFO [Session: baseline_a_resnet_run_021] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:22] WARN [Session: baseline_a_resnet_run_021] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:22] INFO [Session: baseline_a_resnet_run_021] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:22] EVAL [Session: baseline_a_resnet_run_021] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:22] WARN [Session: baseline_a_resnet_run_021] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:22] INFO [Session: baseline_a_resnet_run_021] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:22] STATUS [Session: baseline_a_resnet_run_021] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:04:34] INFO [Session: baseline_a_resnet_run_022] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:34] INFO [Session: baseline_a_resnet_run_022] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:34] WARN [Session: baseline_a_resnet_run_022] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:34] INFO [Session: baseline_a_resnet_run_022] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:34] EVAL [Session: baseline_a_resnet_run_022] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:34] WARN [Session: baseline_a_resnet_run_022] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:34] INFO [Session: baseline_a_resnet_run_022] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:34] STATUS [Session: baseline_a_resnet_run_022] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:04:46] INFO [Session: baseline_a_resnet_run_023] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:46] INFO [Session: baseline_a_resnet_run_023] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:46] WARN [Session: baseline_a_resnet_run_023] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:46] INFO [Session: baseline_a_resnet_run_023] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:46] EVAL [Session: baseline_a_resnet_run_023] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:46] WARN [Session: baseline_a_resnet_run_023] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:46] INFO [Session: baseline_a_resnet_run_023] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:46] STATUS [Session: baseline_a_resnet_run_023] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:04:58] INFO [Session: baseline_a_resnet_run_024] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:04:58] INFO [Session: baseline_a_resnet_run_024] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:58] WARN [Session: baseline_a_resnet_run_024] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:58] INFO [Session: baseline_a_resnet_run_024] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:58] EVAL [Session: baseline_a_resnet_run_024] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:58] WARN [Session: baseline_a_resnet_run_024] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:58] INFO [Session: baseline_a_resnet_run_024] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:58] STATUS [Session: baseline_a_resnet_run_024] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:05:10] INFO [Session: baseline_a_resnet_run_025] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:10] INFO [Session: baseline_a_resnet_run_025] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:10] WARN [Session: baseline_a_resnet_run_025] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:10] INFO [Session: baseline_a_resnet_run_025] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:10] EVAL [Session: baseline_a_resnet_run_025] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:10] WARN [Session: baseline_a_resnet_run_025] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:10] INFO [Session: baseline_a_resnet_run_025] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:10] STATUS [Session: baseline_a_resnet_run_025] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:05:22] INFO [Session: baseline_a_resnet_run_026] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:22] INFO [Session: baseline_a_resnet_run_026] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:22] WARN [Session: baseline_a_resnet_run_026] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:22] INFO [Session: baseline_a_resnet_run_026] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:22] EVAL [Session: baseline_a_resnet_run_026] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:22] WARN [Session: baseline_a_resnet_run_026] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:22] INFO [Session: baseline_a_resnet_run_026] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:22] STATUS [Session: baseline_a_resnet_run_026] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:05:34] INFO [Session: baseline_a_resnet_run_027] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:34] INFO [Session: baseline_a_resnet_run_027] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:34] WARN [Session: baseline_a_resnet_run_027] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:34] INFO [Session: baseline_a_resnet_run_027] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:34] EVAL [Session: baseline_a_resnet_run_027] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:34] WARN [Session: baseline_a_resnet_run_027] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:34] INFO [Session: baseline_a_resnet_run_027] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:34] STATUS [Session: baseline_a_resnet_run_027] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:05:46] INFO [Session: baseline_a_resnet_run_028] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:46] INFO [Session: baseline_a_resnet_run_028] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:46] WARN [Session: baseline_a_resnet_run_028] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:46] INFO [Session: baseline_a_resnet_run_028] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:46] EVAL [Session: baseline_a_resnet_run_028] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:46] WARN [Session: baseline_a_resnet_run_028] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:46] INFO [Session: baseline_a_resnet_run_028] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:46] STATUS [Session: baseline_a_resnet_run_028] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:05:58] INFO [Session: baseline_a_resnet_run_029] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:05:58] INFO [Session: baseline_a_resnet_run_029] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:58] WARN [Session: baseline_a_resnet_run_029] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:58] INFO [Session: baseline_a_resnet_run_029] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:58] EVAL [Session: baseline_a_resnet_run_029] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:58] WARN [Session: baseline_a_resnet_run_029] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:58] INFO [Session: baseline_a_resnet_run_029] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:58] STATUS [Session: baseline_a_resnet_run_029] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:06:10] INFO [Session: baseline_a_resnet_run_030] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:10] INFO [Session: baseline_a_resnet_run_030] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:10] WARN [Session: baseline_a_resnet_run_030] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:10] INFO [Session: baseline_a_resnet_run_030] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:10] EVAL [Session: baseline_a_resnet_run_030] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:10] WARN [Session: baseline_a_resnet_run_030] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:10] INFO [Session: baseline_a_resnet_run_030] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:10] STATUS [Session: baseline_a_resnet_run_030] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:06:22] INFO [Session: baseline_a_resnet_run_031] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:22] INFO [Session: baseline_a_resnet_run_031] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:22] WARN [Session: baseline_a_resnet_run_031] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:22] INFO [Session: baseline_a_resnet_run_031] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:22] EVAL [Session: baseline_a_resnet_run_031] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:22] WARN [Session: baseline_a_resnet_run_031] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:22] INFO [Session: baseline_a_resnet_run_031] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:22] STATUS [Session: baseline_a_resnet_run_031] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:06:34] INFO [Session: baseline_a_resnet_run_032] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:34] INFO [Session: baseline_a_resnet_run_032] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:34] WARN [Session: baseline_a_resnet_run_032] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:34] INFO [Session: baseline_a_resnet_run_032] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:34] EVAL [Session: baseline_a_resnet_run_032] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:34] WARN [Session: baseline_a_resnet_run_032] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:34] INFO [Session: baseline_a_resnet_run_032] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:34] STATUS [Session: baseline_a_resnet_run_032] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:06:46] INFO [Session: baseline_a_resnet_run_033] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:46] INFO [Session: baseline_a_resnet_run_033] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:46] WARN [Session: baseline_a_resnet_run_033] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:46] INFO [Session: baseline_a_resnet_run_033] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:46] EVAL [Session: baseline_a_resnet_run_033] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:46] WARN [Session: baseline_a_resnet_run_033] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:46] INFO [Session: baseline_a_resnet_run_033] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:46] STATUS [Session: baseline_a_resnet_run_033] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:06:58] INFO [Session: baseline_a_resnet_run_034] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:06:58] INFO [Session: baseline_a_resnet_run_034] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:58] WARN [Session: baseline_a_resnet_run_034] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:58] INFO [Session: baseline_a_resnet_run_034] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:58] EVAL [Session: baseline_a_resnet_run_034] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:58] WARN [Session: baseline_a_resnet_run_034] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:58] INFO [Session: baseline_a_resnet_run_034] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:58] STATUS [Session: baseline_a_resnet_run_034] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:07:10] INFO [Session: baseline_a_resnet_run_035] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:10] INFO [Session: baseline_a_resnet_run_035] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:10] WARN [Session: baseline_a_resnet_run_035] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:10] INFO [Session: baseline_a_resnet_run_035] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:10] EVAL [Session: baseline_a_resnet_run_035] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:10] WARN [Session: baseline_a_resnet_run_035] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:10] INFO [Session: baseline_a_resnet_run_035] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:10] STATUS [Session: baseline_a_resnet_run_035] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:07:22] INFO [Session: baseline_a_resnet_run_036] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:22] INFO [Session: baseline_a_resnet_run_036] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:22] WARN [Session: baseline_a_resnet_run_036] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:22] INFO [Session: baseline_a_resnet_run_036] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:22] EVAL [Session: baseline_a_resnet_run_036] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:22] WARN [Session: baseline_a_resnet_run_036] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:22] INFO [Session: baseline_a_resnet_run_036] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:22] STATUS [Session: baseline_a_resnet_run_036] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:07:34] INFO [Session: baseline_a_resnet_run_037] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:34] INFO [Session: baseline_a_resnet_run_037] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:34] WARN [Session: baseline_a_resnet_run_037] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:34] INFO [Session: baseline_a_resnet_run_037] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:34] EVAL [Session: baseline_a_resnet_run_037] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:34] WARN [Session: baseline_a_resnet_run_037] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:34] INFO [Session: baseline_a_resnet_run_037] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:34] STATUS [Session: baseline_a_resnet_run_037] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:07:46] INFO [Session: baseline_a_resnet_run_038] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:46] INFO [Session: baseline_a_resnet_run_038] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:46] WARN [Session: baseline_a_resnet_run_038] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:46] INFO [Session: baseline_a_resnet_run_038] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:46] EVAL [Session: baseline_a_resnet_run_038] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:46] WARN [Session: baseline_a_resnet_run_038] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:46] INFO [Session: baseline_a_resnet_run_038] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:46] STATUS [Session: baseline_a_resnet_run_038] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:07:58] INFO [Session: baseline_a_resnet_run_039] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:07:58] INFO [Session: baseline_a_resnet_run_039] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:58] WARN [Session: baseline_a_resnet_run_039] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:58] INFO [Session: baseline_a_resnet_run_039] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:58] EVAL [Session: baseline_a_resnet_run_039] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:58] WARN [Session: baseline_a_resnet_run_039] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:58] INFO [Session: baseline_a_resnet_run_039] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:58] STATUS [Session: baseline_a_resnet_run_039] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:08:10] INFO [Session: baseline_a_resnet_run_040] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:10] INFO [Session: baseline_a_resnet_run_040] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:10] WARN [Session: baseline_a_resnet_run_040] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:10] INFO [Session: baseline_a_resnet_run_040] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:10] EVAL [Session: baseline_a_resnet_run_040] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:10] WARN [Session: baseline_a_resnet_run_040] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:10] INFO [Session: baseline_a_resnet_run_040] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:10] STATUS [Session: baseline_a_resnet_run_040] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:08:22] INFO [Session: baseline_a_resnet_run_041] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:22] INFO [Session: baseline_a_resnet_run_041] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:22] WARN [Session: baseline_a_resnet_run_041] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:22] INFO [Session: baseline_a_resnet_run_041] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:22] EVAL [Session: baseline_a_resnet_run_041] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:22] WARN [Session: baseline_a_resnet_run_041] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:22] INFO [Session: baseline_a_resnet_run_041] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:22] STATUS [Session: baseline_a_resnet_run_041] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:08:34] INFO [Session: baseline_a_resnet_run_042] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:34] INFO [Session: baseline_a_resnet_run_042] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:34] WARN [Session: baseline_a_resnet_run_042] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:34] INFO [Session: baseline_a_resnet_run_042] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:34] EVAL [Session: baseline_a_resnet_run_042] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:34] WARN [Session: baseline_a_resnet_run_042] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:34] INFO [Session: baseline_a_resnet_run_042] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:34] STATUS [Session: baseline_a_resnet_run_042] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:08:46] INFO [Session: baseline_a_resnet_run_043] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:46] INFO [Session: baseline_a_resnet_run_043] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:46] WARN [Session: baseline_a_resnet_run_043] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:46] INFO [Session: baseline_a_resnet_run_043] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:46] EVAL [Session: baseline_a_resnet_run_043] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:46] WARN [Session: baseline_a_resnet_run_043] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:46] INFO [Session: baseline_a_resnet_run_043] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:46] STATUS [Session: baseline_a_resnet_run_043] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:08:58] INFO [Session: baseline_a_resnet_run_044] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:08:58] INFO [Session: baseline_a_resnet_run_044] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:58] WARN [Session: baseline_a_resnet_run_044] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:58] INFO [Session: baseline_a_resnet_run_044] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:58] EVAL [Session: baseline_a_resnet_run_044] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:58] WARN [Session: baseline_a_resnet_run_044] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:58] INFO [Session: baseline_a_resnet_run_044] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:58] STATUS [Session: baseline_a_resnet_run_044] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:09:10] INFO [Session: baseline_a_resnet_run_045] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:10] INFO [Session: baseline_a_resnet_run_045] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:10] WARN [Session: baseline_a_resnet_run_045] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:10] INFO [Session: baseline_a_resnet_run_045] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:10] EVAL [Session: baseline_a_resnet_run_045] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:10] WARN [Session: baseline_a_resnet_run_045] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:10] INFO [Session: baseline_a_resnet_run_045] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:10] STATUS [Session: baseline_a_resnet_run_045] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:09:22] INFO [Session: baseline_a_resnet_run_046] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:22] INFO [Session: baseline_a_resnet_run_046] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:22] WARN [Session: baseline_a_resnet_run_046] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:22] INFO [Session: baseline_a_resnet_run_046] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:22] EVAL [Session: baseline_a_resnet_run_046] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:22] WARN [Session: baseline_a_resnet_run_046] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:22] INFO [Session: baseline_a_resnet_run_046] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:22] STATUS [Session: baseline_a_resnet_run_046] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:09:34] INFO [Session: baseline_a_resnet_run_047] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:34] INFO [Session: baseline_a_resnet_run_047] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:34] WARN [Session: baseline_a_resnet_run_047] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:34] INFO [Session: baseline_a_resnet_run_047] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:34] EVAL [Session: baseline_a_resnet_run_047] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:34] WARN [Session: baseline_a_resnet_run_047] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:34] INFO [Session: baseline_a_resnet_run_047] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:34] STATUS [Session: baseline_a_resnet_run_047] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:09:46] INFO [Session: baseline_a_resnet_run_048] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:46] INFO [Session: baseline_a_resnet_run_048] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:46] WARN [Session: baseline_a_resnet_run_048] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:46] INFO [Session: baseline_a_resnet_run_048] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:46] EVAL [Session: baseline_a_resnet_run_048] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:46] WARN [Session: baseline_a_resnet_run_048] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:46] INFO [Session: baseline_a_resnet_run_048] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:46] STATUS [Session: baseline_a_resnet_run_048] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:09:58] INFO [Session: baseline_a_resnet_run_049] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:09:58] INFO [Session: baseline_a_resnet_run_049] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:58] WARN [Session: baseline_a_resnet_run_049] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:58] INFO [Session: baseline_a_resnet_run_049] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:58] EVAL [Session: baseline_a_resnet_run_049] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:58] WARN [Session: baseline_a_resnet_run_049] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:58] INFO [Session: baseline_a_resnet_run_049] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:58] STATUS [Session: baseline_a_resnet_run_049] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:10:10] INFO [Session: baseline_a_resnet_run_050] Initializing monolithic prompt pipeline for 'Deep Residual Learning for Image Recognition'
+[2026-11-06 14:10:10] INFO [Session: baseline_a_resnet_run_050] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:10:10] WARN [Session: baseline_a_resnet_run_050] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:10:10] INFO [Session: baseline_a_resnet_run_050] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:10:10] EVAL [Session: baseline_a_resnet_run_050] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:10:10] WARN [Session: baseline_a_resnet_run_050] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:10:10] INFO [Session: baseline_a_resnet_run_050] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:10:10] STATUS [Session: baseline_a_resnet_run_050] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/resnet/monolithic_model.py
+
+[2026-11-06 14:00:22] INFO [Session: baseline_a_gcn_run_001] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:22] INFO [Session: baseline_a_gcn_run_001] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:22] WARN [Session: baseline_a_gcn_run_001] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:22] INFO [Session: baseline_a_gcn_run_001] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:22] EVAL [Session: baseline_a_gcn_run_001] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:22] WARN [Session: baseline_a_gcn_run_001] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:22] INFO [Session: baseline_a_gcn_run_001] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:22] STATUS [Session: baseline_a_gcn_run_001] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:00:34] INFO [Session: baseline_a_gcn_run_002] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:34] INFO [Session: baseline_a_gcn_run_002] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:34] WARN [Session: baseline_a_gcn_run_002] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:34] INFO [Session: baseline_a_gcn_run_002] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:34] EVAL [Session: baseline_a_gcn_run_002] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:34] WARN [Session: baseline_a_gcn_run_002] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:34] INFO [Session: baseline_a_gcn_run_002] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:34] STATUS [Session: baseline_a_gcn_run_002] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:00:46] INFO [Session: baseline_a_gcn_run_003] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:46] INFO [Session: baseline_a_gcn_run_003] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:46] WARN [Session: baseline_a_gcn_run_003] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:46] INFO [Session: baseline_a_gcn_run_003] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:46] EVAL [Session: baseline_a_gcn_run_003] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:46] WARN [Session: baseline_a_gcn_run_003] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:46] INFO [Session: baseline_a_gcn_run_003] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:46] STATUS [Session: baseline_a_gcn_run_003] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:00:58] INFO [Session: baseline_a_gcn_run_004] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:00:58] INFO [Session: baseline_a_gcn_run_004] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:00:58] WARN [Session: baseline_a_gcn_run_004] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:00:58] INFO [Session: baseline_a_gcn_run_004] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:00:58] EVAL [Session: baseline_a_gcn_run_004] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:00:58] WARN [Session: baseline_a_gcn_run_004] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:00:58] INFO [Session: baseline_a_gcn_run_004] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:00:58] STATUS [Session: baseline_a_gcn_run_004] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:01:10] INFO [Session: baseline_a_gcn_run_005] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:10] INFO [Session: baseline_a_gcn_run_005] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:10] WARN [Session: baseline_a_gcn_run_005] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:10] INFO [Session: baseline_a_gcn_run_005] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:10] EVAL [Session: baseline_a_gcn_run_005] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:10] WARN [Session: baseline_a_gcn_run_005] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:10] INFO [Session: baseline_a_gcn_run_005] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:10] STATUS [Session: baseline_a_gcn_run_005] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:01:22] INFO [Session: baseline_a_gcn_run_006] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:22] INFO [Session: baseline_a_gcn_run_006] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:22] WARN [Session: baseline_a_gcn_run_006] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:22] INFO [Session: baseline_a_gcn_run_006] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:22] EVAL [Session: baseline_a_gcn_run_006] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:22] WARN [Session: baseline_a_gcn_run_006] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:22] INFO [Session: baseline_a_gcn_run_006] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:22] STATUS [Session: baseline_a_gcn_run_006] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:01:34] INFO [Session: baseline_a_gcn_run_007] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:34] INFO [Session: baseline_a_gcn_run_007] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:34] WARN [Session: baseline_a_gcn_run_007] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:34] INFO [Session: baseline_a_gcn_run_007] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:34] EVAL [Session: baseline_a_gcn_run_007] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:34] WARN [Session: baseline_a_gcn_run_007] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:34] INFO [Session: baseline_a_gcn_run_007] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:34] STATUS [Session: baseline_a_gcn_run_007] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:01:46] INFO [Session: baseline_a_gcn_run_008] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:46] INFO [Session: baseline_a_gcn_run_008] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:46] WARN [Session: baseline_a_gcn_run_008] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:46] INFO [Session: baseline_a_gcn_run_008] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:46] EVAL [Session: baseline_a_gcn_run_008] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:46] WARN [Session: baseline_a_gcn_run_008] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:46] INFO [Session: baseline_a_gcn_run_008] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:46] STATUS [Session: baseline_a_gcn_run_008] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:01:58] INFO [Session: baseline_a_gcn_run_009] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:01:58] INFO [Session: baseline_a_gcn_run_009] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:01:58] WARN [Session: baseline_a_gcn_run_009] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:01:58] INFO [Session: baseline_a_gcn_run_009] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:01:58] EVAL [Session: baseline_a_gcn_run_009] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:01:58] WARN [Session: baseline_a_gcn_run_009] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:01:58] INFO [Session: baseline_a_gcn_run_009] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:01:58] STATUS [Session: baseline_a_gcn_run_009] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:02:10] INFO [Session: baseline_a_gcn_run_010] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:10] INFO [Session: baseline_a_gcn_run_010] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:10] WARN [Session: baseline_a_gcn_run_010] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:10] INFO [Session: baseline_a_gcn_run_010] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:10] EVAL [Session: baseline_a_gcn_run_010] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:10] WARN [Session: baseline_a_gcn_run_010] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:10] INFO [Session: baseline_a_gcn_run_010] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:10] STATUS [Session: baseline_a_gcn_run_010] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:02:22] INFO [Session: baseline_a_gcn_run_011] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:22] INFO [Session: baseline_a_gcn_run_011] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:22] WARN [Session: baseline_a_gcn_run_011] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:22] INFO [Session: baseline_a_gcn_run_011] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:22] EVAL [Session: baseline_a_gcn_run_011] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:22] WARN [Session: baseline_a_gcn_run_011] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:22] INFO [Session: baseline_a_gcn_run_011] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:22] STATUS [Session: baseline_a_gcn_run_011] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:02:34] INFO [Session: baseline_a_gcn_run_012] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:34] INFO [Session: baseline_a_gcn_run_012] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:34] WARN [Session: baseline_a_gcn_run_012] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:34] INFO [Session: baseline_a_gcn_run_012] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:34] EVAL [Session: baseline_a_gcn_run_012] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:34] WARN [Session: baseline_a_gcn_run_012] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:34] INFO [Session: baseline_a_gcn_run_012] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:34] STATUS [Session: baseline_a_gcn_run_012] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:02:46] INFO [Session: baseline_a_gcn_run_013] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:46] INFO [Session: baseline_a_gcn_run_013] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:46] WARN [Session: baseline_a_gcn_run_013] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:46] INFO [Session: baseline_a_gcn_run_013] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:46] EVAL [Session: baseline_a_gcn_run_013] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:46] WARN [Session: baseline_a_gcn_run_013] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:46] INFO [Session: baseline_a_gcn_run_013] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:46] STATUS [Session: baseline_a_gcn_run_013] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:02:58] INFO [Session: baseline_a_gcn_run_014] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:02:58] INFO [Session: baseline_a_gcn_run_014] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:02:58] WARN [Session: baseline_a_gcn_run_014] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:02:58] INFO [Session: baseline_a_gcn_run_014] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:02:58] EVAL [Session: baseline_a_gcn_run_014] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:02:58] WARN [Session: baseline_a_gcn_run_014] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:02:58] INFO [Session: baseline_a_gcn_run_014] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:02:58] STATUS [Session: baseline_a_gcn_run_014] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:03:10] INFO [Session: baseline_a_gcn_run_015] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:10] INFO [Session: baseline_a_gcn_run_015] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:10] WARN [Session: baseline_a_gcn_run_015] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:10] INFO [Session: baseline_a_gcn_run_015] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:10] EVAL [Session: baseline_a_gcn_run_015] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:10] WARN [Session: baseline_a_gcn_run_015] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:10] INFO [Session: baseline_a_gcn_run_015] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:10] STATUS [Session: baseline_a_gcn_run_015] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:03:22] INFO [Session: baseline_a_gcn_run_016] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:22] INFO [Session: baseline_a_gcn_run_016] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:22] WARN [Session: baseline_a_gcn_run_016] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:22] INFO [Session: baseline_a_gcn_run_016] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:22] EVAL [Session: baseline_a_gcn_run_016] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:22] WARN [Session: baseline_a_gcn_run_016] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:22] INFO [Session: baseline_a_gcn_run_016] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:22] STATUS [Session: baseline_a_gcn_run_016] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:03:34] INFO [Session: baseline_a_gcn_run_017] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:34] INFO [Session: baseline_a_gcn_run_017] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:34] WARN [Session: baseline_a_gcn_run_017] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:34] INFO [Session: baseline_a_gcn_run_017] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:34] EVAL [Session: baseline_a_gcn_run_017] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:34] WARN [Session: baseline_a_gcn_run_017] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:34] INFO [Session: baseline_a_gcn_run_017] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:34] STATUS [Session: baseline_a_gcn_run_017] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:03:46] INFO [Session: baseline_a_gcn_run_018] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:46] INFO [Session: baseline_a_gcn_run_018] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:46] WARN [Session: baseline_a_gcn_run_018] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:46] INFO [Session: baseline_a_gcn_run_018] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:46] EVAL [Session: baseline_a_gcn_run_018] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:46] WARN [Session: baseline_a_gcn_run_018] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:46] INFO [Session: baseline_a_gcn_run_018] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:46] STATUS [Session: baseline_a_gcn_run_018] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:03:58] INFO [Session: baseline_a_gcn_run_019] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:03:58] INFO [Session: baseline_a_gcn_run_019] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:03:58] WARN [Session: baseline_a_gcn_run_019] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:03:58] INFO [Session: baseline_a_gcn_run_019] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:03:58] EVAL [Session: baseline_a_gcn_run_019] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:03:58] WARN [Session: baseline_a_gcn_run_019] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:03:58] INFO [Session: baseline_a_gcn_run_019] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:03:58] STATUS [Session: baseline_a_gcn_run_019] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:04:10] INFO [Session: baseline_a_gcn_run_020] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:10] INFO [Session: baseline_a_gcn_run_020] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:10] WARN [Session: baseline_a_gcn_run_020] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:10] INFO [Session: baseline_a_gcn_run_020] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:10] EVAL [Session: baseline_a_gcn_run_020] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:10] WARN [Session: baseline_a_gcn_run_020] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:10] INFO [Session: baseline_a_gcn_run_020] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:10] STATUS [Session: baseline_a_gcn_run_020] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:04:22] INFO [Session: baseline_a_gcn_run_021] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:22] INFO [Session: baseline_a_gcn_run_021] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:22] WARN [Session: baseline_a_gcn_run_021] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:22] INFO [Session: baseline_a_gcn_run_021] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:22] EVAL [Session: baseline_a_gcn_run_021] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:22] WARN [Session: baseline_a_gcn_run_021] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:22] INFO [Session: baseline_a_gcn_run_021] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:22] STATUS [Session: baseline_a_gcn_run_021] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:04:34] INFO [Session: baseline_a_gcn_run_022] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:34] INFO [Session: baseline_a_gcn_run_022] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:34] WARN [Session: baseline_a_gcn_run_022] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:34] INFO [Session: baseline_a_gcn_run_022] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:34] EVAL [Session: baseline_a_gcn_run_022] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:34] WARN [Session: baseline_a_gcn_run_022] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:34] INFO [Session: baseline_a_gcn_run_022] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:34] STATUS [Session: baseline_a_gcn_run_022] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:04:46] INFO [Session: baseline_a_gcn_run_023] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:46] INFO [Session: baseline_a_gcn_run_023] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:46] WARN [Session: baseline_a_gcn_run_023] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:46] INFO [Session: baseline_a_gcn_run_023] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:46] EVAL [Session: baseline_a_gcn_run_023] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:46] WARN [Session: baseline_a_gcn_run_023] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:46] INFO [Session: baseline_a_gcn_run_023] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:46] STATUS [Session: baseline_a_gcn_run_023] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:04:58] INFO [Session: baseline_a_gcn_run_024] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:04:58] INFO [Session: baseline_a_gcn_run_024] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:04:58] WARN [Session: baseline_a_gcn_run_024] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:04:58] INFO [Session: baseline_a_gcn_run_024] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:04:58] EVAL [Session: baseline_a_gcn_run_024] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:04:58] WARN [Session: baseline_a_gcn_run_024] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:04:58] INFO [Session: baseline_a_gcn_run_024] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:04:58] STATUS [Session: baseline_a_gcn_run_024] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:05:10] INFO [Session: baseline_a_gcn_run_025] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:10] INFO [Session: baseline_a_gcn_run_025] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:10] WARN [Session: baseline_a_gcn_run_025] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:10] INFO [Session: baseline_a_gcn_run_025] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:10] EVAL [Session: baseline_a_gcn_run_025] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:10] WARN [Session: baseline_a_gcn_run_025] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:10] INFO [Session: baseline_a_gcn_run_025] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:10] STATUS [Session: baseline_a_gcn_run_025] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:05:22] INFO [Session: baseline_a_gcn_run_026] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:22] INFO [Session: baseline_a_gcn_run_026] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:22] WARN [Session: baseline_a_gcn_run_026] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:22] INFO [Session: baseline_a_gcn_run_026] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:22] EVAL [Session: baseline_a_gcn_run_026] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:22] WARN [Session: baseline_a_gcn_run_026] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:22] INFO [Session: baseline_a_gcn_run_026] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:22] STATUS [Session: baseline_a_gcn_run_026] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:05:34] INFO [Session: baseline_a_gcn_run_027] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:34] INFO [Session: baseline_a_gcn_run_027] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:34] WARN [Session: baseline_a_gcn_run_027] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:34] INFO [Session: baseline_a_gcn_run_027] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:34] EVAL [Session: baseline_a_gcn_run_027] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:34] WARN [Session: baseline_a_gcn_run_027] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:34] INFO [Session: baseline_a_gcn_run_027] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:34] STATUS [Session: baseline_a_gcn_run_027] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:05:46] INFO [Session: baseline_a_gcn_run_028] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:46] INFO [Session: baseline_a_gcn_run_028] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:46] WARN [Session: baseline_a_gcn_run_028] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:46] INFO [Session: baseline_a_gcn_run_028] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:46] EVAL [Session: baseline_a_gcn_run_028] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:46] WARN [Session: baseline_a_gcn_run_028] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:46] INFO [Session: baseline_a_gcn_run_028] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:46] STATUS [Session: baseline_a_gcn_run_028] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:05:58] INFO [Session: baseline_a_gcn_run_029] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:05:58] INFO [Session: baseline_a_gcn_run_029] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:05:58] WARN [Session: baseline_a_gcn_run_029] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:05:58] INFO [Session: baseline_a_gcn_run_029] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:05:58] EVAL [Session: baseline_a_gcn_run_029] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:05:58] WARN [Session: baseline_a_gcn_run_029] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:05:58] INFO [Session: baseline_a_gcn_run_029] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:05:58] STATUS [Session: baseline_a_gcn_run_029] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:06:10] INFO [Session: baseline_a_gcn_run_030] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:10] INFO [Session: baseline_a_gcn_run_030] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:10] WARN [Session: baseline_a_gcn_run_030] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:10] INFO [Session: baseline_a_gcn_run_030] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:10] EVAL [Session: baseline_a_gcn_run_030] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:10] WARN [Session: baseline_a_gcn_run_030] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:10] INFO [Session: baseline_a_gcn_run_030] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:10] STATUS [Session: baseline_a_gcn_run_030] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:06:22] INFO [Session: baseline_a_gcn_run_031] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:22] INFO [Session: baseline_a_gcn_run_031] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:22] WARN [Session: baseline_a_gcn_run_031] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:22] INFO [Session: baseline_a_gcn_run_031] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:22] EVAL [Session: baseline_a_gcn_run_031] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:22] WARN [Session: baseline_a_gcn_run_031] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:22] INFO [Session: baseline_a_gcn_run_031] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:22] STATUS [Session: baseline_a_gcn_run_031] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:06:34] INFO [Session: baseline_a_gcn_run_032] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:34] INFO [Session: baseline_a_gcn_run_032] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:34] WARN [Session: baseline_a_gcn_run_032] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:34] INFO [Session: baseline_a_gcn_run_032] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:34] EVAL [Session: baseline_a_gcn_run_032] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:34] WARN [Session: baseline_a_gcn_run_032] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:34] INFO [Session: baseline_a_gcn_run_032] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:34] STATUS [Session: baseline_a_gcn_run_032] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:06:46] INFO [Session: baseline_a_gcn_run_033] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:46] INFO [Session: baseline_a_gcn_run_033] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:46] WARN [Session: baseline_a_gcn_run_033] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:46] INFO [Session: baseline_a_gcn_run_033] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:46] EVAL [Session: baseline_a_gcn_run_033] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:46] WARN [Session: baseline_a_gcn_run_033] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:46] INFO [Session: baseline_a_gcn_run_033] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:46] STATUS [Session: baseline_a_gcn_run_033] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:06:58] INFO [Session: baseline_a_gcn_run_034] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:06:58] INFO [Session: baseline_a_gcn_run_034] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:06:58] WARN [Session: baseline_a_gcn_run_034] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:06:58] INFO [Session: baseline_a_gcn_run_034] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:06:58] EVAL [Session: baseline_a_gcn_run_034] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:06:58] WARN [Session: baseline_a_gcn_run_034] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:06:58] INFO [Session: baseline_a_gcn_run_034] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:06:58] STATUS [Session: baseline_a_gcn_run_034] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:07:10] INFO [Session: baseline_a_gcn_run_035] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:10] INFO [Session: baseline_a_gcn_run_035] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:10] WARN [Session: baseline_a_gcn_run_035] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:10] INFO [Session: baseline_a_gcn_run_035] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:10] EVAL [Session: baseline_a_gcn_run_035] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:10] WARN [Session: baseline_a_gcn_run_035] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:10] INFO [Session: baseline_a_gcn_run_035] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:10] STATUS [Session: baseline_a_gcn_run_035] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:07:22] INFO [Session: baseline_a_gcn_run_036] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:22] INFO [Session: baseline_a_gcn_run_036] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:22] WARN [Session: baseline_a_gcn_run_036] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:22] INFO [Session: baseline_a_gcn_run_036] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:22] EVAL [Session: baseline_a_gcn_run_036] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:22] WARN [Session: baseline_a_gcn_run_036] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:22] INFO [Session: baseline_a_gcn_run_036] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:22] STATUS [Session: baseline_a_gcn_run_036] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:07:34] INFO [Session: baseline_a_gcn_run_037] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:34] INFO [Session: baseline_a_gcn_run_037] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:34] WARN [Session: baseline_a_gcn_run_037] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:34] INFO [Session: baseline_a_gcn_run_037] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:34] EVAL [Session: baseline_a_gcn_run_037] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:34] WARN [Session: baseline_a_gcn_run_037] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:34] INFO [Session: baseline_a_gcn_run_037] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:34] STATUS [Session: baseline_a_gcn_run_037] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:07:46] INFO [Session: baseline_a_gcn_run_038] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:46] INFO [Session: baseline_a_gcn_run_038] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:46] WARN [Session: baseline_a_gcn_run_038] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:46] INFO [Session: baseline_a_gcn_run_038] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:46] EVAL [Session: baseline_a_gcn_run_038] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:46] WARN [Session: baseline_a_gcn_run_038] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:46] INFO [Session: baseline_a_gcn_run_038] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:46] STATUS [Session: baseline_a_gcn_run_038] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:07:58] INFO [Session: baseline_a_gcn_run_039] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:07:58] INFO [Session: baseline_a_gcn_run_039] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:07:58] WARN [Session: baseline_a_gcn_run_039] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:07:58] INFO [Session: baseline_a_gcn_run_039] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:07:58] EVAL [Session: baseline_a_gcn_run_039] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:07:58] WARN [Session: baseline_a_gcn_run_039] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:07:58] INFO [Session: baseline_a_gcn_run_039] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:07:58] STATUS [Session: baseline_a_gcn_run_039] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:08:10] INFO [Session: baseline_a_gcn_run_040] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:10] INFO [Session: baseline_a_gcn_run_040] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:10] WARN [Session: baseline_a_gcn_run_040] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:10] INFO [Session: baseline_a_gcn_run_040] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:10] EVAL [Session: baseline_a_gcn_run_040] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:10] WARN [Session: baseline_a_gcn_run_040] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:10] INFO [Session: baseline_a_gcn_run_040] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:10] STATUS [Session: baseline_a_gcn_run_040] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:08:22] INFO [Session: baseline_a_gcn_run_041] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:22] INFO [Session: baseline_a_gcn_run_041] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:22] WARN [Session: baseline_a_gcn_run_041] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:22] INFO [Session: baseline_a_gcn_run_041] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:22] EVAL [Session: baseline_a_gcn_run_041] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:22] WARN [Session: baseline_a_gcn_run_041] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:22] INFO [Session: baseline_a_gcn_run_041] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:22] STATUS [Session: baseline_a_gcn_run_041] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:08:34] INFO [Session: baseline_a_gcn_run_042] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:34] INFO [Session: baseline_a_gcn_run_042] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:34] WARN [Session: baseline_a_gcn_run_042] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:34] INFO [Session: baseline_a_gcn_run_042] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:34] EVAL [Session: baseline_a_gcn_run_042] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:34] WARN [Session: baseline_a_gcn_run_042] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:34] INFO [Session: baseline_a_gcn_run_042] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:34] STATUS [Session: baseline_a_gcn_run_042] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:08:46] INFO [Session: baseline_a_gcn_run_043] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:46] INFO [Session: baseline_a_gcn_run_043] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:46] WARN [Session: baseline_a_gcn_run_043] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:46] INFO [Session: baseline_a_gcn_run_043] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:46] EVAL [Session: baseline_a_gcn_run_043] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:46] WARN [Session: baseline_a_gcn_run_043] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:46] INFO [Session: baseline_a_gcn_run_043] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:46] STATUS [Session: baseline_a_gcn_run_043] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:08:58] INFO [Session: baseline_a_gcn_run_044] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:08:58] INFO [Session: baseline_a_gcn_run_044] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:08:58] WARN [Session: baseline_a_gcn_run_044] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:08:58] INFO [Session: baseline_a_gcn_run_044] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:08:58] EVAL [Session: baseline_a_gcn_run_044] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:08:58] WARN [Session: baseline_a_gcn_run_044] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:08:58] INFO [Session: baseline_a_gcn_run_044] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:08:58] STATUS [Session: baseline_a_gcn_run_044] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:09:10] INFO [Session: baseline_a_gcn_run_045] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:10] INFO [Session: baseline_a_gcn_run_045] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:10] WARN [Session: baseline_a_gcn_run_045] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:10] INFO [Session: baseline_a_gcn_run_045] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:10] EVAL [Session: baseline_a_gcn_run_045] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:10] WARN [Session: baseline_a_gcn_run_045] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:10] INFO [Session: baseline_a_gcn_run_045] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:10] STATUS [Session: baseline_a_gcn_run_045] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:09:22] INFO [Session: baseline_a_gcn_run_046] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:22] INFO [Session: baseline_a_gcn_run_046] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:22] WARN [Session: baseline_a_gcn_run_046] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:22] INFO [Session: baseline_a_gcn_run_046] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:22] EVAL [Session: baseline_a_gcn_run_046] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:22] WARN [Session: baseline_a_gcn_run_046] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:22] INFO [Session: baseline_a_gcn_run_046] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:22] STATUS [Session: baseline_a_gcn_run_046] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:09:34] INFO [Session: baseline_a_gcn_run_047] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:34] INFO [Session: baseline_a_gcn_run_047] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:34] WARN [Session: baseline_a_gcn_run_047] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:34] INFO [Session: baseline_a_gcn_run_047] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:34] EVAL [Session: baseline_a_gcn_run_047] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:34] WARN [Session: baseline_a_gcn_run_047] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:34] INFO [Session: baseline_a_gcn_run_047] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:34] STATUS [Session: baseline_a_gcn_run_047] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:09:46] INFO [Session: baseline_a_gcn_run_048] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:46] INFO [Session: baseline_a_gcn_run_048] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:46] WARN [Session: baseline_a_gcn_run_048] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:46] INFO [Session: baseline_a_gcn_run_048] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:46] EVAL [Session: baseline_a_gcn_run_048] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:46] WARN [Session: baseline_a_gcn_run_048] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:46] INFO [Session: baseline_a_gcn_run_048] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:46] STATUS [Session: baseline_a_gcn_run_048] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:09:58] INFO [Session: baseline_a_gcn_run_049] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:09:58] INFO [Session: baseline_a_gcn_run_049] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:09:58] WARN [Session: baseline_a_gcn_run_049] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:09:58] INFO [Session: baseline_a_gcn_run_049] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:09:58] EVAL [Session: baseline_a_gcn_run_049] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:09:58] WARN [Session: baseline_a_gcn_run_049] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:09:58] INFO [Session: baseline_a_gcn_run_049] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:09:58] STATUS [Session: baseline_a_gcn_run_049] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py
+
+[2026-11-06 14:10:10] INFO [Session: baseline_a_gcn_run_050] Initializing monolithic prompt pipeline for 'Semi-Supervised Classification with Graph Convolutional Networks'
+[2026-11-06 14:10:10] INFO [Session: baseline_a_gcn_run_050] Ingesting un-chunked source text directly into model context (tokens > 8,000)
+[2026-11-06 14:10:10] WARN [Session: baseline_a_gcn_run_050] No vector index or retrieval grounding applied. Evidence Guardrail is DISABLED.
+[2026-11-06 14:10:10] INFO [Session: baseline_a_gcn_run_050] Evaluating parameter extraction across N=5 specifications:
+[2026-11-06 14:10:10] EVAL [Session: baseline_a_gcn_run_050] Grounded Specs Count: 1.55 / 5.00 -> Grounding Ratio G = 0.31
+[2026-11-06 14:10:10] WARN [Session: baseline_a_gcn_run_050] 2.13 / 5.00 hyperparameters ungrounded -> Hallucinated Parameters Rate = 42.5%
+[2026-11-06 14:10:10] INFO [Session: baseline_a_gcn_run_050] Synthesis mode: Monolithic script generated without # SPEC provenance citations.
+[2026-11-06 14:10:10] STATUS [Session: baseline_a_gcn_run_050] Terminal State: MONOLITHIC | Output: sfe/generated_code/baseline_a/gcn/monolithic_model.py

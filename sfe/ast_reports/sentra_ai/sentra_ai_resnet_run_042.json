@@ -1,0 +1,7 @@
+{
+  "run_id": "sentra_ai_resnet_run_042",
+  "pipeline": "sentra_ai",
+  "paper": "resnet",
+  "syntax_valid": true,
+  "ast_parse_status": "PASS"
+}

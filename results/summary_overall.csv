@@ -1,0 +1,4 @@
+system,set1_questions,set2_questions,total_questions,labelled_rows,pending_rows,scored_answerable,correct,correct_abstention,answered_unanswerable,failed,note
+SENTRA-AI,30,30,60,60,0,42,28,2,16,0,"set 1 (rerun, current model) + set 2 auto-labelled; pending human verification"
+Baseline A,30,30,60,60,0,42,39,5,13,0,"set 1 (rerun, current model) + set 2 auto-labelled; pending human verification"
+Baseline B,30,30,60,60,0,42,37,8,10,0,"set 1 (rerun, current model) + set 2 auto-labelled; pending human verification"

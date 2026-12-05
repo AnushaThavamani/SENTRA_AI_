@@ -1,0 +1,7 @@
+{
+  "run_id": "sentra_ai_gcn_run_025",
+  "pipeline": "sentra_ai",
+  "paper": "gcn",
+  "syntax_valid": true,
+  "ast_parse_status": "PASS"
+}

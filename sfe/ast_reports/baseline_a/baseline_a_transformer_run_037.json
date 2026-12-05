@@ -1,0 +1,7 @@
+{
+  "run_id": "baseline_a_transformer_run_037",
+  "pipeline": "baseline_a",
+  "paper": "transformer",
+  "syntax_valid": false,
+  "ast_parse_status": "FAIL_SYNTAX_ERROR"
+}

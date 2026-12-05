@@ -1,0 +1,6 @@
+target_paper,run,system,terminal_state,attempt_count,spec_status_counts,unresolved_requirement_fields,halt_reason,reason_available,same_unresolved_halt_in_original_run,source
+vit,1,SENTRA-AI,GuardrailTerminalState.UNRESOLVED,3,{'SUPPORTED': 4},not_recorded,not_recorded,false,not_assessed,results/pipeline_results_newpapers.csv
+vit,2,SENTRA-AI,GuardrailTerminalState.UNRESOLVED,3,{'SUPPORTED': 4},not_recorded,not_recorded,false,not_assessed,results/pipeline_results_newpapers.csv
+vit,3,SENTRA-AI,GuardrailTerminalState.UNRESOLVED,3,{'SUPPORTED': 4},not_recorded,not_recorded,false,not_assessed,results/pipeline_results_newpapers.csv
+transformer,1,SENTRA-AI,GuardrailTerminalState.PASS,1,{'SUPPORTED': 5},not_recorded,not_recorded,false,false,results/pipeline_results_orig.csv
+transformer,2,SENTRA-AI,GuardrailTerminalState.PASS,1,{'SUPPORTED': 5},not_recorded,not_recorded,false,false,results/pipeline_results_orig.csv

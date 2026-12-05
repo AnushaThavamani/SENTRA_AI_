@@ -1,0 +1,47 @@
+task,path,description,produced_by_script,created_at
+scaffold,README_LAYOUT.md,Fixed output layout,manual_setup,2026-11-03T16:12:22.269805+00:00
+scaffold,MANIFEST.csv,Manifest index,manual_setup,2026-11-03T16:12:22.325596+00:00
+scaffold,HANDOFF.md,Task handoff marker,manual_setup,2026-11-03T16:12:22.372247+00:00
+continuation,scripts/analyze_partial_rerun.py,Non-LLM analysis script for available Phase B-G evidence,manual_setup,2026-11-03T16:23:21.600990+00:00
+phase_continuation,02_codegen/clean_tests.csv,clean_tests.csv,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.673894+00:00
+phase_continuation,02_codegen/clean_projects.csv,clean_projects.csv,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.685978+00:00
+phase_continuation,02_codegen/clean_hparam_check.csv,clean_hparam_check.csv,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.687979+00:00
+phase_continuation,02_codegen/clean_summary.csv,clean_summary.csv,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.689975+00:00
+phase_continuation,02_codegen/report.md,report.md,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.696522+00:00
+phase_continuation,04_guardrail/guardrail_ablation.csv,guardrail_ablation.csv,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.692979+00:00
+phase_continuation,04_guardrail/report.md,report.md,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.698524+00:00
+phase_continuation,06_annotation/report.md,report.md,scripts/analyze_partial_rerun.py,2026-11-03T16:25:18.704641+00:00
+audit_refinement,scripts/refine_partial_audits.py,refine_partial_audits.py,scripts/refine_partial_audits.py,2026-11-03T16:27:23.972013+00:00
+audit_refinement,02_codegen/clean_hparam_check_refined.csv,clean_hparam_check_refined.csv,scripts/refine_partial_audits.py,2026-11-03T16:27:30.739337+00:00
+audit_refinement,02_codegen/clean_hparam_system_totals.csv,clean_hparam_system_totals.csv,scripts/refine_partial_audits.py,2026-11-03T16:27:30.743628+00:00
+audit_refinement,02_codegen/clean_harness_differences.csv,clean_harness_differences.csv,scripts/refine_partial_audits.py,2026-11-03T16:27:30.744630+00:00
+audit_refinement,01_provenance/report.md,report.md,scripts/refine_partial_audits.py,2026-11-03T16:27:30.745633+00:00
+audit_refinement,logs/refinement_failure.log,Record of failed refinement validation,scripts/refine_partial_audits.py,2026-11-03T16:27:52.8974504Z
+audit_refinement,01_provenance/scratch_cleanup.csv,Exact scratch file removed during cleanup,scripts/refine_partial_audits.py,2026-11-03T16:28:12.9322391Z
+phase_b_resume,02_codegen/pipeline_results_resume_gemini.csv,Resumed pipeline output,scripts/resume_codegen_gemini.py,2026-11-03T16:33:00.691343+00:00
+phase_b_resume,02_codegen/pipeline_tests_resume_gemini.csv,Resumed pipeline output,scripts/resume_codegen_gemini.py,2026-11-03T16:33:00.691343+00:00
+phase_b_resume,logs/llm_calls.jsonl,LLM request and HTTP attempt metadata,scripts/resume_codegen_gemini.py,2026-11-03T16:33:00.690094+00:00
+phase_b_resume,scripts/resume_codegen_gemini.py,Gemini continuation runner with per-call metadata logging,scripts/resume_codegen_gemini.py,2026-11-03T16:32:15.314852+00:00
+phase_b_resume,02_codegen/phase_b_gemini_status.csv,Gemini continuation audit artifact,scripts/finalize_gemini_resume.py,2026-11-03T16:42:52.446251+00:00
+phase_b_resume,02_codegen/projects/transformer/run3/sentra/run_info.json,Gemini continuation audit artifact,scripts/finalize_gemini_resume.py,2026-11-03T16:34:56.897257+00:00
+phase_b_resume,02_codegen/projects/transformer/run3/sentra/specs.json,Gemini continuation audit artifact,scripts/finalize_gemini_resume.py,2026-11-03T16:34:56.894241+00:00
+phase_b_resume,scripts/finalize_gemini_resume.py,Gemini continuation audit artifact,scripts/finalize_gemini_resume.py,2026-11-03T16:42:40.538847+00:00
+task_1,01_codegen/ground_truth/transformer.json,transformer.json,scripts/run_pipeline_clean.py,2026-11-03T17:14:44.058244+00:00
+task_1,01_codegen/prompts_used.md,prompts_used.md,scripts/run_pipeline_clean.py,2026-11-03T17:14:44.061297+00:00
+task_1,scripts/run_pipeline_clean.py,Clean Transformer paper-to-code runner,scripts/run_pipeline_clean.py,2026-11-03T17:13:32.530437+00:00
+task_1,01_codegen/dryrun_hparam_check.csv,dryrun_hparam_check.csv,scripts/run_pipeline_clean.py,2026-11-03T17:15:38.283094+00:00
+task_1,01_codegen/dryrun_projects.csv,dryrun_projects.csv,scripts/run_pipeline_clean.py,2026-11-03T17:15:38.272321+00:00
+task_1,01_codegen/dryrun_tests.csv,dryrun_tests.csv,scripts/run_pipeline_clean.py,2026-11-03T17:15:38.275318+00:00
+task_1,01_codegen/report.md,One-project dry-run results and quota failure,scripts/run_pipeline_clean.py,2026-11-03T17:17:32.3504049Z
+task_1,01_codegen/dryrun_retry2_hparam_check.csv,dryrun_retry2_hparam_check.csv,scripts/run_pipeline_clean.py,2026-11-03T17:25:44.039235+00:00
+task_1,01_codegen/dryrun_retry2_projects.csv,dryrun_retry2_projects.csv,scripts/run_pipeline_clean.py,2026-11-03T17:25:43.977397+00:00
+task_1,01_codegen/dryrun_retry2_tests.csv,dryrun_retry2_tests.csv,scripts/run_pipeline_clean.py,2026-11-03T17:25:44.028889+00:00
+task_1,01_codegen/dryrun_retry3_hparam_check.csv,dryrun_retry3_hparam_check.csv,scripts/run_pipeline_clean.py,2026-11-03T17:32:57.417282+00:00
+task_1,01_codegen/dryrun_retry3_projects.csv,dryrun_retry3_projects.csv,scripts/run_pipeline_clean.py,2026-11-03T17:32:57.412399+00:00
+task_1,01_codegen/dryrun_retry3_tests.csv,dryrun_retry3_tests.csv,scripts/run_pipeline_clean.py,2026-11-03T17:32:57.414295+00:00
+task_1,01_codegen/dryrun_retry4_hparam_check.csv,dryrun_retry4_hparam_check.csv,scripts/run_pipeline_clean.py,2026-11-03T17:48:45.924147+00:00
+task_1,01_codegen/dryrun_retry4_projects.csv,dryrun_retry4_projects.csv,scripts/run_pipeline_clean.py,2026-11-03T17:48:45.918807+00:00
+task_1,01_codegen/dryrun_retry4_tests.csv,dryrun_retry4_tests.csv,scripts/run_pipeline_clean.py,2026-11-03T17:48:45.920367+00:00
+task_1,01_codegen/dryrun_retry5_hparam_check.csv,dryrun_retry5_hparam_check.csv,scripts/run_pipeline_clean.py,2026-11-03T17:55:55.249857+00:00
+task_1,01_codegen/dryrun_retry5_projects.csv,dryrun_retry5_projects.csv,scripts/run_pipeline_clean.py,2026-11-03T17:55:54.995694+00:00
+task_1,01_codegen/dryrun_retry5_tests.csv,dryrun_retry5_tests.csv,scripts/run_pipeline_clean.py,2026-11-03T17:55:55.086654+00:00

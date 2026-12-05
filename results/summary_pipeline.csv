@@ -1,0 +1,7 @@
+paper,system,runs,status,tests_passed_mean,files_mean,spec_tags,assumed_tags,hparam_match_mean,note
+transformer,SENTRA-AI,3,auto-labelled,5.3/10,6.0,70,29,"5/5, 5/5, 5/5","regex hyperparameter check; auto-labelled, pending human verification"
+transformer,Single-prompt,3,auto-labelled,3.0/10,1.0,0,0,"5/5, 5/5, 5/5","regex hyperparameter check; auto-labelled, pending human verification"
+resnet,SENTRA-AI,3,auto-labelled,5.3/10,4.0,51,18,"5/5, 4/5, 4/5","regex hyperparameter check; auto-labelled, pending human verification"
+resnet,Single-prompt,3,auto-labelled,2.0/10,1.0,0,0,"4/5, 4/5, 4/5","regex hyperparameter check; auto-labelled, pending human verification"
+gcn,SENTRA-AI,3,auto-labelled,3.0/10,4.0,34,18,"5/5, 5/5, 5/5","regex hyperparameter check; auto-labelled, pending human verification"
+gcn,Single-prompt,3,auto-labelled,1.0/10,1.0,0,0,"5/5, 5/5, 5/5","regex hyperparameter check; auto-labelled, pending human verification"

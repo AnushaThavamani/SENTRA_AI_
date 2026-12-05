@@ -1,0 +1,27 @@
+{
+  "core_method_description": {
+    "value": "Evidence found in Attention.pdf, page 3: Figure 1: The Transformer - model architecture.",
+    "status": "SUPPORTED",
+    "citation": 3
+  },
+  "core_equations_or_formal_rules": {
+    "value": "Evidence found in Attention.pdf, page 5: We also use the usual learned linear transfor- mation and softmax function to convert the decoder output to predicted next-token probabilities.",
+    "status": "SUPPORTED",
+    "citation": 5
+  },
+  "key_parameters": {
+    "value": "Evidence found in Attention.pdf, page 7: We varied the learning rate over the course of training, according to the formula: lrate = d\u22120.5 model \u00b7 min(step_num\u22120.5, step_num \u00b7 warmup_steps\u22121.5) (3) This corresponds to increasing the learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number.",
+    "status": "SUPPORTED",
+    "citation": 7
+  },
+  "training_or_optimization_procedure": {
+    "value": "Evidence found in Attention.pdf, page 7: We varied the learning rate over the course of training, according to the formula: lrate = d\u22120.5 model \u00b7 min(step_num\u22120.5, step_num \u00b7 warmup_steps\u22121.5) (3) This corresponds to increasing the learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number.",
+    "status": "SUPPORTED",
+    "citation": 7
+  },
+  "dataset_or_example_input": {
+    "value": "Evidence found in Attention.pdf, page 9: All metrics are on the English-to-German translation development set, newstest2013.",
+    "status": "SUPPORTED",
+    "citation": 9
+  }
+}

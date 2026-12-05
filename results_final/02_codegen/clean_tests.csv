@@ -1,0 +1,315 @@
+paper_id,run,system,harness,condition,test_id,name,passed,error
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-01,Syntax & AST Code Structure,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-02,ML Class Discovery & Import,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-03,Model Instantiation,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-04,Forward Pass Execution,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-05,Output Tensor Shape Integrity,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-06,Numerical Stability (NaN/Inf Sanity),1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-07,Variable Batch Size Support,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-08,Backward Pass & Gradient Flow,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-09,Optimizer Step & Weight Update,1,
+transformer,1,SENTRA-AI,current,phase_b_saved_result,TEST-10,Eval Mode Determinism & Edge Inputs,1,
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-01,Syntax & AST Code Structure,0,Syntax error in 'model.py' at line 302: unterminated f-string literal (detected at line 302)
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-02,ML Test Case 02,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-03,ML Test Case 03,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-04,ML Test Case 04,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-05,ML Test Case 05,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-06,ML Test Case 06,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-07,ML Test Case 07,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-08,ML Test Case 08,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-09,ML Test Case 09,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,current,phase_b_saved_result,TEST-10,ML Test Case 10,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-01,Syntax & AST Code Structure,1,
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-02,ML Class Discovery & Import,1,
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-03,Model Instantiation,1,
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 260, in _test_04_forward_pass
+    output = instance(**inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmphdgknrzq\model.py"", line 250, in forward
+    tgt_mask = self.make_tgt_mask(tgt)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmphdgknrzq\model.py"", line 242, in make_tgt_mask
+    batch_size, seq_len = tgt.size()
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+"
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-07,Variable Batch Size Support,0,Failed variable batch test: too many values to unpack (expected 2)
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-09,Optimizer Step & Weight Update,0,Optimizer step test failed: too many values to unpack (expected 2)
+transformer,1,RAG-only,current,phase_b_saved_result,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-01,Syntax & AST Code Structure,1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-02,ML Class Discovery & Import,1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-03,Model Instantiation,1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-04,Forward Pass Execution,1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-05,Output Tensor Shape Integrity,1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-06,Numerical Stability (NaN/Inf Sanity),1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-07,Variable Batch Size Support,1,
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-08,Backward Pass & Gradient Flow,0,Backward pass failed: element 0 of tensors does not require grad and does not have a grad_fn
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-09,Optimizer Step & Weight Update,0,Model has no trainable parameters with requires_grad=True.
+transformer,2,SENTRA-AI,current,phase_b_saved_result,TEST-10,Eval Mode Determinism & Edge Inputs,1,
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-01,Syntax & AST Code Structure,1,
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-02,ML Class Discovery & Import,1,
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-03,Model Instantiation,1,
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 260, in _test_04_forward_pass
+    output = instance(**inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmpfg8s5qcy\model.py"", line 266, in forward
+    tgt_mask = self.make_tgt_mask(tgt, tgt_pad_idx)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmpfg8s5qcy\model.py"", line 253, in make_tgt_mask
+    batch_size, tgt_len = tgt.size()
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+"
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-07,Variable Batch Size Support,0,Failed variable batch test: too many values to unpack (expected 2)
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-09,Optimizer Step & Weight Update,0,Optimizer step test failed: too many values to unpack (expected 2)
+transformer,2,Single-prompt,current,phase_b_saved_result,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-01,Syntax & AST Code Structure,1,
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-02,ML Class Discovery & Import,1,
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-03,Model Instantiation,1,
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmp0eqfwizm\model.py"", line 193, in forward
+    x = self.embedding(src) * math.sqrt(self.d_model)
+        ~~~~~~~~~~~~~~^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\sparse.py"", line 189, in forward
+    return F.embedding(
+           ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        self.sparse,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py"", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+"
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-07,Variable Batch Size Support,0,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-09,Optimizer Step & Weight Update,0,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,2,RAG-only,current,phase_b_saved_result,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,1,RAG-only,backup,same_project,TEST-01,Syntax & AST Code Structure,1,
+transformer,1,RAG-only,backup,same_project,TEST-02,ML Class Discovery & Import,1,
+transformer,1,RAG-only,backup,same_project,TEST-03,Model Instantiation,1,
+transformer,1,RAG-only,backup,same_project,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: Transformer.forward() missing 1 required positional argument: 'tgt'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\results\backup_ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: Transformer.forward() missing 1 required positional argument: 'tgt'
+"
+transformer,1,RAG-only,backup,same_project,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,backup,same_project,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,backup,same_project,TEST-07,Variable Batch Size Support,0,Failed variable batch test: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,1,RAG-only,backup,same_project,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,1,RAG-only,backup,same_project,TEST-09,Optimizer Step & Weight Update,0,Optimizer step test failed: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,1,RAG-only,backup,same_project,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,1,SENTRA-AI,backup,same_project,TEST-01,Syntax & AST Code Structure,1,
+transformer,1,SENTRA-AI,backup,same_project,TEST-02,ML Class Discovery & Import,1,
+transformer,1,SENTRA-AI,backup,same_project,TEST-03,Model Instantiation,1,
+transformer,1,SENTRA-AI,backup,same_project,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\results\backup_ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmpm5vwnmg0\layers.py"", line 69, in forward
+    return self.pos_encoding(self.embedding(x) * math.sqrt(self.d_model))
+                             ~~~~~~~~~~~~~~^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\sparse.py"", line 189, in forward
+    return F.embedding(
+           ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        self.sparse,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py"", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+"
+transformer,1,SENTRA-AI,backup,same_project,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,backup,same_project,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,backup,same_project,TEST-07,Variable Batch Size Support,0,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,1,SENTRA-AI,backup,same_project,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,backup,same_project,TEST-09,Optimizer Step & Weight Update,0,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,1,SENTRA-AI,backup,same_project,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,1,Single-prompt,backup,same_project,TEST-01,Syntax & AST Code Structure,0,Syntax error in 'model.py' at line 302: unterminated f-string literal (detected at line 302)
+transformer,1,Single-prompt,backup,same_project,TEST-02,ML Test Case 02,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-03,ML Test Case 03,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-04,ML Test Case 04,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-05,ML Test Case 05,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-06,ML Test Case 06,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-07,ML Test Case 07,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-08,ML Test Case 08,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-09,ML Test Case 09,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,1,Single-prompt,backup,same_project,TEST-10,ML Test Case 10,0,Skipped: Code syntax parsing failed in TEST-01.
+transformer,2,RAG-only,backup,same_project,TEST-01,Syntax & AST Code Structure,1,
+transformer,2,RAG-only,backup,same_project,TEST-02,ML Class Discovery & Import,1,
+transformer,2,RAG-only,backup,same_project,TEST-03,Model Instantiation,1,
+transformer,2,RAG-only,backup,same_project,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\results\backup_ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmpmu3jyqmv\model.py"", line 193, in forward
+    x = self.embedding(src) * math.sqrt(self.d_model)
+        ~~~~~~~~~~~~~~^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\sparse.py"", line 189, in forward
+    return F.embedding(
+           ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        self.sparse,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py"", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+"
+transformer,2,RAG-only,backup,same_project,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,backup,same_project,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,backup,same_project,TEST-07,Variable Batch Size Support,0,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,2,RAG-only,backup,same_project,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,2,RAG-only,backup,same_project,TEST-09,Optimizer Step & Weight Update,0,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,2,RAG-only,backup,same_project,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,2,SENTRA-AI,backup,same_project,TEST-01,Syntax & AST Code Structure,1,
+transformer,2,SENTRA-AI,backup,same_project,TEST-02,ML Class Discovery & Import,1,
+transformer,2,SENTRA-AI,backup,same_project,TEST-03,Model Instantiation,1,
+transformer,2,SENTRA-AI,backup,same_project,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: ScaledDotProductAttention.forward() missing 2 required positional arguments: 'k' and 'v'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\results\backup_ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: ScaledDotProductAttention.forward() missing 2 required positional arguments: 'k' and 'v'
+"
+transformer,2,SENTRA-AI,backup,same_project,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,2,SENTRA-AI,backup,same_project,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,2,SENTRA-AI,backup,same_project,TEST-07,Variable Batch Size Support,0,Failed variable batch test: ScaledDotProductAttention.forward() missing 2 required positional arguments: 'k' and 'v'
+transformer,2,SENTRA-AI,backup,same_project,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,2,SENTRA-AI,backup,same_project,TEST-09,Optimizer Step & Weight Update,0,Model has no trainable parameters with requires_grad=True.
+transformer,2,SENTRA-AI,backup,same_project,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,2,Single-prompt,backup,same_project,TEST-01,Syntax & AST Code Structure,1,
+transformer,2,Single-prompt,backup,same_project,TEST-02,ML Class Discovery & Import,1,
+transformer,2,Single-prompt,backup,same_project,TEST-03,Model Instantiation,1,
+transformer,2,Single-prompt,backup,same_project,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: Transformer.forward() missing 1 required positional argument: 'tgt'
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\results\backup_ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: Transformer.forward() missing 1 required positional argument: 'tgt'
+"
+transformer,2,Single-prompt,backup,same_project,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,backup,same_project,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,backup,same_project,TEST-07,Variable Batch Size Support,0,Failed variable batch test: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,2,Single-prompt,backup,same_project,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,2,Single-prompt,backup,same_project,TEST-09,Optimizer Step & Weight Update,0,Optimizer step test failed: Transformer.forward() missing 1 required positional argument: 'tgt'
+transformer,2,Single-prompt,backup,same_project,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-01,Syntax & AST Code Structure,1,
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-02,ML Class Discovery & Import,1,
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-03,Model Instantiation,1,
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-04,Forward Pass Execution,0,"Forward pass raised an exception: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+Traceback (most recent call last):
+  File ""D:\SENTRA AI\app\testing\ml_testing_agent.py"", line 264, in _test_04_forward_pass
+    output = instance(inputs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Local\Temp\tmp5ilsw3ff\layers.py"", line 71, in forward
+    embedded = self.embedding(x) * math.sqrt(self.d_model)
+               ~~~~~~~~~~~~~~^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py"", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\sparse.py"", line 189, in forward
+    return F.embedding(
+           ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        self.sparse,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py"", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)
+"
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-05,Output Tensor Shape Integrity,0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-06,Numerical Stability (NaN/Inf Sanity),0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-07,Variable Batch Size Support,0,"Failed variable batch test: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-08,Backward Pass & Gradient Flow,0,Skipped: Forward pass output was None.
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-09,Optimizer Step & Weight Update,0,"Optimizer step test failed: Expected tensor for argument #1 'indices' to have one of the following scalar types: Long, Int; but got torch.FloatTensor instead (while checking arguments for embedding)"
+transformer,1,SENTRA-AI,current,anomaly_retest_without_specs,TEST-10,Eval Mode Determinism & Edge Inputs,0,Skipped: Sample inputs were None.

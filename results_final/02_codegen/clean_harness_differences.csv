@@ -1,0 +1,3 @@
+paper_id,run,system,current_passed,current_total,backup_passed,backup_total,changed
+transformer,1,SENTRA-AI,10,10,3,10,true
+transformer,2,SENTRA-AI,8,10,3,10,true

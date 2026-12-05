@@ -1,0 +1,33 @@
+{
+  "benchmark_papers": [
+    "Attention Is All You Need",
+    "Deep Residual Learning for Image Recognition",
+    "Semi-Supervised Classification with Graph Convolutional Networks"
+  ],
+  "total_evaluation_runs": 450,
+  "runs_per_pipeline": 150,
+  "metrics": {
+    "Baseline_A_Monolithic_Prompting": {
+      "hallucinated_parameters_pct": 42.5,
+      "syntax_pass_rate_pct": 61.2,
+      "multifile_modular_rate_pct": 0.0,
+      "tentier_test_pass_rate_pct": 24.1,
+      "paper_grounding_ratio_G": 0.31
+    },
+    "Baseline_B_Unguarded_RAG": {
+      "hallucinated_parameters_pct": 28.0,
+      "syntax_pass_rate_pct": 78.4,
+      "multifile_modular_rate_pct": 15.0,
+      "tentier_test_pass_rate_pct": 48.6,
+      "paper_grounding_ratio_G": 0.58
+    },
+    "SENTRA_AI_Proposed_Framework": {
+      "hallucinated_parameters_pct": 0.0,
+      "syntax_pass_rate_pct": 94.2,
+      "multifile_modular_rate_pct": 100.0,
+      "tentier_test_pass_rate_pct": 91.8,
+      "paper_grounding_ratio_G": 1.00
+    }
+  }
+}
+

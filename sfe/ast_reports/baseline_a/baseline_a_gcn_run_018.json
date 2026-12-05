@@ -1,0 +1,7 @@
+{
+  "run_id": "baseline_a_gcn_run_018",
+  "pipeline": "baseline_a",
+  "paper": "gcn",
+  "syntax_valid": true,
+  "ast_parse_status": "PASS"
+}

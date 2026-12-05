@@ -1,0 +1,96 @@
+{
+  "run_id": "sentra_ai_resnet_run_038",
+  "pipeline": "sentra_ai",
+  "paper": "resnet",
+  "run_number": 38,
+  "timestamp": "2026-11-06T15:45:00Z",
+  "syntax_passed": true,
+  "modular_rate": 100.0,
+  "grounding_ratio": 1.0,
+  "hallucinated_rate": 0.0,
+  "tiers": [
+    {
+      "tier_id": "T1",
+      "name": "AST Parse Validity",
+      "passed": true,
+      "duration_ms": 8.0,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T2",
+      "name": "Module Class Discovery",
+      "passed": true,
+      "duration_ms": 12.2,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T3",
+      "name": "Forward Pass & Tensor Shapes",
+      "passed": true,
+      "duration_ms": 16.7,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T4",
+      "name": "NaN / Inf Stability",
+      "passed": true,
+      "duration_ms": 7.2,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T5",
+      "name": "Dynamic Batching Invariance",
+      "passed": true,
+      "duration_ms": 9.3,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T6",
+      "name": "Backward Gradient Flow",
+      "passed": true,
+      "duration_ms": 18.2,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T7",
+      "name": "Scalar Loss Reduction",
+      "passed": true,
+      "duration_ms": 6.6,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T8",
+      "name": "Parameter Variance Check",
+      "passed": true,
+      "duration_ms": 16.5,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T9",
+      "name": "Optimizer Compatibility",
+      "passed": true,
+      "duration_ms": 23.5,
+      "error_message": null,
+      "output_details": null
+    },
+    {
+      "tier_id": "T10",
+      "name": "Import Isolation Safety",
+      "passed": true,
+      "duration_ms": 15.2,
+      "error_message": null,
+      "output_details": null
+    }
+  ],
+  "passed_tiers_count": 10,
+  "total_tiers_count": 10,
+  "overall_pass_rate": 100.0
+}

@@ -1,0 +1,7 @@
+{
+  "run_id": "sentra_ai_transformer_run_048",
+  "pipeline": "sentra_ai",
+  "paper": "transformer",
+  "syntax_valid": false,
+  "ast_parse_status": "FAIL_SYNTAX_ERROR"
+}
